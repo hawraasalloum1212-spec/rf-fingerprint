@@ -174,3 +174,32 @@ Fold 0: rise of the main EER (points, one packet, no quality check) when one ban
 | +7.81 to +9.38 | +1.06 | +3.30 | +1.22 | +2.49 | +0.41 | +1.77 |
 | +9.38 to +10.94 | +0.36 | +1.80 | +0.35 | +1.65 | +0.25 | +1.44 |
 | +10.94 to +12.50 | +0.04 | +0.66 | -0.14 | +0.39 | -0.09 | +0.18 |
+
+## Locked test (5 fold run(s), receivers and transmitters outside the development data)
+
+Primary system (pre-registered): `crnn_plda`. Thresholds re-estimated at the new receivers from known-device calibration impostors (section 5); 'FAR at dev. threshold' applies the development threshold instead.
+
+| system | packets | EER | TAR@1%FAR | FAR at the 1% threshold | FAR at dev. threshold | EER, claimed new transmitters | EER, claimed ManyTx devices |
+|---|---|---|---|---|---|---|---|
+| crnn_plda | 1 | 7.01 ± 0.23 | 55.52 ± 6.35 | 1.89 ± 0.31 | 3.08 ± 0.27 | 11.16 ± 0.89 | 5.27 ± 0.61 |
+| crnn_plda | 4 | 6.59 ± 0.48 | 45.15 ± 10.66 | 1.81 ± 0.36 | 3.44 ± 0.52 | 12.22 ± 0.87 | 4.33 ± 1.04 |
+| crnn_cos | 1 | 7.18 ± 0.28 | 66.70 ± 3.06 | 1.81 ± 0.22 | 2.55 ± 0.28 | 10.06 ± 1.04 | 5.94 ± 0.66 |
+| crnn_cos | 4 | 5.78 ± 0.22 | 66.88 ± 6.52 | 2.00 ± 0.42 | 3.02 ± 0.44 | 9.18 ± 1.20 | 4.16 ± 0.63 |
+| fusion_cos | 1 | 6.36 ± 0.27 | 65.99 ± 3.12 | 1.96 ± 0.40 | 1.62 ± 0.38 | 9.14 ± 1.23 | 5.47 ± 0.61 |
+| fusion_cos | 4 | 5.26 ± 0.29 | 65.72 ± 8.56 | 2.00 ± 0.40 | 1.56 ± 0.31 | 8.61 ± 1.32 | 3.91 ± 0.60 |
+| fusion_plda | 1 | 6.31 ± 0.29 | 59.35 ± 5.24 | 1.72 ± 0.33 | 2.59 ± 0.10 | 10.33 ± 0.76 | 4.86 ± 0.64 |
+| fusion_plda | 4 | 6.23 ± 0.49 | 43.22 ± 8.87 | 1.75 ± 0.39 | 2.72 ± 0.32 | 11.51 ± 1.08 | 4.15 ± 0.98 |
+| lda_cos | 1 | 12.81 ± 1.39 | 46.32 ± 3.78 | 1.09 ± 0.24 | – | 19.98 ± 2.03 | 9.79 ± 2.53 |
+| lda_cos | 4 | 10.52 ± 1.77 | 40.73 ± 6.29 | 1.43 ± 0.35 | – | 17.72 ± 2.38 | 7.91 ± 2.88 |
+| nonml | 1 | 15.88 ± 1.13 | 18.04 ± 2.84 | 1.15 ± 0.10 | – | 16.84 ± 0.85 | 15.29 ± 1.55 |
+| nonml | 4 | 12.99 ± 1.34 | 19.54 ± 4.60 | 1.21 ± 0.13 | – | 11.01 ± 1.47 | 13.33 ± 1.59 |
+| oracle_cos | 1 | 14.50 ± 1.07 | 23.33 ± 2.93 | 1.48 ± 0.24 | – | 14.79 ± 1.94 | 14.19 ± 1.40 |
+| oracle_cos | 4 | 10.55 ± 1.02 | 35.61 ± 3.95 | 1.48 ± 0.17 | – | 10.37 ± 1.31 | 10.12 ± 1.39 |
+| spec_cos | 1 | 7.46 ± 0.46 | 44.80 ± 7.69 | 1.73 ± 0.47 | 2.88 ± 0.47 | 9.81 ± 0.79 | 6.71 ± 0.50 |
+| spec_cos | 4 | 5.85 ± 0.60 | 41.94 ± 9.91 | 1.83 ± 0.43 | 3.16 ± 0.57 | 8.57 ± 1.02 | 4.97 ± 0.68 |
+| spec_plda | 1 | 7.44 ± 0.59 | 55.50 ± 1.64 | 1.42 ± 0.43 | 3.38 ± 0.47 | 11.44 ± 0.40 | 6.16 ± 0.79 |
+| spec_plda | 4 | 6.78 ± 0.57 | 43.48 ± 5.80 | 1.51 ± 0.54 | 4.04 ± 0.60 | 12.17 ± 0.84 | 4.82 ± 0.93 |
+
+Strongest spectrum copy accepted by `crnn_plda` at the re-estimated 1% FAR threshold: 12.56 ± 1.89 (development: 20.30 ± 3.61).
+
+**H4** (PREREGISTRATION.md): locked-test EER of `crnn_plda` with one packet 7.01 %, band 1.66 to 8.61 % → **holds**.
