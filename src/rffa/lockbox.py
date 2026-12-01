@@ -92,7 +92,10 @@ def tree_hash() -> dict:
     out = {}
     for item in HASHED:
         p = REPO_ROOT / item
-        files = [p] if p.is_file() else sorted(q for q in p.rglob("*") if q.is_file() and "__pycache__" not in q.parts)
+        # generated files (byte code, the egg-info that `pip install -e .` writes into src/, notebook checkpoints) are not code
+        files = [p] if p.is_file() else sorted(
+            q for q in p.rglob("*") if q.is_file()
+            and not any(s == "__pycache__" or s == ".ipynb_checkpoints" or s.endswith(".egg-info") for s in q.parts))
         for q in files:
             out[str(q.relative_to(REPO_ROOT)).replace(os.sep, "/")] = hashlib.sha256(q.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
     return out

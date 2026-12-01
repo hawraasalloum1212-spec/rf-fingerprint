@@ -105,8 +105,13 @@ The selection uses development folds only. The locked test does not take part in
   `run_lockbox.py`, with thresholds re-estimated at the new receivers as in section 5. Inside the band: H4 holds. Above
   8.61 %: the development folds over-fitted the ManyTx receivers and the claims are limited to them. Below 1.66 %: reported
   as suspicious and checked for leakage before it is reported as a result.
-* **Locked-test size** from `lockbox/manifest.json` (receivers, claimed devices, attackers): TO FILL after
-  `scripts/lockbox_index.py` (packet counts only), before `scripts/freeze.py`.
+* **Locked-test size** (`lockbox/manifest.json`, from WiSig's packet counts only, written 2026-12-01): **16 receivers**
+  outside ManyTx (11-10, 13-14, 19-19, 19-20, 2-19, 20-20, 23-1, 23-3, 23-5, 23-6, 23-7, 24-13, 24-16, 24-5, 24-6, 3-2),
+  test day 2021_03_23. 24 transmitters of the full release are not in ManyTx; 23 are heard at 2 or more of these
+  receivers and are split with seed 2026 into **11 claimed and 12 attackers** (20-10 is not used). Per fold: **26 claimed
+  devices** (the fold's 15 unseen ManyTx devices + the 11) and **27 attackers** (15 + 12); claimed (device, receiver)
+  links per fold 206, 201, 181, 205, 179. No receiver or transmitter of the locked test is in ManyTx (checked against the
+  cache's schema). Download 16.6 GB, of which 4.21 GB is the locked test day.
 * **Development outcome of H1 to H3** (recorded before the locked test, `results/tables.md`):
   * H1 supported: `crnn_plda` is lower than every comparator in 5 of 5 folds (hand-crafted LDA +5.36 points, ORACLE-style
     CNN +8.74, non-ML +9.39; paired t p ≤ 0.004).
@@ -121,7 +126,10 @@ The selection uses development folds only. The locked test does not take part in
   Changes made after the development results were seen, none of which changes a number or the selection:
   1. `scripts/report.py` was extended (edge, band-occlusion and one-vs-two-network tables, the EER among packets that
      pass the check in the RIS table, a note on the non-ML weight, two figures). `selection.json` is identical to the one
-     written on Colab before the change.
+     written on Colab before the change. It also gained the locked-test table and the H4 check exactly as defined above,
+     so that the interpretation of the locked test is part of the frozen code. Before the freeze, the whole locked-test path
+     (freeze, assembly, `run_lockbox.py`, its rerun and tamper guards, this table) was run once on synthetic data in a
+     separate copy; the freeze hash was changed to ignore generated files (`*.egg-info`, byte code, notebook checkpoints).
   2. Descriptive analyses added after the fact and not used for selection: one CRNN against two (from the training
      ablation's base arm), and the RIS EER among packets that pass the check.
   3. The non-ML comparator's weight, tuned on training devices as planned, was CFO only in all 5 folds; the `nonml` and

@@ -201,6 +201,10 @@ def main():
                               "| band (MHz) | " + " | ".join(names) + " |", "|---|" + "---|" * len(names)]
                     for i in range(len(e) - 1):
                         lines.append(f"| {e[i]:+.2f} to {e[i + 1]:+.2f} | " + " | ".join(f"{100 * r['EER_rise'][n][i]:+.2f}" for n in names) + " |")
+    # ---- the locked test (written by run_lockbox.py; read only, nothing here is tuned on it)
+    lb = load_all(src / "lockbox")
+    if lb:
+        out["lockbox"] = lockbox_section(lb, out, ref, m_list, lines)
     save_json(out, dest / "summary.json")
     save_json(decision, dest / "selection.json")
     (dest / "tables.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
@@ -209,6 +213,54 @@ def main():
     except Exception as e:  # figures are a convenience; never block the tables
         log(f"figures skipped: {e}")
     log(f"selected system: {decision.get('selected')} | tables in {dest / 'tables.md'}")
+
+
+def lockbox_section(lb: list, out: dict, ref: str, m_list, lines: list) -> dict:
+    """Locked-test table and the H4 check of PREREGISTRATION.md (band = development device-bootstrap interval, mean over
+    folds of each fold's 5 % and 95 % points, widened by 2 points)."""
+    primary = lb[0]["primary"]
+    systems = sorted({k.split("|")[0] for k in lb[0]["systems"]}, key=lambda n: (n != primary, n))
+    lines += ["", f"## Locked test ({len(lb)} fold run(s), receivers and transmitters outside the development data)", "",
+              f"Primary system (pre-registered): `{primary}`. Thresholds re-estimated at the new receivers from known-device "
+              "calibration impostors (section 5); 'FAR at dev. threshold' applies the development threshold instead.", "",
+              "| system | packets | EER | TAR@1%FAR | FAR at the 1% threshold | FAR at dev. threshold | EER, claimed new transmitters | "
+              "EER, claimed ManyTx devices |", "|---|---|---|---|---|---|---|---|"]
+    res = {"folds": [r["fold"] for r in lb], "primary": primary, "systems": {}}
+    for n in systems:
+        for m in m_list:
+            k = f"{n}|m{m}"
+            rs = [r["systems"][k] for r in lb if k in r["systems"]]
+            if not rs:
+                continue
+            col = lambda f: [f(x) for x in rs]
+            v = {"EER": col(lambda x: x["main_EER"]), "TAR@1%FAR": col(lambda x: x["main_TAR@1%FAR"]),
+                 "FAR_at_thr1%": col(lambda x: x["main_FAR@thr1%"]),
+                 "FAR_at_dev_thr": col(lambda x: x.get("FAR_at_development_threshold", np.nan)),
+                 "EER_new_tx": col(lambda x: x["subsets"]["claimed_new_transmitters"].get("EER", np.nan)),
+                 "EER_manytx": col(lambda x: x["subsets"]["claimed_manytx_unseen"].get("EER", np.nan))}
+            res["systems"][k] = v
+            dev_far = ms(v["FAR_at_dev_thr"]) if np.isfinite(np.asarray(v["FAR_at_dev_thr"], float)).any() else "–"
+            lines.append(f"| {n} | {m} | {ms(v['EER'])} | {ms(v['TAR@1%FAR'])} | {ms(v['FAR_at_thr1%'])} | {dev_far} | "
+                         f"{ms(v['EER_new_tx'])} | {ms(v['EER_manytx'])} |")
+    att = [r["attack"]["systems"][primary]["strongest_accept"] for r in lb if primary in r.get("attack", {}).get("systems", {})]
+    if att:
+        res["strongest_attack_accept"] = att
+        dev = f" (development: {ms(out['attack'][primary]['strongest'])})" if primary in out.get("attack", {}) else ""
+        lines += ["", f"Strongest spectrum copy accepted by `{primary}` at the re-estimated 1% FAR threshold: {ms(att)}{dev}."]
+    # H4
+    boot = [b for b in out["candidates"].get(f"{primary}|m1", {}).get("boot90", []) if b]
+    if boot:
+        lo = float(np.mean([b["p05"] for b in boot])) - 0.02
+        hi = float(np.mean([b["p95"] for b in boot])) + 0.02
+        e = float(np.mean(res["systems"][f"{primary}|m1"]["EER"]))
+        verdict = ("holds" if lo <= e <= hi else "fails: the claims are limited to the ManyTx receivers" if e > hi
+                   else "below the band: check for leakage before reporting")
+        res["H4"] = {"band": [lo, hi], "locked_EER": e, "verdict": verdict,
+                     "complete": len(lb) == len(out["folds"])}
+        lines += ["", f"**H4** (PREREGISTRATION.md): locked-test EER of `{primary}` with one packet {100 * e:.2f} %, band "
+                      f"{100 * lo:.2f} to {100 * hi:.2f} % → **{verdict}**"
+                      + ("" if res["H4"]["complete"] else f" (only {len(lb)} of {len(out['folds'])} fold runs present)") + "."]
+    return res
 
 
 def figures(out, fdir, ref):

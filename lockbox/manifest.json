@@ -1,0 +1,858 @@
+{
+ "created": "2026-12-01T18:41:19",
+ "rule": "receivers outside ManyTx with files on days 0-3 and >=20 ManyTx links; claimed = fold-unseen ManyTx devices + half of the usable non-ManyTx transmitters",
+ "receivers": [
+  "11-10",
+  "13-14",
+  "19-19",
+  "19-20",
+  "2-19",
+  "20-20",
+  "23-1",
+  "23-3",
+  "23-5",
+  "23-6",
+  "23-7",
+  "24-13",
+  "24-16",
+  "24-5",
+  "24-6",
+  "3-2"
+ ],
+ "dates": [
+  "2021_03_01",
+  "2021_03_08",
+  "2021_03_15",
+  "2021_03_23"
+ ],
+ "days_needed": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "test_day": "2021_03_23",
+ "new_transmitters_all": [
+  "1-20",
+  "1-9",
+  "10-20",
+  "11-11",
+  "11-14",
+  "13-8",
+  "14-19",
+  "15-15",
+  "17-20",
+  "17-3",
+  "18-19",
+  "18-6",
+  "19-15",
+  "19-16",
+  "19-5",
+  "2-18",
+  "2-2",
+  "20-10",
+  "20-11",
+  "20-17",
+  "20-6",
+  "3-3",
+  "6-20",
+  "7-1"
+ ],
+ "new_claimed": [
+  "1-20",
+  "1-9",
+  "11-11",
+  "14-19",
+  "17-3",
+  "18-6",
+  "19-16",
+  "19-5",
+  "20-17",
+  "20-6",
+  "6-20"
+ ],
+ "new_attackers": [
+  "10-20",
+  "11-14",
+  "13-8",
+  "15-15",
+  "17-20",
+  "18-19",
+  "19-15",
+  "2-18",
+  "2-2",
+  "20-11",
+  "3-3",
+  "7-1"
+ ],
+ "per_fold": {
+  "0": {
+   "claimed_manytx": [
+    "1-15",
+    "11-19",
+    "14-9",
+    "16-16",
+    "18-17",
+    "18-8",
+    "19-2",
+    "19-20",
+    "19-3",
+    "2-15",
+    "5-1",
+    "6-6",
+    "7-14",
+    "8-14",
+    "8-18"
+   ],
+   "attackers_manytx": [
+    "1-1",
+    "10-11",
+    "13-19",
+    "14-10",
+    "15-19",
+    "17-11",
+    "18-16",
+    "18-20",
+    "18-4",
+    "18-5",
+    "19-9",
+    "2-3",
+    "2-7",
+    "20-16",
+    "3-19"
+   ],
+   "claimed_links": 206
+  },
+  "1": {
+   "claimed_manytx": [
+    "1-18",
+    "14-11",
+    "14-13",
+    "14-8",
+    "16-19",
+    "16-5",
+    "18-2",
+    "18-7",
+    "18-9",
+    "19-1",
+    "19-12",
+    "20-20",
+    "3-8",
+    "4-10",
+    "8-8"
+   ],
+   "attackers_manytx": [
+    "11-20",
+    "13-20",
+    "13-7",
+    "14-12",
+    "14-14",
+    "18-1",
+    "18-12",
+    "19-13",
+    "19-6",
+    "2-13",
+    "2-17",
+    "2-19",
+    "20-12",
+    "20-19",
+    "5-16"
+   ],
+   "claimed_links": 201
+  },
+  "2": {
+   "claimed_manytx": [
+    "1-16",
+    "1-8",
+    "10-1",
+    "10-10",
+    "13-14",
+    "14-7",
+    "15-6",
+    "19-11",
+    "2-12",
+    "2-6",
+    "3-18",
+    "4-1",
+    "5-5",
+    "7-8",
+    "8-20"
+   ],
+   "attackers_manytx": [
+    "1-19",
+    "11-10",
+    "12-1",
+    "14-20",
+    "16-20",
+    "18-14",
+    "19-10",
+    "19-7",
+    "20-14",
+    "20-4",
+    "20-5",
+    "6-1",
+    "7-10",
+    "7-13",
+    "8-3"
+   ],
+   "claimed_links": 181
+  },
+  "3": {
+   "claimed_manytx": [
+    "10-7",
+    "11-7",
+    "12-19",
+    "12-20",
+    "18-10",
+    "18-11",
+    "19-14",
+    "19-4",
+    "2-20",
+    "2-8",
+    "20-1",
+    "7-11",
+    "7-12",
+    "8-7",
+    "9-7"
+   ],
+   "attackers_manytx": [
+    "1-12",
+    "11-1",
+    "19-19",
+    "2-5",
+    "20-18",
+    "20-7",
+    "20-8",
+    "3-13",
+    "3-2",
+    "4-11",
+    "6-15",
+    "7-7",
+    "7-9",
+    "8-13",
+    "9-14"
+   ],
+   "claimed_links": 205
+  },
+  "4": {
+   "claimed_manytx": [
+    "1-10",
+    "10-4",
+    "13-18",
+    "16-1",
+    "18-13",
+    "18-15",
+    "19-8",
+    "2-1",
+    "2-16",
+    "2-4",
+    "3-1",
+    "3-20",
+    "7-20",
+    "8-1",
+    "9-20"
+   ],
+   "attackers_manytx": [
+    "1-11",
+    "1-14",
+    "1-2",
+    "10-17",
+    "11-17",
+    "11-4",
+    "12-7",
+    "13-3",
+    "15-1",
+    "17-10",
+    "2-14",
+    "20-15",
+    "20-3",
+    "5-20",
+    "9-1"
+   ],
+   "claimed_links": 179
+  }
+ },
+ "files": [
+  {
+   "date": "2021_03_01",
+   "rx": "11-10",
+   "name": "dataset_2021_03_01_node11-10.pkl",
+   "link": "1trMg3OePyuodJ-ulEjTfjXjOvQb9Yvzh",
+   "bytes": 125234826,
+   "locked": false
+  },
+  {
+   "date": "2021_03_01",
+   "rx": "13-14",
+   "name": "dataset_2021_03_01_node13-14.pkl",
+   "link": "1GPmrvaVZZxMWEHkOffRPagboF0QGfKcy",
+   "bytes": 105951369,
+   "locked": false
+  },
+  {
+   "date": "2021_03_01",
+   "rx": "19-19",
+   "name": "dataset_2021_03_01_node19-19.pkl",
+   "link": "1ALKNKSdrBFnhG5RfVVLVcQTmSapiYiog",
+   "bytes": 277441890,
+   "locked": false
+  },
+  {
+   "date": "2021_03_01",
+   "rx": "19-20",
+   "name": "dataset_2021_03_01_node19-20.pkl",
+   "link": "1h4rOpYGilcBPeQtF1AGQO2AcIs6PbAxa",
+   "bytes": 283479243,
+   "locked": false
+  },
+  {
+   "date": "2021_03_01",
+   "rx": "2-19",
+   "name": "dataset_2021_03_01_node2-19.pkl",
+   "link": "1cSCxOhaWln4A6Ch8koiughIujdCDkcCV",
+   "bytes": 282241265,
+   "locked": false
+  },
+  {
+   "date": "2021_03_01",
+   "rx": "20-20",
+   "name": "dataset_2021_03_01_node20-20.pkl",
+   "link": "15V7uGuAV2SwikTbabTRaheXxE2iALbXR",
+   "bytes": 263055374,
+   "locked": false
+  },
+  {
+   "date": "2021_03_01",
+   "rx": "23-1",
+   "name": "dataset_2021_03_01_node23-1.pkl",
+   "link": "1fruoB7kkNX6woVv_0vs6spKMAl9y8KOX",
+   "bytes": 271001142,
+   "locked": false
+  },
+  {
+   "date": "2021_03_01",
+   "rx": "23-3",
+   "name": "dataset_2021_03_01_node23-3.pkl",
+   "link": "1jB4VlQqJFlh6UNzbgFtXQoRCr75X4MIM",
+   "bytes": 254883381,
+   "locked": false
+  },
+  {
+   "date": "2021_03_01",
+   "rx": "23-5",
+   "name": "dataset_2021_03_01_node23-5.pkl",
+   "link": "19IiaJ2rNCpiDFKMXn_fGVy6zf7HsEz1i",
+   "bytes": 236446740,
+   "locked": false
+  },
+  {
+   "date": "2021_03_01",
+   "rx": "23-6",
+   "name": "dataset_2021_03_01_node23-6.pkl",
+   "link": "1_BTSIeoXcBlesY8_EOEvxSQaQJ9e2WbJ",
+   "bytes": 250815820,
+   "locked": false
+  },
+  {
+   "date": "2021_03_01",
+   "rx": "23-7",
+   "name": "dataset_2021_03_01_node23-7.pkl",
+   "link": "1tswJeh5KQfgf0xxDFa_I6cKmByE1T3TG",
+   "bytes": 305125992,
+   "locked": false
+  },
+  {
+   "date": "2021_03_01",
+   "rx": "24-13",
+   "name": "dataset_2021_03_01_node24-13.pkl",
+   "link": "1KdJoPcJWXGDsJEftOPXRIl5QI7q3RLrN",
+   "bytes": 293607205,
+   "locked": false
+  },
+  {
+   "date": "2021_03_01",
+   "rx": "24-16",
+   "name": "dataset_2021_03_01_node24-16.pkl",
+   "link": "11BJC8AA3Jgg3gL46xYqNvU4Nia4NY-fw",
+   "bytes": 236365297,
+   "locked": false
+  },
+  {
+   "date": "2021_03_01",
+   "rx": "24-5",
+   "name": "dataset_2021_03_01_node24-5.pkl",
+   "link": "1RKP0nfRTCr9htemViPl8pAXEXYfOqMEY",
+   "bytes": 286932317,
+   "locked": false
+  },
+  {
+   "date": "2021_03_01",
+   "rx": "24-6",
+   "name": "dataset_2021_03_01_node24-6.pkl",
+   "link": "1t9K3WypJT-cJdVngi_YhHgdeGtEyUCqb",
+   "bytes": 269494426,
+   "locked": false
+  },
+  {
+   "date": "2021_03_01",
+   "rx": "3-2",
+   "name": "dataset_2021_03_01_node3-2.pkl",
+   "link": "1b8zTVXAtEZqsPut_IjBn81kaFMcmBUTb",
+   "bytes": 322949454,
+   "locked": false
+  },
+  {
+   "date": "2021_03_08",
+   "rx": "11-10",
+   "name": "dataset_2021_03_08_node11-10.pkl",
+   "link": "1JeNrwHGw_z_tzxImL5M9DTO20XHQosmw",
+   "bytes": 114003525,
+   "locked": false
+  },
+  {
+   "date": "2021_03_08",
+   "rx": "13-14",
+   "name": "dataset_2021_03_08_node13-14.pkl",
+   "link": "1ZZAIY-oBFKMAave6105oWzCVHreJ9s5Q",
+   "bytes": 116240598,
+   "locked": false
+  },
+  {
+   "date": "2021_03_08",
+   "rx": "19-19",
+   "name": "dataset_2021_03_08_node19-19.pkl",
+   "link": "1qBa2VkfPCovqjmMTvW-vCE6LGsxx3-2v",
+   "bytes": 291953258,
+   "locked": false
+  },
+  {
+   "date": "2021_03_08",
+   "rx": "19-20",
+   "name": "dataset_2021_03_08_node19-20.pkl",
+   "link": "1bT5xFcfAx86EL_2pngB6dEjr4htalZWS",
+   "bytes": 301738531,
+   "locked": false
+  },
+  {
+   "date": "2021_03_08",
+   "rx": "2-19",
+   "name": "dataset_2021_03_08_node2-19.pkl",
+   "link": "1sLaA9OhecatvBfVyhVzB9je3rZaa75eB",
+   "bytes": 303086954,
+   "locked": false
+  },
+  {
+   "date": "2021_03_08",
+   "rx": "20-20",
+   "name": "dataset_2021_03_08_node20-20.pkl",
+   "link": "1kI4LHXRKiFkORLe5LB6Gue6yZM0HkYRu",
+   "bytes": 301935522,
+   "locked": false
+  },
+  {
+   "date": "2021_03_08",
+   "rx": "23-1",
+   "name": "dataset_2021_03_08_node23-1.pkl",
+   "link": "1YwiLR2pZwBc2yiOpbzht3ZYji8Vt6l_2",
+   "bytes": 290474447,
+   "locked": false
+  },
+  {
+   "date": "2021_03_08",
+   "rx": "23-3",
+   "name": "dataset_2021_03_08_node23-3.pkl",
+   "link": "1fqgbDZnFBMyik7kM_WPGXLWwpnprfBlN",
+   "bytes": 265979907,
+   "locked": false
+  },
+  {
+   "date": "2021_03_08",
+   "rx": "23-5",
+   "name": "dataset_2021_03_08_node23-5.pkl",
+   "link": "1OQO3lFlnaGfHAbdihnhZrLQmeiqbOT_N",
+   "bytes": 252057289,
+   "locked": false
+  },
+  {
+   "date": "2021_03_08",
+   "rx": "23-6",
+   "name": "dataset_2021_03_08_node23-6.pkl",
+   "link": "1GTQN6eHfzhswL3AVATirvfQa875lQomI",
+   "bytes": 272885844,
+   "locked": false
+  },
+  {
+   "date": "2021_03_08",
+   "rx": "23-7",
+   "name": "dataset_2021_03_08_node23-7.pkl",
+   "link": "1kAuGOynubScQ1jF2-6tYmcNxNuIVk8pW",
+   "bytes": 297212679,
+   "locked": false
+  },
+  {
+   "date": "2021_03_08",
+   "rx": "24-13",
+   "name": "dataset_2021_03_08_node24-13.pkl",
+   "link": "1dy6wwskJTaWWZa1LVtmaF5436flQhHrc",
+   "bytes": 279714030,
+   "locked": false
+  },
+  {
+   "date": "2021_03_08",
+   "rx": "24-16",
+   "name": "dataset_2021_03_08_node24-16.pkl",
+   "link": "1yLCE7pT-BSjPTwwwCBC129mOAn0F-JhN",
+   "bytes": 262781170,
+   "locked": false
+  },
+  {
+   "date": "2021_03_08",
+   "rx": "24-5",
+   "name": "dataset_2021_03_08_node24-5.pkl",
+   "link": "1VgYKFcRkIZQ5bcyWGDwgckDgvPA3669V",
+   "bytes": 299641681,
+   "locked": false
+  },
+  {
+   "date": "2021_03_08",
+   "rx": "24-6",
+   "name": "dataset_2021_03_08_node24-6.pkl",
+   "link": "1UjNydCT8VdTUeCqw7oZHIoXY5iAw8U4z",
+   "bytes": 284974209,
+   "locked": false
+  },
+  {
+   "date": "2021_03_08",
+   "rx": "3-2",
+   "name": "dataset_2021_03_08_node3-2.pkl",
+   "link": "1WHFcZpfEZx6hXvECAR9djiBQYescwM1K",
+   "bytes": 167496341,
+   "locked": false
+  },
+  {
+   "date": "2021_03_15",
+   "rx": "11-10",
+   "name": "dataset_2021_03_15_node11-10.pkl",
+   "link": "1SrAkV1WL3cuSwhaKtCoXmbq1YbMUUyLi",
+   "bytes": 120987273,
+   "locked": false
+  },
+  {
+   "date": "2021_03_15",
+   "rx": "13-14",
+   "name": "dataset_2021_03_15_node13-14.pkl",
+   "link": "1yOQ37SE-qGFoTRwS6gfA7Y3YvXneqWt6",
+   "bytes": 107167960,
+   "locked": false
+  },
+  {
+   "date": "2021_03_15",
+   "rx": "19-19",
+   "name": "dataset_2021_03_15_node19-19.pkl",
+   "link": "1dy1v6cPRJpxm1jDZMof6j90j_cnz4D9_",
+   "bytes": 295103154,
+   "locked": false
+  },
+  {
+   "date": "2021_03_15",
+   "rx": "19-20",
+   "name": "dataset_2021_03_15_node19-20.pkl",
+   "link": "1yQMy9LP2PowjDalKimqyKZ3rYK9oEKz9",
+   "bytes": 295570106,
+   "locked": false
+  },
+  {
+   "date": "2021_03_15",
+   "rx": "2-19",
+   "name": "dataset_2021_03_15_node2-19.pkl",
+   "link": "1PCIaTNmVDJhSIwdKQngBo33zKmpEX1xu",
+   "bytes": 297589894,
+   "locked": false
+  },
+  {
+   "date": "2021_03_15",
+   "rx": "20-20",
+   "name": "dataset_2021_03_15_node20-20.pkl",
+   "link": "17ubfmLbIX_ePOuhEGIuzeNhz5VKvY-5K",
+   "bytes": 301906772,
+   "locked": false
+  },
+  {
+   "date": "2021_03_15",
+   "rx": "23-1",
+   "name": "dataset_2021_03_15_node23-1.pkl",
+   "link": "10u2kuGH4R0vnpkZfq38ip2iUHNz0-yrJ",
+   "bytes": 293808595,
+   "locked": false
+  },
+  {
+   "date": "2021_03_15",
+   "rx": "23-3",
+   "name": "dataset_2021_03_15_node23-3.pkl",
+   "link": "1Af2579VeOvMng5FncrQ0HQDyDdw9IG48",
+   "bytes": 291772578,
+   "locked": false
+  },
+  {
+   "date": "2021_03_15",
+   "rx": "23-5",
+   "name": "dataset_2021_03_15_node23-5.pkl",
+   "link": "1UlzYsizRvw9QI2TM6Kxj7EncpS3mDWjs",
+   "bytes": 269125408,
+   "locked": false
+  },
+  {
+   "date": "2021_03_15",
+   "rx": "23-6",
+   "name": "dataset_2021_03_15_node23-6.pkl",
+   "link": "1cmMhUg_EdpS8eI1EpkB2eGS5kZoVZnTx",
+   "bytes": 289503240,
+   "locked": false
+  },
+  {
+   "date": "2021_03_15",
+   "rx": "23-7",
+   "name": "dataset_2021_03_15_node23-7.pkl",
+   "link": "10zh1iDkX4atVubknWYPK2QNnum8jKDWy",
+   "bytes": 314919693,
+   "locked": false
+  },
+  {
+   "date": "2021_03_15",
+   "rx": "24-13",
+   "name": "dataset_2021_03_15_node24-13.pkl",
+   "link": "1Nj3ZdA2zYDdj-yTEUd4qslV_ympj8z_v",
+   "bytes": 292952385,
+   "locked": false
+  },
+  {
+   "date": "2021_03_15",
+   "rx": "24-16",
+   "name": "dataset_2021_03_15_node24-16.pkl",
+   "link": "1ILiLS2iBP9sSvylIqvUEz8BI6fotIwBJ",
+   "bytes": 263002280,
+   "locked": false
+  },
+  {
+   "date": "2021_03_15",
+   "rx": "24-5",
+   "name": "dataset_2021_03_15_node24-5.pkl",
+   "link": "13yHZ4RqUh4CqyEz1H1tfx1sH4-Q5QGAU",
+   "bytes": 285543327,
+   "locked": false
+  },
+  {
+   "date": "2021_03_15",
+   "rx": "24-6",
+   "name": "dataset_2021_03_15_node24-6.pkl",
+   "link": "1DskTuBQGnQETsx0CjRSrs020U4vcEkKT",
+   "bytes": 292015463,
+   "locked": false
+  },
+  {
+   "date": "2021_03_15",
+   "rx": "3-2",
+   "name": "dataset_2021_03_15_node3-2.pkl",
+   "link": "1N_4YCJMLPIOrl-9ZnoF8lVkww_kuAnDn",
+   "bytes": 209886856,
+   "locked": false
+  },
+  {
+   "date": "2021_03_23",
+   "rx": "11-10",
+   "name": "dataset_2021_03_23_node11-10.pkl",
+   "link": "1I-gPdFuvvxAjHdmjsXx6nhdR0qifmDcF",
+   "bytes": 115301495,
+   "locked": true
+  },
+  {
+   "date": "2021_03_23",
+   "rx": "13-14",
+   "name": "dataset_2021_03_23_node13-14.pkl",
+   "link": "1lynvw8ZD7W9r5jrEhzUA02PIBWelUtKS",
+   "bytes": 103551120,
+   "locked": true
+  },
+  {
+   "date": "2021_03_23",
+   "rx": "19-19",
+   "name": "dataset_2021_03_23_node19-19.pkl",
+   "link": "13joLng3nMszwZP8O1OuEb-CGi2OPLit-",
+   "bytes": 304724430,
+   "locked": true
+  },
+  {
+   "date": "2021_03_23",
+   "rx": "19-20",
+   "name": "dataset_2021_03_23_node19-20.pkl",
+   "link": "1R4TcH0_MfLv2SfrXRF4qwH9whrMlx0wE",
+   "bytes": 314505837,
+   "locked": true
+  },
+  {
+   "date": "2021_03_23",
+   "rx": "2-19",
+   "name": "dataset_2021_03_23_node2-19.pkl",
+   "link": "149kFCBQvDRhjeA7adFQBOd0zJym7_lIK",
+   "bytes": 310730015,
+   "locked": true
+  },
+  {
+   "date": "2021_03_23",
+   "rx": "20-20",
+   "name": "dataset_2021_03_23_node20-20.pkl",
+   "link": "1IdIZWZ8EJay74xL84Bej6hRrWs7m4sgO",
+   "bytes": 299534957,
+   "locked": true
+  },
+  {
+   "date": "2021_03_23",
+   "rx": "23-1",
+   "name": "dataset_2021_03_23_node23-1.pkl",
+   "link": "1Yo2grUpbrySgjRgQPnplBYQxBP68kdSh",
+   "bytes": 301361383,
+   "locked": true
+  },
+  {
+   "date": "2021_03_23",
+   "rx": "23-3",
+   "name": "dataset_2021_03_23_node23-3.pkl",
+   "link": "13bJir6-lT6vgRV56yKBsjF2-51y15zb8",
+   "bytes": 284841985,
+   "locked": true
+  },
+  {
+   "date": "2021_03_23",
+   "rx": "23-5",
+   "name": "dataset_2021_03_23_node23-5.pkl",
+   "link": "1M3TmaEJwFWxN5Ouwz_uhNG8TbW9yzSMn",
+   "bytes": 267532129,
+   "locked": true
+  },
+  {
+   "date": "2021_03_23",
+   "rx": "23-6",
+   "name": "dataset_2021_03_23_node23-6.pkl",
+   "link": "10YWU2JdMd10FxfjHfUA-eT8y7xR-b_HR",
+   "bytes": 267937632,
+   "locked": true
+  },
+  {
+   "date": "2021_03_23",
+   "rx": "23-7",
+   "name": "dataset_2021_03_23_node23-7.pkl",
+   "link": "11fIPnVr5w4KB0imab7iLYvBcOTOJaoYG",
+   "bytes": 301996653,
+   "locked": true
+  },
+  {
+   "date": "2021_03_23",
+   "rx": "24-13",
+   "name": "dataset_2021_03_23_node24-13.pkl",
+   "link": "1tpOrAoZFeVYWJSiBt12JsuhNB8KNw2Nh",
+   "bytes": 276142314,
+   "locked": true
+  },
+  {
+   "date": "2021_03_23",
+   "rx": "24-16",
+   "name": "dataset_2021_03_23_node24-16.pkl",
+   "link": "1Rw1z0QnnOTcOKkpVc3YRaf49wkLn0Hvn",
+   "bytes": 266332098,
+   "locked": true
+  },
+  {
+   "date": "2021_03_23",
+   "rx": "24-5",
+   "name": "dataset_2021_03_23_node24-5.pkl",
+   "link": "14KkrhfcsEl5UiyczILH8L2TJQBdvMOSy",
+   "bytes": 291855182,
+   "locked": true
+  },
+  {
+   "date": "2021_03_23",
+   "rx": "24-6",
+   "name": "dataset_2021_03_23_node24-6.pkl",
+   "link": "13FBeIGF16ZSXqKycgbMq3s13ZqaBhIwi",
+   "bytes": 297315225,
+   "locked": true
+  },
+  {
+   "date": "2021_03_23",
+   "rx": "3-2",
+   "name": "dataset_2021_03_23_node3-2.pkl",
+   "link": "1RR6aGjEt8P-R6UvDHeqcxBFPMRXpR6K5",
+   "bytes": 208797470,
+   "locked": true
+  }
+ ],
+ "total_GB": 16.6,
+ "locked_GB": 4.21,
+ "link_table": {
+  "11-10": {
+   "manytx_links": 28,
+   "new_links": 1
+  },
+  "13-14": {
+   "manytx_links": 143,
+   "new_links": 23
+  },
+  "19-19": {
+   "manytx_links": 132,
+   "new_links": 6
+  },
+  "19-20": {
+   "manytx_links": 130,
+   "new_links": 7
+  },
+  "2-19": {
+   "manytx_links": 134,
+   "new_links": 8
+  },
+  "20-20": {
+   "manytx_links": 132,
+   "new_links": 8
+  },
+  "23-1": {
+   "manytx_links": 128,
+   "new_links": 9
+  },
+  "23-3": {
+   "manytx_links": 122,
+   "new_links": 9
+  },
+  "23-5": {
+   "manytx_links": 120,
+   "new_links": 9
+  },
+  "23-6": {
+   "manytx_links": 122,
+   "new_links": 8
+  },
+  "23-7": {
+   "manytx_links": 132,
+   "new_links": 9
+  },
+  "24-13": {
+   "manytx_links": 124,
+   "new_links": 9
+  },
+  "24-16": {
+   "manytx_links": 123,
+   "new_links": 9
+  },
+  "24-5": {
+   "manytx_links": 131,
+   "new_links": 9
+  },
+  "24-6": {
+   "manytx_links": 133,
+   "new_links": 9
+  },
+  "3-2": {
+   "manytx_links": 109,
+   "new_links": 21
+  }
+ },
+ "sha256": {}
+}
