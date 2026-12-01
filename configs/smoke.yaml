@@ -1,0 +1,31 @@
+# Tiny settings for a local end-to-end run on the synthetic dataset (CPU, a few minutes). Not for results.
+paths:
+  cache_dir: runs/smoke/cache
+  out_dir: runs/smoke/out
+  local_dir: null
+  lockbox_dir: runs/smoke/lockbox
+data:
+  held_rx: ["6-6", "7-7"]
+  min_per_day: 100
+protocol:
+  n_folds: 2
+  n_claimed: 10
+  n_val_rx: 2
+  slots_per_link: 8
+  cal_slots: 600
+  look_slots: 4
+training:
+  device: cuda          # falls back to the CPU only when no GPU is visible
+  crnn: {epochs: 2, batch_devices: 16, val_from: 1}
+  spec: {steps: 60, tx_per_batch: 16}
+  oracle: {steps: 60, batch: 64}
+  seeds: [0]
+backend:
+  plda_dim: 16
+  bank_per_device_day: 20
+  ref_per_rx: 200
+eval:
+  n_boot: 50
+attack:
+  per_pair: 4
+  attackers_per_link: 2

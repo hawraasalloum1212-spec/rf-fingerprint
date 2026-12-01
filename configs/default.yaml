@@ -1,0 +1,128 @@
+# Default configuration of every experiment. Every value here is fixed in PREREGISTRATION.md before the locked test.
+# Paths are for Google Colab with Google Drive mounted at /content/drive. Override with --set key=value or another YAML.
+
+paths:
+  manytx_zip: /content/drive/MyDrive/rf_project/ManyTx.pkl.zip      # WiSig ManyTx (Hanna et al., 2022)
+  cache_dir: /content/drive/MyDrive/rf_project/rffa_cache           # flat memory-mapped copy of ManyTx + features
+  out_dir: /content/drive/MyDrive/rf_project/rffa_runs              # models, embeddings, per-trial scores, results
+  local_dir: /content/rffa_local                                    # fast Colab disk (copies of the cache)
+  brisc_means: /content/drive/MyDrive/rf_project/eda_outputs/brisc_pos1_config_means.npz   # RIS responses (BRISC)
+  lockbox_dir: /content/drive/MyDrive/rf_project/rffa_lockbox       # the locked final test (never read before the freeze)
+
+data:
+  eq: 0                         # 0 = raw packets (both tracks: raw beats the dataset's equalized packets)
+  train_days: [0, 1]            # 2021_03_01, 2021_03_08
+  enroll_day: 2                 # 2021_03_15 (enrollment and same-day tests; also a training day for training devices)
+  test_day: 3                   # 2021_03_23 (week-later tests)
+  held_rx: ["14-7", "19-2", "20-1", "3-19"]   # receivers never trained on (Hawraa nb 03, seed 0)
+  min_per_day: 100              # a device needs this many packets on every day to be eligible
+
+protocol:
+  n_folds: 5                    # device folds of 30 unseen devices (120 training devices each)
+  fold_seed: 500
+  n_claimed: 15                 # unseen devices that are enrolled and claimed; the other 15 are unseen attackers
+  val_dev_frac: 0.2             # stage 1: training devices held out to choose the stopping epoch
+  n_val_rx: 3                   # stage 1: training receivers held out to choose the stopping epoch
+  enroll_first: 20              # the first 20 packets of an enrollment-day cell are reserved for templates
+  enroll_second: 10             # the first 10 packets of a second-session cell are reserved for templates
+  variants:                     # template variants: list of [day, packets]; "matched" = at the query's receiver
+    two:        {where: matched, parts: [[2, 10], [1, 10]]}   # the final design: two sessions at the receiver
+    two_small:  {where: matched, parts: [[2, 5], [1, 5]]}     # Hawraa nb 29: 5 + 5 is enough
+    one:        {where: matched, parts: [[2, 20]]}            # one session
+    pooled:     {where: pooled,  parts: [[2, 10], [1, 10]]}   # blended over the training receivers (Hawraa nb 13 to 24)
+  slots_per_link: 40            # genuine trials per (claimed device, receiver); as many impostor trials per protocol
+  cal_slots: 6000               # calibration impostor trials (training devices, enrollment day, training receivers)
+  look_near: 2                  # look-alike attackers per claimed device (nearest in hardware-feature space)
+  look_slots: 20                # look-alike trials per (claimed device, look-alike, receiver)
+  m_list: [1, 4]                # packets per decision
+
+features:
+  lag: 20                       # 802.11 short training field period at 25 Msps
+  psd_bins: 64
+
+training:
+  device: cuda
+  crnn:                         # Hawraa nb 11 to 20: CNN then BiLSTM + hardware branch
+    epochs: 8
+    batch_devices: 64           # P devices x M packets x 2 receiver-day groups = 512
+    packets_per_device: 4
+    lr: 0.002
+    weight_decay: 0.01
+    pct_start: 0.25
+    arc_s: 30.0
+    arc_m: 0.30
+    supcon_tau: 0.1
+    supcon_w: 1.0
+    feat_drop: 0.2
+    ema: 0.99
+    val_from: 2
+    emb: 128
+    hid: 128
+    use_hw: true
+    tgn: true
+    grouped: true
+    refit: true                 # retrain on all training devices and receivers up to the validated epoch
+  spec:                         # Zahraa nb 37 to 50: CNN on the log spectrum, cross-day contrastive loss
+    steps: 4000
+    lr: 0.0003
+    scale: 16.0
+    supcon_tau: 0.1
+    supcon_w: 1.0
+    tx_per_batch: 64
+    per_day: 2
+    clip: 5.0
+    channel_aug: true
+    emb: 128
+  oracle:                       # literature comparator (Sankhe et al., 2019 style CNN, softmax)
+    steps: 3000
+    lr: 0.001
+    batch: 256
+  seeds: [0, 1]
+
+backend:
+  plda_dim: 96                  # Hawraa nb 21 and 24: the setting chosen on validation in 4 of 5 folds
+  bank_per_device_day: 60
+  ref_per_rx: 2000              # unlabeled training-device packets per receiver for centering and the quality check
+
+quality:
+  rate: 10                      # percent of reference packets rejected by construction
+  mode: per_rx                  # none | global | per_rx  (Hawraa nb 29: per receiver is fair across receivers)
+
+systems:                        # the candidates compared by the selection rule (PREREGISTRATION.md, section 4)
+  crnn_cos:   {families: [[crnn, cos]]}
+  crnn_plda:  {families: [[crnn, plda]]}
+  spec_cos:   {families: [[spec, cos]]}
+  spec_plda:  {families: [[spec, plda]]}
+  fusion_cos: {families: [[crnn, cos], [spec, cos]]}
+  fusion_plda: {families: [[crnn, plda], [spec, plda]]}
+
+selection:
+  main_protocols: ["week/seen-rx", "week/unseen-rx"]
+  max_attack_accept: 0.30       # strongest copy attack accepted at the 1% FAR threshold
+  simpler_margin: 0.003         # prefer the simpler system when its EER is within 0.3 points
+
+eval:
+  far_targets: [0.01, 0.001]
+  n_boot: 1000
+  boot_seed: 7
+
+attack:
+  per_pair: 10                  # forged packets per (claimed device, attacker, receiver)
+  listen_max: 50                # packets the attacker records of each device
+  gain_clip_db: 30.0
+  band_mhz: 8.5
+  noise_mhz: [9.5, 12.0]
+
+ris:
+  snr_db: [20, 10, 0]
+  codebook_size: 64
+  taps: 40
+  pre_taps: 4
+  subcarrier_slice: [57, 121]
+  subcarrier_spacing: 312500.0
+
+lockbox:
+  wisig_repo: https://github.com/WiSig-dataset/wisig-subset-creation
+  per_link: 50                  # packets per (transmitter, receiver, day), as ManyTx
+  min_link: 20                  # a link counts as present with at least this many packets
+  min_rx_per_device: 2          # a claimed device needs enrollment and test packets at this many lockbox receivers

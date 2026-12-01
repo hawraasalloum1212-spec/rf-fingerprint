@@ -1,0 +1,21 @@
+# environments
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# data and large outputs never go into git (they live on Google Drive)
+data/
+cache/
+runs/
+runs_*.log
+*.npy
+*.npz
+*.pkl
+*.pt
+*.zip
+!tests/fixtures/*.npz
+
+# the locked test data (only the manifest, the freeze record and the access log are committed)
+lockbox/data/

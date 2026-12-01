@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Open-set RF fingerprint authentication on WiSig: a merged CRNN and spectrum system evaluated on a locked test set"
+authors:
+  - given-names: Aya
+    family-names: Oueidat
+  - given-names: Hawraa
+    family-names: Salloum
+  - given-names: Zahraa
+    family-names: Salloum
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+references:
+  - type: article
+    title: "WiSig: A Large-Scale WiFi Signal Dataset for Receiver and Channel Agnostic RF Fingerprinting"
+    authors:
+      - family-names: Hanna
+        given-names: Samer
+      - family-names: Karunaratne
+        given-names: Samurdhi
+      - family-names: Cabric
+        given-names: Danijela
+    journal: "IEEE Access"
+    year: 2022
+  - type: conference-paper
+    title: "ORACLE: Optimized Radio clAssification through Convolutional neuraL nEtworks"
+    authors:
+      - family-names: Sankhe
+        given-names: Kunal
+    conference:
+      name: "IEEE INFOCOM"
+    year: 2019

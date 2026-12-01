@@ -1,0 +1,146 @@
+# Open-set RF fingerprint authentication on WiSig
+
+**Can a WiFi access point tell a device it has never been trained on from an impostor, a week after enrollment, at a
+receiver it may never have seen, and does that survive an attacker who copies the device's spectrum?**
+
+This repository merges two project tracks into one pipeline and evaluates it on a **locked test set** that no part of
+the development ever read:
+
+| from Hawraa's track (30 notebooks) | from Zahraa's track (68 notebooks) |
+|---|---|
+| CRNN on raw IQ + 94 hardware measurements, ArcFace + receiver-matched contrastive loss, TGn channel augmentation | spectrum CNN with a cross-day contrastive loss, multipath augmentation |
+| templates at the verifying receiver from two sessions, embedding averaging, PLDA back-end | packet quality check ("ask again"), CNN + CRNN fusion |
+| calibrated thresholds from impostors only, device-level bootstrap, 5 device folds | non-ML baseline (CFO + spectrum template), copy attack, RIS emulation, 8-bit edge model |
+
+The two tracks disagree on one consequential point: Zahraa's fusion of the spectrum CNN with the CRNN lowered the EER
+(6.1 % → 5.0 %) but accepted 42 % of copied packets, against 22.5 % for Hawraa's CRNN system, and Hawraa's own test of
+the same fusion found no gain. Here both are scored on identical trials and a **pre-registered rule** (accuracy under a
+security bar) decides. See [`PREREGISTRATION.md`](PREREGISTRATION.md).
+
+> **Results:** filled in by `scripts/report.py` → [`results/tables.md`](results/tables.md) (development, 5 folds) and
+> [`results/lockbox/`](results/lockbox) (locked test, run once). Nothing in this README is a result until those files exist.
+
+## Repository layout
+
+```
+configs/default.yaml        every setting (paths, protocol, training, back-end, selection rule, attack, RIS, lockbox)
+configs/smoke.yaml          tiny settings for the synthetic smoke test
+src/rffa/                   the package
+  data.py                   ManyTx -> flat memory-mapped cache, Dataset with (tx, rx, day) cells
+  features.py               94 hardware measurements (waveform, PSD, short-training-field), non-ML quantities
+  protocol.py               device folds, receivers, days, matched templates, trials, leakage assertions
+  models.py, losses.py      CrnnHW, SpecCNN, OracleCNN; ArcFace, masked SupCon, cross-day SupCon
+  train.py                  training of the three families, Encoder (packets -> embeddings)
+  backend.py                receiver centering, cosine, PLDA, families, fusion systems
+  quality.py                packet quality check (global / per receiver)
+  evaluate.py, metrics.py   calibrated thresholds, EER/TAR/FAR, look-alikes, coverage, bootstrap, paired folds
+  baselines.py              non-ML and LDA comparators
+  attacks.py, ris.py        spectrum-copy attack; BRISC RIS emulation
+  lockbox.py                manifest from counts only, freeze/verify, guarded download, access log
+scripts/                    one script per step (see "Reproduce")
+notebooks/                  thin Colab runners for the scripts
+tests/                      pytest: metrics, leakage guards, signal operations, PLDA, the lockbox guard
+results/                    committed outputs: tables.md, summary.json, selection.json, figures/, lockbox/
+lockbox/                    manifest.json, FROZEN.json, ACCESS_LOG.md (the locked test's paper trail)
+docs/                       research problem, rubric map, data and model cards, negative results, contributions
+archive/                    the original notebooks of both tracks (provenance of every design choice)
+```
+
+## Reproducing the results (for reviewers)
+
+You need a Google account with Colab (a free T4 GPU is enough) and the project's data folder `rf_project` (shared with you).
+It holds the two inputs: `ManyTx.pkl.zip` (WiSig ManyTx, 2.6 GB) and `eda_outputs/brisc_pos1_config_means.npz` (RIS responses).
+
+**1. Make the data visible to Colab (once).** Colab sees only your own *My Drive*. In Google Drive open
+*Shared with me*, right-click `rf_project` → **Organize → Add shortcut → My Drive**. Viewer access is enough: nothing is
+written into the shared folder if you follow step 3.
+
+**2. Open the notebooks from GitHub** (Runtime → Change runtime type → **T4 GPU**, then Runtime → Run all):
+
+| notebook | open in Colab |
+|---|---|
+| 00 setup and smoke test | [link](https://colab.research.google.com/github/hawraasalloum1212-spec/rf-fingerprint/blob/main/notebooks/00_setup_and_smoke_test.ipynb) |
+| 01 data and cross-validation | [link](https://colab.research.google.com/github/hawraasalloum1212-spec/rf-fingerprint/blob/main/notebooks/01_data_and_cross_validation.ipynb) |
+| 02 attack, RIS, edge, ablations, report | [link](https://colab.research.google.com/github/hawraasalloum1212-spec/rf-fingerprint/blob/main/notebooks/02_security_constraint_responsible_ml.ipynb) |
+| 03 locked test | [link](https://colab.research.google.com/github/hawraasalloum1212-spec/rf-fingerprint/blob/main/notebooks/03_locked_test.ipynb) |
+
+**3. Choose where outputs go.** The first code cell of every notebook has two lines:
+
+```python
+DATA_DIR = "/content/drive/MyDrive/rf_project"   # where ManyTx.pkl.zip is (the shortcut from step 1)
+OUT_DIR  = "/content/drive/MyDrive/rf_project"   # where the cache, models and results are written
+```
+
+As a reviewer, keep `DATA_DIR` and set `OUT_DIR = "/content/drive/MyDrive/rf_review"` (any folder in your own Drive, about
+5 GB free). Your rerun then never touches the authors' files. If the folder is in a Shared Drive instead, use
+`DATA_DIR = "/content/drive/Shareddrives/<drive name>/rf_project"`.
+
+**4a. Quick check (about one hour).** Run notebook 00 (unit tests and a synthetic end-to-end run). In notebook 01,
+run the setup and `prepare_data.py` cells, then replace the cross-validation cell by
+
+```python
+!python scripts/run_cv.py --folds 0
+!python scripts/compare_reproduction.py
+```
+
+`compare_reproduction.py` compares every system's fold-0 main EER with the committed `results/summary.json` and prints
+`REPRODUCED within tolerance` or the rows that are outside it.
+
+**4b. Full rerun (about 7 hours, resumable).** Run notebooks 01 and 02 completely, then `!python scripts/compare_reproduction.py`
+(all folds: per-fold and mean tolerance) and `!python scripts/report.py --dest /content/check`; `/content/check/selection.json`
+must select the same system as the committed `results/selection.json`. A disconnect costs nothing: rerun the notebook,
+finished networks and folds are skipped.
+
+**5. The locked test.** It is evaluated once by the authors; its paper trail is committed: `lockbox/manifest.json`
+(chosen from packet counts only), `lockbox/FROZEN.json` (hashes of the code at the freeze), `lockbox/ACCESS_LOG.md`
+(every freeze, download and evaluation) and `results/lockbox/`. To check that the commit you are looking at is the frozen
+code, run in a checkout of the tag `lockbox-freeze`:
+
+```python
+!python -c "import sys; sys.path.insert(0, 'src'); from rffa.lockbox import verify_freeze; print(verify_freeze()['frozen_at'])"
+```
+
+An independent rerun of the locked test is possible (notebook 03 from the download cell on) but is refused unless a reason
+is given (`--rerun-reason "reviewer reproduction"`), and the reason is logged.
+
+**6. Tracing a number to its inputs.** Every row of `results/tables.md` comes from `results/summary.json`, which aggregates
+`<OUT_DIR>/rffa_runs/results/cv/fold<k>.json`. Each fold file stores the configuration hash (`config_hash`, from
+`configs/default.yaml` plus overrides), the networks' training settings and curves, and the trial counts; the per-trial
+scores are in `scores_fold<k>.npz`, the trained networks in `rffa_runs/models/fold<k>/`, the fold's devices and receivers in
+`rffa_runs/folds/fold<k>.json`, and the data audit in `results/data_audit.json`.
+
+## Reproduce (all steps, for the authors)
+
+Everything runs on Google Colab with a T4 GPU and the project folder on Google Drive (`MyDrive/rf_project`, which holds
+`ManyTx.pkl.zip` and the BRISC file). Paths are in `configs/default.yaml`. Each step resumes after a disconnect.
+
+| step | command | time (T4) | writes |
+|---|---|---|---|
+| 0 | `python -m pytest` and `python scripts/smoke_test.py --fresh` | 3 min (2.5 min measured on an RTX 5060 laptop GPU) | `runs/smoke/` |
+| 1 | `python scripts/prepare_data.py` | 15 min | cache + `results/data_audit.json` |
+| 2 | `python scripts/run_cv.py` | 2.5 h | per-fold networks, embeddings, results |
+| 3 | `python scripts/run_attack.py` | 30 min | attack results |
+| 4 | `python scripts/run_ris.py`, `run_edge.py --folds 0`, `run_explain.py --folds 0` | 1 h | constraint, edge, occlusion |
+| 5 | `python scripts/run_train_ablation.py --folds 0 1 2` | 1.5 h | training-recipe ablations |
+| 6 | `python scripts/report.py` | 1 min | `results/` tables, figures, **selection** |
+| 7 | `python scripts/lockbox_index.py` → fill `PREREGISTRATION.md` §6 → `python scripts/freeze.py` → commit + tag | — | `lockbox/` |
+| 8 | `python scripts/lockbox_download.py` then `python scripts/run_lockbox.py` (once) | 1.5 h | `results/lockbox/` |
+
+The notebooks `notebooks/00` to `03` run exactly these commands. Locally (with an NVIDIA GPU):
+`pip install -e .[dev]`, then the same commands with `--config` pointing at a YAML that sets the paths.
+
+**Tolerance of a rerun.** cuDNN LSTMs are not bit-exact across GPUs; Hawraa nb 29 saw a near-tied PLDA setting flip on
+another Colab machine (0.008 EER on one fold). A rerun is a reproduction if the main EER of every candidate is within
+0.5 points per fold and 0.3 points on the 5-fold mean, and the selection is unchanged.
+
+## How the locked test stays untouched
+
+1. Its receivers and devices are chosen from **packet counts** only (`lockbox_index.py`).
+2. `freeze.py` hashes `src/`, `configs/`, `scripts/` and the preregistration into `lockbox/FROZEN.json`.
+3. `lockbox.download()` and `run_lockbox.py` call `verify_freeze()`: any changed file refuses the download and the run.
+4. Every freeze, download and evaluation is appended to `lockbox/ACCESS_LOG.md`; a second evaluation needs a stated reason.
+
+## Authors
+
+Aya Oueidat, Hawraa Salloum, Zahraa Salloum — EECE 490/690. Who did what: [`docs/contributions.md`](docs/contributions.md).
+Data: WiSig (Hanna, Karunaratne, Cabric, IEEE Access 2022) and BRISC. License: MIT.

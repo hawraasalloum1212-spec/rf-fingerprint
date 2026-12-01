@@ -1,0 +1,10 @@
+# Tested on Google Colab (Python 3.12, CUDA T4). torch is preinstalled on Colab; do not reinstall it there.
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+scikit-learn>=1.3
+pyyaml>=6.0
+torch>=2.1
+matplotlib>=3.7
+gdown>=5.1      # only for the locked test download (scripts/lockbox_download.py)
+pytest>=7.4     # only for the tests
