@@ -1,0 +1,57 @@
+{
+ "rule": "eligible if the strongest copy attack is accepted at most max_attack_accept of the time; among eligible, lowest main EER (1 packet); a simpler eligible system within simpler_margin of the best wins",
+ "settings": {
+  "main_protocols": [
+   "week/seen-rx",
+   "week/unseen-rx"
+  ],
+  "max_attack_accept": 0.3,
+  "simpler_margin": 0.003
+ },
+ "table": [
+  {
+   "system": "crnn_cos",
+   "main_EER_m1": 0.05306015806671884,
+   "strongest_attack_accept": 0.18565844526296088,
+   "eligible": true,
+   "simplicity": 2
+  },
+  {
+   "system": "crnn_plda",
+   "main_EER_m1": 0.04431825676771641,
+   "strongest_attack_accept": 0.20301626039656914,
+   "eligible": true,
+   "simplicity": 3
+  },
+  {
+   "system": "fusion_cos",
+   "main_EER_m1": 0.05002294713441553,
+   "strongest_attack_accept": 0.26373986158533946,
+   "eligible": true,
+   "simplicity": 4
+  },
+  {
+   "system": "fusion_plda",
+   "main_EER_m1": 0.04225341028663597,
+   "strongest_attack_accept": 0.4038906973874382,
+   "eligible": false,
+   "simplicity": 5
+  },
+  {
+   "system": "spec_cos",
+   "main_EER_m1": 0.058944474035921804,
+   "strongest_attack_accept": 0.4771187088063867,
+   "eligible": false,
+   "simplicity": 2
+  },
+  {
+   "system": "spec_plda",
+   "main_EER_m1": 0.052231548170835126,
+   "strongest_attack_accept": 0.6166349155939829,
+   "eligible": false,
+   "simplicity": 3
+  }
+ ],
+ "lowest_EER_eligible": "crnn_plda",
+ "selected": "crnn_plda"
+}

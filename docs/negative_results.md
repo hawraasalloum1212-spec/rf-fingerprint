@@ -1,4 +1,24 @@
-# Ideas tested in the tracks and not carried into this repository
+# Negative and null results
+
+## Found in this repository's development runs
+
+Same trials for every comparison (`results/tables.md`; 5 folds unless stated). "Points" are percentage points of the main
+EER with one packet unless stated.
+
+| idea | result | where |
+|---|---|---|
+| fusing the spectrum CNN with the CRNN (`fusion_plda` against `crnn_plda`) | 0.21 points lower EER, not significant (lower in 3 of 5 folds, p = 0.46), but 40.4 % of the strongest copies accepted against 20.3 %: excluded by the pre-registered rule | Systems, Selection |
+| PLDA on spectrum-based systems | lowers the EER but raises copy acceptance a lot (spectrum CNN 47.7 → 61.7 %, fusion 26.4 → 40.4 %); for the CRNN only 18.6 → 20.3 % | Spectrum-copy attack |
+| spectrum template in the non-ML comparator | worse than the CFO alone on training devices in every fold (EER about 32 % against 17 %); tuning chose CFO only in 5 of 5 folds | note under Systems |
+| per-receiver quality check instead of one global check | +0.30 points for the global check, worse in only 2 of 5 folds: no clear gain | Ablations |
+| averaging embeddings over 4 packets instead of averaging scores | score averaging is 0.22 points better (embedding averaging worse in 4 of 5 folds) | Ablations |
+| a second CRNN (2 seeds instead of 1) | +0.18 points with PLDA (better in 2 of 3 folds), +0.44 with cosine (3 of 3): small, a single CRNN is a half-cost option | Training-recipe ablations (folds 0–2) |
+| TGn multipath augmentation | +0.36 points without it, but better without it in 1 of 3 folds: weak support | Training-recipe ablations (folds 0–2) |
+| a randomly configured RIS | worse than no RIS (10 dB: 16.7 % against 12.4 %); only the adaptive configuration helps (8.3 %) | RIS constraint |
+| the quality check at 10 dB SNR without the RIS | the packets that pass are not more accurate (13.6 % against 12.4 % for all); its value there is refusing 69 % of packets | RIS constraint |
+| 8-bit dynamic quantization for speed | halves the CRNN's memory with no accuracy loss (+0.06 points), but makes it slower on a CPU (8.6 against 5.0 ms per packet, fold 0) | 8-bit edge deployment |
+
+## Ideas tested in the tracks and not carried into this repository
 
 Every entry was tested with a control in the original notebooks (`archive/`). They are not rerun here; they explain why
 the final design is as simple as it is. H = Hawraa's notebooks (`archive/Hawraa`), Z = Zahraa's (`archive/Zahraa`).

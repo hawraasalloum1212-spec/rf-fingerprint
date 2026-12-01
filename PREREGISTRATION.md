@@ -85,9 +85,46 @@ The selection uses development folds only. The locked test does not take part in
 
 ## 6. Completed after the development results, before the freeze
 
-* Development results file: `results/tables.md` — TO FILL (commit hash)
-* Selected system (from `results/selection.json`): TO FILL
-* Its development main EER and 90 % device-bootstrap interval: TO FILL
-* H4 acceptance band for the locked test (interval widened by 2 points): TO FILL
-* Locked-test size from `lockbox/manifest.json` (receivers, claimed devices, attackers): TO FILL
-* Any deviation from sections 1 to 5, with its reason: TO FILL (write "none" if none)
+* **Development results:** `results/tables.md`, `results/summary.json` and `results/selection.json`, committed together
+  with this section (`git log -1 -- results/tables.md` gives the commit). They aggregate the fold files of the runs with
+  configuration hash `bd04531ea800` (code `ff25380`): 5 folds of `run_cv.py` and `run_attack.py`, 5 folds of
+  `run_ris.py`, fold 0 of `run_edge.py` and `run_explain.py`, folds 0 to 2 of `run_train_ablation.py`.
+* **Selected system** (`results/selection.json`, rule of section 4): **`crnn_plda`**: 2 CRNN networks (seeds 0 and 1,
+  raw IQ + hardware branch), embeddings averaged, PLDA back-end, matched two-session templates, per-receiver quality
+  check. Eligible: `crnn_cos` (18.6 % of the strongest copies accepted), `crnn_plda` (20.3 %), `fusion_cos` (26.4 %).
+  Not eligible: `fusion_plda` (40.4 %), `spec_cos` (47.7 %), `spec_plda` (61.7 %). `crnn_plda` has the lowest main EER
+  of the eligible systems; no simpler eligible system is within 0.3 points (`crnn_cos` is 0.87 points higher).
+* **Its development numbers:** main EER (one packet) **4.43 ± 0.62 %** over folds (4.93, 3.32, 5.03, 4.23, 4.65); TAR at
+  1 % FAR 87.4 %; FAR at the calibrated 1 % threshold 1.07 %; strongest copy accepted 20.3 % (13.6 to 23.4 % over folds).
+  90 % device-bootstrap interval, mean over folds of each fold's interval: **3.66 to 6.61 %** (per fold: 3.78–7.08,
+  3.35–5.39, 3.52–7.89, 3.57–5.99, 4.08–6.68). The bootstrap resamples claimed devices on the trials of the two week
+  protocols pooled; its centre (5.0 %) is above the main EER, which averages the EERs of the two protocols, because
+  pooling mixes the score scales of seen and unseen receivers. The main EER lies inside the interval.
+* **H4 acceptance band for the locked test: 1.66 to 8.61 %** (the interval above widened by 2 points on each side).
+  The statistic is the main EER of `crnn_plda` with one packet on the locked test, mean over the 5 fold runs of
+  `run_lockbox.py`, with thresholds re-estimated at the new receivers as in section 5. Inside the band: H4 holds. Above
+  8.61 %: the development folds over-fitted the ManyTx receivers and the claims are limited to them. Below 1.66 %: reported
+  as suspicious and checked for leakage before it is reported as a result.
+* **Locked-test size** from `lockbox/manifest.json` (receivers, claimed devices, attackers): TO FILL after
+  `scripts/lockbox_index.py` (packet counts only), before `scripts/freeze.py`.
+* **Development outcome of H1 to H3** (recorded before the locked test, `results/tables.md`):
+  * H1 supported: `crnn_plda` is lower than every comparator in 5 of 5 folds (hand-crafted LDA +5.36 points, ORACLE-style
+    CNN +8.74, non-ML +9.39; paired t p ≤ 0.004).
+  * H2 negative on security: `fusion_plda` is 0.21 points lower than `crnn_plda` (lower in 3 of 5 folds, p = 0.46, inside
+    the fold spread) and accepts 40.4 % of the strongest copies, so the simpler CRNN is preferred. The fusion averages 4
+    networks against 2, so even its small gain may partly be ensemble size.
+  * H3 for `crnn_plda`: needed are the two-session templates (one session +3.08 points, pooled sessions +2.46, worse in
+    5 of 5 folds), the quality check (none +1.75, 5 of 5) and PLDA (cosine +0.87, 5 of 5). Not shown to be needed: the
+    per-receiver check against a global one (+0.30, worse in 2 of 5) and embedding averaging at 4 packets (score averaging
+    is 0.22 points better, embedding averaging worse in 4 of 5). The smaller two-session template costs +0.12 (4 of 5).
+* **Deviations from sections 1 to 5:** none in the data, protocol, candidates, selection rule or locked-test design.
+  Changes made after the development results were seen, none of which changes a number or the selection:
+  1. `scripts/report.py` was extended (edge, band-occlusion and one-vs-two-network tables, the EER among packets that
+     pass the check in the RIS table, a note on the non-ML weight, two figures). `selection.json` is identical to the one
+     written on Colab before the change.
+  2. Descriptive analyses added after the fact and not used for selection: one CRNN against two (from the training
+     ablation's base arm), and the RIS EER among packets that pass the check.
+  3. The non-ML comparator's weight, tuned on training devices as planned, was CFO only in all 5 folds; the `nonml` and
+     `nonml_cfo_only` rows are therefore identical.
+  4. The configuration hash includes the data and output folders, so a rerun with another `OUT_DIR` shows a different
+     hash with identical settings; settings are compared by content (`configs/default.yaml`), not by hash.

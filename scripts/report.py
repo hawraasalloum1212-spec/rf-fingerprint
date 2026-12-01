@@ -64,6 +64,12 @@ def main():
                 table[k] = main
                 lines.append(f"| {name} | {m} | {ms(main)} | {ms(tar)} | {ms(far)} | {ms(look)} | {ms(per['week/seen-rx'])} | "
                              f"{ms(per['week/unseen-rx'])} | {ms(per['same-day/seen-rx'])} |")
+    w_chosen = [r["baselines"].get("nonml_tuning", {}).get("chosen_w") for r in cv]
+    if any(w is not None for w in w_chosen):
+        out["nonml_chosen_w"] = w_chosen
+        lines += ["", f"`nonml`: the weight w of the CFO distance was tuned on training devices only; chosen per fold: {w_chosen}. "
+                      "w = 1000 means CFO only (the spectrum template made the training-device EER worse), so when it is chosen in "
+                      "every fold the `nonml` and `nonml_cfo_only` rows are identical by construction."]
     # ---- attack
     if att:
         lines += ["", "## Spectrum-copy attack (accepted at the calibrated 1% FAR threshold, among packets that pass the check)", "",
@@ -138,15 +144,63 @@ def main():
             lines += ["", f"## {title}", "", f"{len(rs)} fold file(s); full numbers in summary.json under `{step}`."]
             if step == "ris":
                 conds = list(rs[0]["conditions"])
-                lines += ["", f"| condition | {ref} main EER | pass rate of the check |", "|---|---|---|"]
+                lines += ["", f"Main EER of {ref}, one packet. Only the tested packets pass through the RIS; templates and thresholds "
+                              "are those set without it. 'all packets' scores every packet; 'packets that pass' scores only those the "
+                              "quality check accepts (the others are sent again).", "",
+                          f"| condition | all packets | packets that pass | pass rate of the check |", "|---|---|---|---|"]
                 for c in conds:
-                    lines.append(f"| {c} | {ms([r['conditions'][c][ref]['main_EER'] for r in rs])} | {ms([r['conditions'][c]['pass_rate'] for r in rs])} |")
+                    wc = [r["conditions"][c][ref].get("with_check", {}).get("EER", np.nan) for r in rs]
+                    wc_txt = ms(wc) if np.isfinite(np.asarray(wc, float)).any() else "none pass"
+                    lines.append(f"| {c} | {ms([r['conditions'][c][ref]['main_EER'] for r in rs])} | {wc_txt} | "
+                                 f"{ms([r['conditions'][c]['pass_rate'] for r in rs])} |")
             if step == "train_ablation":
-                lines += ["", "| arm | crnn_plda m=1 main EER | diff vs base (points) |", "|---|---|---|"]
+                lines += ["", "One CRNN (seed 0), each arm retrained without one part of the recipe.", "",
+                          "| arm | crnn_plda m=1 main EER | diff vs base (points) | folds worse |", "|---|---|---|---|"]
                 for arm in rs[0]["arms"]:
-                    v = [r["arms"][arm]["crnn_plda|m1"]["main_EER"] for r in rs]
-                    b = [r["arms"]["base"]["crnn_plda|m1"]["main_EER"] for r in rs]
-                    lines.append(f"| {arm} | {ms(v)} | {100 * np.mean(np.asarray(v) - np.asarray(b)):+.2f} |")
+                    v = np.asarray([r["arms"][arm]["crnn_plda|m1"]["main_EER"] for r in rs])
+                    b = np.asarray([r["arms"]["base"]["crnn_plda|m1"]["main_EER"] for r in rs])
+                    lines.append(f"| {arm} | {ms(v)} | {100 * np.mean(v - b):+.2f} | {int((v > b).sum())}/{len(v)} |")
+                # one network against the two of the candidate (same folds, same trials)
+                cvf = {r["fold"]: r for r in cv}
+                lines += ["", "One CRNN (the base arm, seed 0) against the two CRNNs of the candidate systems (same folds and trials).", "",
+                          "| system | packets | 1 CRNN | 2 CRNN | gain of the second network (points) | folds where 2 are better |",
+                          "|---|---|---|---|---|---|"]
+                one_two = {}
+                for sname in ("crnn_cos", "crnn_plda"):
+                    for m in m_list:
+                        k = f"{sname}|m{m}"
+                        pairs = [(r["arms"]["base"][k]["main_EER"], cvf[r["fold"]]["candidates"][k]["main_EER"])
+                                 for r in rs if r["fold"] in cvf and k in r["arms"]["base"]]
+                        if not pairs:
+                            continue
+                        one, two = np.asarray(pairs).T
+                        one_two[k] = {"one": one.tolist(), "two": two.tolist()}
+                        lines.append(f"| {sname} | {m} | {ms(one)} | {ms(two)} | {100 * np.mean(one - two):+.2f} | {int((two < one).sum())}/{len(one)} |")
+                out["one_vs_two_crnn"] = one_two
+            if step == "edge":
+                for r in rs:
+                    lines += ["", f"Fold {r['fold']}: dynamic 8-bit quantization of the dense and LSTM layers, CPU, one thread.", "",
+                              "| network | MB 32-bit | MB 8-bit | ms/packet 32-bit (1 / batch 256) | ms/packet 8-bit (1 / batch 256) |",
+                              "|---|---|---|---|---|"]
+                    for n, v in r["networks"].items():
+                        lines.append(f"| {n} | {v['MB_fp32']:.2f} | {v['MB_int8']:.2f} | {v['ms_per_packet_fp32_b1']:.2f} / "
+                                     f"{v['ms_per_packet_fp32_b256']:.2f} | {v['ms_per_packet_int8_b1']:.2f} / {v['ms_per_packet_int8_b256']:.2f} |")
+                    lines += ["", "| system | main EER 32-bit | main EER 8-bit | change (points) | TAR@1%FAR 32-bit | TAR@1%FAR 8-bit |",
+                              "|---|---|---|---|---|---|"]
+                    for n, v in r["systems"].items():
+                        lines.append(f"| {n} | {100 * v['main_EER_fp32']:.2f} | {100 * v['main_EER_int8']:.2f} | "
+                                     f"{100 * (v['main_EER_int8'] - v['main_EER_fp32']):+.2f} | {100 * v['TAR@1%FAR_fp32']:.1f} | "
+                                     f"{100 * v['TAR@1%FAR_int8']:.1f} |")
+            if step == "explain":
+                for r in rs:
+                    names = list(r["EER_rise"])
+                    e = r["bands_mhz"]
+                    lines += ["", f"Fold {r['fold']}: rise of the main EER (points, one packet, no quality check) when one band is removed "
+                                  "from templates and tested packets. Base EER: " +
+                              ", ".join(f"{n} {100 * r['base_EER'][n]:.2f}" for n in names) + ".", "",
+                              "| band (MHz) | " + " | ".join(names) + " |", "|---|" + "---|" * len(names)]
+                    for i in range(len(e) - 1):
+                        lines.append(f"| {e[i]:+.2f} to {e[i + 1]:+.2f} | " + " | ".join(f"{100 * r['EER_rise'][n][i]:+.2f}" for n in names) + " |")
     save_json(out, dest / "summary.json")
     save_json(decision, dest / "selection.json")
     (dest / "tables.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
@@ -183,6 +237,33 @@ def figures(out, fdir, ref):
         ax.legend(fontsize=7)
         fig.tight_layout()
         fig.savefig(fdir / "attack.png", dpi=150)
+        plt.close(fig)
+    if out.get("explain"):
+        r = out["explain"][0]
+        e = np.asarray(r["bands_mhz"])
+        mid = (e[:-1] + e[1:]) / 2
+        fig, ax = plt.subplots(figsize=(7, 3.5))
+        for n, v in r["EER_rise"].items():
+            ax.plot(mid, 100 * np.asarray(v), marker="o", ms=3, label=n, lw=2.5 if n == ref else 1)
+        ax.axhline(0, color="k", lw=0.5)
+        ax.set_xlabel("removed band, centre (MHz)")
+        ax.set_ylabel("rise of main EER (points)")
+        ax.legend(fontsize=7)
+        fig.tight_layout()
+        fig.savefig(fdir / "band_occlusion.png", dpi=150)
+        plt.close(fig)
+    if out.get("ris"):
+        rs = out["ris"]
+        fig, ax = plt.subplots(figsize=(7, 3.5))
+        snrs = ["20dB", "10dB", "0dB"]
+        for cond in ("none", "shape", "random", "strongest"):
+            ax.plot(snrs, [100 * np.mean([r["conditions"][f"{cond}|{s}"][ref]["main_EER"] for r in rs]) for s in snrs], marker="o",
+                    label="adaptive (strongest)" if cond == "strongest" else cond)
+        ax.set_xlabel("SNR")
+        ax.set_ylabel(f"{ref} main EER, all packets (%)")
+        ax.legend(fontsize=7)
+        fig.tight_layout()
+        fig.savefig(fdir / "ris.png", dpi=150)
         plt.close(fig)
 
 
