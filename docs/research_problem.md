@@ -15,15 +15,17 @@ workshops) and network operators considering fingerprinting as a second factor n
 * **The receiver is a stronger shortcut than the transmitter.** On WiSig ManyTx a tree probe on hand features reads the
   receiver at 87.7 % but the device across receivers at only 8.7 % (Hawraa nb 02). WiSig (Hanna et al., 2022) was built
   to expose exactly this.
-* **Published WiSig results are not open-set, multi-session verification.** CRODA-ST (Yao et al., 2026) adapts to one
-  target receiver with labelled packets and tests on the same day; DRIFT (2025) and a 2024 domain-adaptation paper add a
-  receiver adversary. None reports a week-later test of devices the network never saw, at new receivers, with thresholds
+* **Published WiSig results are not open-set, multi-session verification.** CRODA-ST (Yao et al., 2026) is open-set,
+  but its known classes were seen in training and it adapts the model to the target receiver with labelled enrollment
+  packets. DRIFT (Pan et al., 2025) adds a receiver adversary, and IB-RFF (Wang et al., IEEE TIFS 2026) an information
+  bottleneck. Both identify transmitters seen in training. None reports a week-later test of devices the network never saw, at new receivers, with thresholds
   fixed in advance, nor the effect of a spectrum-copy attacker on the chosen design.
 
-**Why CRODA-ST and DRIFT are not rerun as comparators** (full argument in `docs/paper.md`, section 5). CRODA-ST adapts
-with labelled packets from the target receiver and tests on the same day. Our protocol has no labels at the point of
-use (unseen devices, possibly new receivers, a week later), so it could only be run with information our system is
-denied. DRIFT's key component, a receiver adversary trained by gradient reversal, was tested as a controlled
+**Why CRODA-ST and DRIFT are not rerun as comparators** (full argument in `docs/paper.md`, section 5). Both CRODA-ST
+and our system use labelled enrollment packets at the verifying receiver. Ours uses them only as templates; the
+networks and the PLDA never change after training. CRODA-ST uses them to adapt the model. A fair comparison would need
+a new protocol in which both get the same enrollment packets, the claimed devices are new and the test is a week later.
+We did not build it, so CRODA-ST remains untested in our setting. DRIFT's key component, a receiver adversary trained by gradient reversal, was tested as a controlled
 substitute (Zahraa nb 60): the receiver probe was already near chance without it (13.6 % against 10 % chance) and the
 adversary did not lower the EER. The strongest comparators actually run are the two tracks' own best systems on
 identical trials, plus a non-ML CFO rule, a hand-crafted LDA and an ORACLE-style CNN.

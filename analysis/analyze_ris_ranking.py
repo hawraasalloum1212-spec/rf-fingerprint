@@ -4,10 +4,14 @@ Reads only results/summary.json (key `ris`, the 5 development folds of scripts/r
 ranks the three systems that were eligible under the security bar (crnn_plda, crnn_cos, fusion_cos) and the excluded
 fusion_plda, and counts in how many folds each beats the selected crnn_plda. No packet is read and nothing is re-scored.
 
-Two EERs per system, both pooled over the two week-later protocols as in the RIS table of results/tables.md:
-  all packets      every tested packet is scored (no quality check)
-  packets that pass  only packets the per-receiver quality check accepts (the others would be sent again)
-At 0 dB no packet passes, so only 'all packets' exists there.
+Two EERs per system, as in the RIS table of results/tables.md. They are not the same statistic:
+  all packets        every tested packet is scored; mean of the two week-later protocols' EERs (main_EER)
+  packets that pass  the trials of the two protocols pooled, keeping only trials whose single drawn packet passes the
+                     per-receiver quality check; a failing packet is dropped, not replaced by another passing packet
+In both, scripts/run_ris.py evaluates with the quality check off, so thresholds and calibration are those of the
+ungated system. Neither column is comparable with the main table's EER. At 0 dB no packet passes, so only 'all
+packets' exists there. Every RIS condition of run_ris.py is shown, including 'shape' (a random configuration's
+spectral shape with its power kept), which the first version of this report left out.
 
 Writes results/ris_ranking.md and results/ris_ranking.json.
 
@@ -25,8 +29,9 @@ RES = ROOT / "results"
 PRIMARY = "crnn_plda"
 ELIGIBLE = ["crnn_plda", "crnn_cos", "fusion_cos"]
 SHOWN = ELIGIBLE + ["fusion_plda"]
-ORDER = ["none|clean", "strongest|20dB", "none|20dB", "random|20dB", "strongest|10dB", "none|10dB", "random|10dB",
-         "strongest|0dB", "none|0dB"]
+ORDER = ["none|clean", "shape|clean", "strongest|20dB", "none|20dB", "shape|20dB", "random|20dB", "strongest|10dB",
+         "none|10dB", "shape|10dB", "random|10dB", "strongest|0dB", "none|0dB", "shape|0dB", "random|0dB"]
+CLEAN_20 = [c for c in ORDER if c.endswith("|clean") or c.endswith("|20dB")]
 
 
 def main():
@@ -36,10 +41,13 @@ def main():
     out = {}
     L = ["# Selection under the RIS constraint (descriptive)", "",
          "Written after the locked test by `analysis/analyze_ris_ranking.py` from `results/summary.json` (`ris`, 5 "
-         "development folds). Main EER in percent, one packet, mean over folds; in brackets, the number of folds in "
-         "which the system is lower than the selected `crnn_plda`. 'pass' = EER on the packets that pass the quality "
-         "check. Templates and thresholds are those set without the RIS. Lowest eligible value per row in bold. "
-         "`fusion_plda` is shown for reference; it is excluded by the security bar.", "",
+         "development folds). EER in percent, one packet, mean over folds; in brackets, the number of folds in which "
+         "the system is lower than the selected `crnn_plda`. 'all' = mean of the two week-later protocols' EERs on "
+         "every packet. 'pass' = EER of the two protocols pooled, on the trials whose packet passes the quality check "
+         "(a failing packet is dropped, not replaced). Templates and thresholds are those set without the RIS and "
+         "without the quality check, so neither column is comparable with the main table's 4.43 %. 'shape' = a random "
+         "configuration's spectral shape with its power kept (left out of the first version of this report). Lowest "
+         "eligible value per row in bold. `fusion_plda` is shown for reference; it is excluded by the security bar.", "",
          "| condition | " + " | ".join(f"{s} all | {s} pass" for s in SHOWN) + " | best eligible (all packets) |",
          "|---|" + "---|" * (2 * len(SHOWN) + 1)]
     for c in ORDER:
@@ -73,10 +81,11 @@ def main():
 
     L += ["", "## Reading", "",
           f"* **Clean and 20 dB: the selection holds.** `crnn_plda` is the best eligible system in every condition; "
-          f"`fusion_cos` is lower in at most {max(out[c]['fusion_cos']['folds_lower_than_primary'] for c in ORDER[:4])} "
+          f"`fusion_cos` is lower in at most {max(out[c]['fusion_cos']['folds_lower_than_primary'] for c in CLEAN_20 if c in out)} "
           "of 5 folds.",
           f"* **10 dB without the adaptive RIS: the selection reverses.** `fusion_cos` is lower than `crnn_plda` "
           f"(no RIS {gap('none|10dB', 'fusion_cos'):+.2f} points, {out['none|10dB']['fusion_cos']['folds_lower_than_primary']}/5 folds; "
+          f"shape-only RIS {gap('shape|10dB', 'fusion_cos'):+.2f}, {out['shape|10dB']['fusion_cos']['folds_lower_than_primary']}/5; "
           f"random RIS {gap('random|10dB', 'fusion_cos'):+.2f}, {out['random|10dB']['fusion_cos']['folds_lower_than_primary']}/5), "
           f"also on the packets that pass ({out['none|10dB']['fusion_cos']['pass']:.2f} vs {out['none|10dB'][PRIMARY]['pass']:.2f} %). "
           "Only about 30 % of packets pass the check there, so this is a regime where the system is barely usable anyway.",

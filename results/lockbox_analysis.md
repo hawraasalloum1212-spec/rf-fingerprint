@@ -20,7 +20,7 @@ TAR@1%FAR uses the threshold that gives exactly 1 % FAR on the tested impostors 
 | nonml | 13.82 ± 1.39 | 15.88 ± 1.27 | 18.89 ± 2.85 | 18.04 ± 3.17 | -0.9 | 19.48 ± 4.16 | 1.15 ± 0.11 |
 | oracle_cos | 13.17 ± 1.18 | 14.50 ± 1.20 | 42.71 ± 8.88 | 23.33 ± 3.28 | -19.4 | 33.57 ± 5.07 | 1.48 ± 0.27 |
 
-For `crnn_plda` the EER rose by 2.58 points (inside the H4 band), but the share of genuine packets accepted at 1 % FAR fell by 31.8 points. EER alone hid this. Of the 9 systems, the PLDA ones lose the most TAR (sections B and C locate and explain it).
+For `crnn_plda` the EER rose by 2.58 points (inside the H4 band), but the share of genuine packets accepted at 1 % FAR fell by 31.8 points. EER alone hid this. The largest TAR losses of the 9 systems are `crnn_plda` (-31.8 points) and `fusion_plda` (-28.4 points). On the spectrum network PLDA does not stand out: `spec_plda` -21.2 against `spec_cos` -21.3 points. Sections B and C locate and explain the loss.
 
 At the threshold the system actually sets, `crnn_plda` accepts 74.2 % of genuine packets but lets through 1.89 % of impostors instead of the promised 1 %: the calibrated threshold is too loose at new receivers, which makes the TAR look better than the oracle 1 % figure.
 
@@ -116,6 +116,8 @@ What this does not establish: the 11 new transmitters are one set of radios from
 | locked, new tx | TAR@1%FAR | 4 | +12.05 | 5/5 | 0.011 |
 | locked, ManyTx | TAR@1%FAR | 4 | +3.13 | 2/5 | 0.419 |
 | locked | FAR at dev. threshold | 4 | -1.88 | 5/5 | 0.003 |
+
+*The two "FAR at dev. threshold" rows are indicative only.* For a fusion system this is not a pure development threshold. At the locked receivers, `evaluate()` re-standardises each family's scores with the locked test's own calibration impostors before averaging them, and the development threshold is then applied to those re-standardised scores. `crnn_plda` gets no such step (one family, raw scores). Part of `fusion_cos`'s advantage in these two rows is therefore a label-free recalibration that the single-family system does not receive. The other rows of this table are unaffected (`docs/known_issues.md`).
 
 Strongest spectrum copy accepted on the locked test: `crnn_plda` 12.56 ± 2.11 (development 20.30). **`fusion_cos` was not attacked on the locked test** (only the primary system was), so its security on new hardware is unknown; in development it accepted 26.4 ± 8.0 % of the strongest copies, the highest of the eligible systems and close to the 30 % bar. The selection is therefore not revised: doing so on the locked test would be selection on the test set, and the security condition that made a system eligible is unmeasured for it. It is the first candidate for a new pre-registered study (section F).
 

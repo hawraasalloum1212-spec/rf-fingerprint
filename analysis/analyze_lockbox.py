@@ -98,10 +98,18 @@ def main():
         js["dev_vs_locked"][s] = {"dev_EER": dev["main_EER"], "locked_EER": le, "dev_TAR1": dev["TAR@1%FAR"],
                                   "locked_TAR1": lt, "locked_TAR_cal": ct, "locked_FAR_cal": cf}
     p = js["dev_vs_locked"][PRIMARY]
+    # the ranking sentence is computed from the table above (a hand-written version once contradicted it)
+    loss = {s: 100 * (np.mean(v["locked_TAR1"]) - np.mean(v["dev_TAR1"])) for s, v in js["dev_vs_locked"].items()}
+    worst = sorted(loss, key=loss.get)[:2]
+    spec_note = (f" On the spectrum network PLDA does not stand out: `spec_plda` {loss['spec_plda']:+.1f} against `spec_cos` "
+                 f"{loss['spec_cos']:+.1f} points." if {"spec_plda", "spec_cos"} <= set(loss) else "")
+    js["largest_TAR_losses"] = {s: loss[s] for s in worst}
     L += ["", f"For `{PRIMARY}` the EER rose by {100 * (np.mean(p['locked_EER']) - np.mean(p['dev_EER'])):.2f} points "
           f"(inside the H4 band), but the share of genuine packets accepted at 1 % FAR fell by "
           f"{100 * (np.mean(p['dev_TAR1']) - np.mean(p['locked_TAR1'])):.1f} points. EER alone hid this. "
-          "Of the 9 systems, the PLDA ones lose the most TAR (sections B and C locate and explain it).", "",
+          f"The largest TAR losses of the {len(loss)} systems are "
+          + " and ".join(f"`{s}` ({loss[s]:+.1f} points)" for s in worst)
+          + f".{spec_note} Sections B and C locate and explain the loss.", "",
           f"At the threshold the system actually sets, `{PRIMARY}` accepts {100 * np.mean(p['locked_TAR_cal']):.1f} % "
           f"of genuine packets but lets through {100 * np.mean(js['dev_vs_locked'][PRIMARY]['locked_FAR_cal']):.2f} % "
           "of impostors instead of the promised 1 %: the calibrated threshold is too loose at new receivers, which "
@@ -217,6 +225,12 @@ def main():
         nb = t["n_lower"] if better == "lower" else t["n_higher"]
         js["fusion_cos_vs_primary"][f"{setting}|{metric}|m{m}"] = t
         L.append(f"| {setting} | {metric} | {m} | {t['mean_diff']:+.2f} | {nb}/{t['n']} | {t['p']:.3f} |")
+    L += ["", "*The two \"FAR at dev. threshold\" rows are indicative only.* For a fusion system this is not a pure "
+          "development threshold. At the locked receivers, `evaluate()` re-standardises each family's scores with the "
+          "locked test's own calibration impostors before averaging them, and the development threshold is then "
+          "applied to those re-standardised scores. `crnn_plda` gets no such step (one family, raw scores). Part of "
+          "`fusion_cos`'s advantage in these two rows is therefore a label-free recalibration that the single-family "
+          "system does not receive. The other rows of this table are unaffected (`docs/known_issues.md`)."]
     att = [f["attack"]["systems"][PRIMARY]["strongest_accept"] for f in folds]
     L += ["", f"Strongest spectrum copy accepted on the locked test: `crnn_plda` {ms(att)} (development 20.30). "
           "**`fusion_cos` was not attacked on the locked test** (only the primary system was), so its security on new "

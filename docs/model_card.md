@@ -35,7 +35,8 @@ sample sd (ddof = 1).
 **Does the choice of `crnn_plda` hold under the RIS?** (`results/ris_ranking.md`, from `analysis/analyze_ris_ranking.py`)
 Yes wherever the table above says "yes": it has the lowest EER of the eligible systems in every clean and 20 dB
 condition, and it is level with `fusion_cos` at 10 dB with the adaptive RIS (8.30 vs 8.48 %). At 10 dB without the
-adaptive RIS the ranking reverses: `fusion_cos` is 0.76 points lower, in 4 of 5 folds. At 0 dB `crnn_cos` is lowest,
+adaptive RIS the ranking reverses: `fusion_cos` is 0.76 points lower with no RIS (4 of 5 folds) and 0.91 points lower
+with the shape-only RIS (5 of 5 folds). At 0 dB `crnn_cos` is lowest,
 but nothing passes the check. Both of those regimes are already marked "no", so the recommendation is unchanged. A
 site that must work at 10 dB without an adaptive RIS should not rely on this ranking. The copy attack was not measured
 under the RIS.

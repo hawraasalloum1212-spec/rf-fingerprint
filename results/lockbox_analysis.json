@@ -399,6 +399,10 @@
    ]
   }
  },
+ "largest_TAR_losses": {
+  "crnn_plda": -31.833955289432847,
+  "fusion_plda": -28.40346775281809
+ },
  "subsets": {
   "crnn_plda|m1": {
    "new_tx": {

@@ -60,14 +60,38 @@ pre-registered metric was not enough.
 Our reproduction (`archive/Zahraa` nb 02–03) confirms this, and finds chance level (6 to 9 %) at another distance.
 That agrees with the about 7 % reported by Zhao et al. [3].
 
-**The receiver is a shortcut.** WiSig [2] was collected with many receivers precisely to expose receiver bias. On
-ManyTx, a tree probe on hand features predicts the receiver with 87.7 % accuracy but the transmitter across receivers
-with only 8.7 % (`archive/Hawraa` nb 02). A classifier trained naively learns the receiver.
+**The channel and the receiver are shortcuts.** Al-Shawabka et al. [8] showed that the wireless channel strongly
+affects what deep RF fingerprinting learns, and that accuracy drops when the test channel differs from the training
+channel. A model trained on one frequency channel can fall to chance on the others [9]. WiSig [2] was collected with
+many receivers precisely to expose receiver bias. On ManyTx, a tree probe on hand features predicts the receiver with
+87.7 % accuracy but the transmitter across receivers with only 8.7 % (`archive/Hawraa` nb 02). A classifier trained
+naively learns the receiver. Hand-designed features that the channel cannot easily change, such as power-amplifier
+nonlinearity with memory [10], are one answer. Our branch of 94 hardware measurements follows the same idea.
 
-**Published WiSig results are not open-set verification over time.** CRODA-ST [4] adapts to one target receiver with
-labelled packets and tests on the same day. DRIFT [5] and related domain-adaptation work add a receiver adversary.
-None reports a week-later test of devices the network never saw, at new receivers, with thresholds fixed in advance,
-and the effect of a spectrum-copy attacker on the chosen design.
+**Training the receiver out of the network.** Shen et al. [11] train against a receiver classifier with adversarial
+training on LoRa, then combine several receivers and fine-tune. DRIFT [5] adds a receiver adversary and separates
+receiver and transmitter features in the latent space, on WiSig. IB-RFF [12] uses an information bottleneck to remove
+receiver information without receiver labels, and reports results across receivers and across days on WiSig. Ma et
+al. [13] handle the channel and the receiver together with contrastive pretraining and a Siamese network on LoRa. As
+far as their published descriptions state, these papers evaluate the identification of transmitters seen in training.
+
+**Open set across receivers.** CRODA-ST [4] is the closest work: open-set RF fingerprinting across receivers on WiSig
+ManyTx. It rebuilds the known-class references at the target receiver from a small set of labelled enrollment
+packets, and adapts the model so that a rejection threshold transfers between receivers. Its known classes are
+classes the model was trained on.
+
+**What a fingerprint identifies.** Han [14] asks whether a fingerprint separates individual units or only their
+hardware family, with held-out devices and a pre-registered replication. Our locked test meets the same question in
+practice (section 9): devices from the development collection keep most of their acceptance, never-seen hardware
+does not.
+
+**Back-ends from speaker verification.** PLDA [6] comes from speaker verification, where nuisance attribute
+projection [15] removes a session or channel subspace from the embeddings. Our receiver centering is the simplest
+case of that idea: it removes only the mean embedding of each receiver.
+
+**The gap.** None of these works reports a week-later test of devices the network never saw, at new receivers, with
+thresholds fixed in advance, and the effect of a spectrum-copy attacker on the chosen design. We also know of no RF
+fingerprinting study that selects its system under a security constraint and then reports a locked test.
 
 ## 3. Question and pre-registered hypotheses
 
@@ -126,11 +150,12 @@ single-family and cosine variants. The three outside comparators span the simple
 no learning (CFO), classical features (LDA) and the published closed-set CNN (ORACLE). We did not reimplement the two
 recent WiSig methods cited in section 2, for two reasons.
 
-* **CRODA-ST [4] needs information the deployed system does not have.** It adapts to the target receiver with
-  *labelled* packets and tests on the same day. In our setting the claimed devices were never seen, the receiver may
-  be new, and the test is a week later. No labels exist at the point of use. Running CRODA-ST fairly would mean
-  either giving it labels our system is denied (an unequal comparison) or removing its adaptation step (no longer
-  CRODA-ST).
+* **CRODA-ST [4] adapts the model at the target receiver; our system does not.** Both use labelled enrollment
+  packets at the verifying receiver: ours takes 10 + 10 packets per claimed device, but only as templates. The
+  networks and the PLDA are never changed after training. CRODA-ST uses its enrollment packets to adapt the model
+  to the receiver, and its known classes were seen in training. A fair comparison needs a protocol in which both
+  methods get the same enrollment packets, the claimed devices are new and the test is a week later. We did not
+  build it, so CRODA-ST remains untested in our setting.
 * **DRIFT's [5] central idea was tested directly.** Its key component is a receiver adversary: a small discriminator
   tries to predict the receiver from the embedding, and a gradient reversal layer trains the network against it.
   `archive/Zahraa` nb 60 added exactly this to the spectrum network, with two adversary weights, keeping everything
@@ -149,7 +174,9 @@ training devices only, as were all network epochs.
 
 ## 6. Development results (5 folds)
 
-Full tables are in `results/tables.md`. Values below use the sample sd.
+Full tables are in `results/tables.md`. Values below use the sample sd (ddof = 1). `results/tables.md` and
+`PREREGISTRATION.md` §6 give the population sd (ddof = 0), for example 4.43 ± 0.62 instead of ± 0.70. The means are
+the same.
 
 | system | main EER, 1 packet | TAR@1%FAR | strongest copy accepted | eligible |
 |---|---|---|---|---|
@@ -215,9 +242,14 @@ Only the tested packets pass through the RIS responses. Templates and thresholds
   * the adaptive configuration, which picks the strongest response, keeps 80 % of packets passing at 8.1 % EER.
 * **0 dB SNR:** no packet passes the check. The system refuses rather than guesses (EER on all packets 27–39 %).
 
-The RIS rows use a different trial set from the main table: failing packets are dropped and the two protocols are
-pooled. Their no-RIS value (4.92 %) is therefore not comparable with 4.43 %. With the check off, the RIS pipeline
-reproduces the main result fold by fold (`docs/model_card.md`).
+The RIS rows are computed differently from the main table, in three ways:
+* a packet that fails the check is dropped, not replaced by another passing packet ("ask again");
+* the "packets that pass" EER pools the two protocols, while the "all packets" EER averages them;
+* the thresholds and calibration are those of the system without the quality check.
+
+Their no-RIS value (4.92 %) is therefore not comparable with 4.43 %. With the check off, the RIS pipeline reproduces
+the main result fold by fold (`docs/model_card.md`). The relative effects of the RIS conditions are unaffected,
+because every condition is computed the same way.
 
 **Edge.** Dynamic 8-bit quantization changes the EER by at most 0.06 points and halves the CRNN to 1.5 MB. It is
 slower than 32-bit on one CPU thread when packets arrive one at a time (8.6 against 5.0 ms per packet), and fast in
@@ -233,11 +265,16 @@ brackets give the folds in which the system beats `crnn_plda`.
 | 20 dB, no RIS / adaptive RIS | 6.51 / 6.39 | 7.08 (2/5) / 7.12 (0/5) | 7.76 / 7.74 (0/5) | crnn_plda |
 | 10 dB, adaptive RIS | 8.30 | 8.48 (2/5) | 9.38 (0/5) | level |
 | 10 dB, no RIS | 12.43 | **11.67 (4/5)** | 12.57 (3/5) | fusion_cos |
+| 10 dB, RIS shape only | 13.04 | **12.13 (5/5)** | 13.22 (2/5) | fusion_cos |
 | 0 dB, no RIS | 37.78 | 36.98 (3/5) | **36.17 (4/5)** | crnn_cos |
 
+The "shape only" condition (a random configuration's spectral shape with its power kept) was left out of the first
+version of this table. Its clean and 20 dB rows also favour `crnn_plda` (`results/ris_ranking.md`).
+
 The pre-registered choice holds at 20 dB and above. At 10 dB with the adaptive RIS it is level with `fusion_cos`.
-At 10 dB without the adaptive RIS it reverses: `fusion_cos` is 0.76 points lower, in 4 of 5 folds, and also lower on
-the packets that pass (11.87 against 13.61 %). Only about 30 % of packets pass there, so the system is barely usable
+At 10 dB without the adaptive RIS it reverses: `fusion_cos` is 0.76 points lower with no RIS, in 4 of 5 folds, and
+0.91 points lower with the shape-only RIS, in 5 of 5 folds. It is also lower on the packets that pass (no RIS: 11.87
+against 13.61 %). Only about 30 % of packets pass there, so the system is barely usable
 in that regime. At 0 dB no packet passes, so the ranking has no practical meaning. PLDA's advantage over cosine on
 the same CRNN shrinks as the link degrades: +1.41 points clean, +1.25 at 20 dB, +0.14 at 10 dB, and −1.61 at 0 dB
 (here PLDA is worse). This is the same pattern as on the never-seen transmitters of the locked test (section 9): a
@@ -340,8 +377,8 @@ uncertain.
   and again. The locked test shows who that is: owners of hardware types not seen in development. The model card
   therefore requires a human to approve such devices (`docs/model_card.md`, conditions of use).
 * **Data.** Public lab radios, with no personal data.
-* **Limits of the claims.** One building and one capture campaign. Static links. No adaptive attacker that knows the
-  network.
+* **Limits of the claims.** One building and one capture campaign. Static links. No test on other WiFi channels,
+  where fingerprints are known to transfer poorly [9]. No adaptive attacker that knows the network.
 
 ## 12. Recommendation
 
@@ -384,8 +421,27 @@ uncertain.
 through Convolutional neuraL nEtworks. IEEE INFOCOM 2019.
 [2] S. Hanna, S. Karunaratne, D. Cabric. WiSig: A Large-Scale WiFi Signal Dataset for Receiver and Channel Agnostic RF
 Fingerprinting. IEEE Access, 2022.
-[3] Zhao et al. IEEE INFOCOM 2024 (ORACLE across distances, about 7 % accuracy).
-[4] Yao et al. CRODA-ST, 2026 (receiver adaptation on WiSig).
-[5] DRIFT, 2025 (receiver-adversarial training on WiSig).
+[3] T. Zhao, X. Wang, S. Mao. Cross-domain, Scalable, and Interpretable RF Device Fingerprinting. IEEE INFOCOM 2024,
+pp. 2099–2108. DOI 10.1109/INFOCOM52122.2024.10621423.
+[4] F. Yao et al. Cross-Receiver Open-Set Radio Frequency Fingerprinting via Structure-First Adaptation (CRODA-ST).
+arXiv:2607.02567, 2026.
+[5] Y. Pan, X. Wang, N. Cheng, W. Xu. Cross-Receiver Generalization for RF Fingerprint Identification via Feature
+Disentanglement and Adversarial Training (DRIFT). arXiv:2510.09405, 2025.
 [6] S. Ioffe. Probabilistic Linear Discriminant Analysis. ECCV 2006.
 [7] J. Deng, J. Guo, N. Xue, S. Zafeiriou. ArcFace: Additive Angular Margin Loss for Deep Face Recognition. CVPR 2019.
+[8] A. Al-Shawabka et al. Exposing the Fingerprint: Dissecting the Impact of the Wireless Channel on Radio
+Fingerprinting. IEEE INFOCOM 2020.
+[9] J. A. Gutierrez del Arroyo, B. J. Borghetti, M. A. Temple. Considerations for Radio Frequency Fingerprinting
+across Multiple Frequency Channels. Sensors 22(6), 2111, 2022.
+[10] H. Fu, Y. Sun, L. Peng, M. Liu. Channel-Resilient RF Fingerprint Identification Based on Nonlinear Features
+With Memory Effect. IEEE Communications Letters, 2024. DOI 10.1109/LCOMM.2024.3364494.
+[11] G. Shen, J. Zhang, A. Marshall, R. Woods, J. Cavallaro, L. Chen. Towards Receiver-Agnostic and Collaborative
+Radio Frequency Fingerprint Identification. IEEE Transactions on Mobile Computing 23(7), 7618–7634, 2024.
+[12] Y. Wang et al. Information Bottleneck-Driven Cross-Receiver RF Fingerprinting for Physical-Layer Security
+(IB-RFF). IEEE Transactions on Information Forensics and Security, 2026.
+[13] J. Ma, J. Zhang, G. Shen, L. Peng, A. Marshall. Towards Channel-Robust and Receiver-Independent Radio Frequency
+Fingerprint Identification. arXiv:2512.12070, 2025.
+[14] H. Han. What Does an RF Fingerprint Identify? A Cross-Corpus Evaluation of Hardware-Family-Associated and
+Unit-Level Signal. arXiv:2611.14835, 2026.
+[15] A. Solomonoff, W. M. Campbell, I. Boardman. Advances in Channel Compensation for SVM Speaker Recognition.
+IEEE ICASSP 2005.
