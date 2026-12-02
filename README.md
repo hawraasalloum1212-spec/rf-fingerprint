@@ -159,23 +159,6 @@ The notebooks `notebooks/00` to `03` run exactly these commands. Locally (with a
 another Colab machine (0.008 EER on one fold). A rerun is a reproduction if the main EER of every candidate is within
 0.5 points per fold and 0.3 points on the 5-fold mean, and the selection is unchanged.
 
-## Second study: back-ends for never-seen hardware
-
-The locked test showed `crnn_plda` accepting 13 % of genuine packets of hardware outside ManyTx. A second, separately
-pre-registered study ([`PREREGISTRATION_v2.md`](PREREGISTRATION_v2.md)) compares `crnn_cos`, `crnn_plda`, `fusion_cos`
-and a PLDA adapted with the enrolled devices' enrollment packets. The comparison uses genuine acceptance at 1 % FAR on
-never-seen hardware, a device bootstrap, and the copy attack on every candidate. Nothing is trained or downloaded.
-
-| step | where | command | writes |
-|---|---|---|---|
-| 1 development | Colab, notebook 04 part A | `python scripts/study2_develop.py --config configs/study2.yaml` | `results/study2/dev/`, `choice.json` |
-| 2 freeze | your computer | set `study2.alpha`, fill `PREREGISTRATION_v2.md` §6, `python scripts/study2_freeze.py`, commit, tag `study2-freeze` | `lockbox/study2/FROZEN.json` |
-| 3 test (once) | Colab, notebook 04 part B | `python scripts/study2_test.py --config configs/study2.yaml` | `results/study2/test/` |
-| 4 report | anywhere, no GPU | `python scripts/study2_report.py` | `results/study2/test_report.md`, `selection.json` |
-
-The study has its own freeze record and access log in `lockbox/study2/`. Its code changes close the first study's
-freeze check on purpose. The frozen state of the first study is commit `269e921` (recorded in `lockbox/FROZEN.json`).
-
 ## How the locked test stays untouched
 
 1. Its receivers and devices are chosen from **packet counts** only (`lockbox_index.py`).

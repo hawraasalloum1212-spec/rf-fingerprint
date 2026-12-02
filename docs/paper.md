@@ -60,38 +60,14 @@ pre-registered metric was not enough.
 Our reproduction (`archive/Zahraa` nb 02–03) confirms this, and finds chance level (6 to 9 %) at another distance.
 That agrees with the about 7 % reported by Zhao et al. [3].
 
-**The channel and the receiver are shortcuts.** Al-Shawabka et al. [8] showed that the wireless channel strongly
-affects what deep RF fingerprinting learns, and that accuracy drops when the test channel differs from the training
-channel. A model trained on one frequency channel can fall to chance on the others [9]. WiSig [2] was collected with
-many receivers precisely to expose receiver bias. On ManyTx, a tree probe on hand features predicts the receiver with
-87.7 % accuracy but the transmitter across receivers with only 8.7 % (`archive/Hawraa` nb 02). A classifier trained
-naively learns the receiver. Hand-designed features that the channel cannot easily change, such as power-amplifier
-nonlinearity with memory [10], are one answer. Our branch of 94 hardware measurements follows the same idea.
+**The receiver is a shortcut.** WiSig [2] was collected with many receivers precisely to expose receiver bias. On
+ManyTx, a tree probe on hand features predicts the receiver with 87.7 % accuracy but the transmitter across receivers
+with only 8.7 % (`archive/Hawraa` nb 02). A classifier trained naively learns the receiver.
 
-**Training the receiver out of the network.** Shen et al. [11] train against a receiver classifier with adversarial
-training on LoRa, then combine several receivers and fine-tune. DRIFT [5] adds a receiver adversary and separates
-receiver and transmitter features in the latent space, on WiSig. IB-RFF [12] uses an information bottleneck to remove
-receiver information without receiver labels, and reports results across receivers and across days on WiSig. Ma et
-al. [13] handle the channel and the receiver together with contrastive pretraining and a Siamese network on LoRa.
-These papers evaluate the identification of transmitters the network was trained on.
-
-**Open set across receivers.** CRODA-ST [4] is the closest work: open-set RF fingerprinting across receivers on WiSig
-ManyTx. It rebuilds the known-class references at the target receiver from a small set of labelled enrollment
-packets and adapts the model so that a rejection threshold transfers between receivers. Its known classes are
-classes the model was trained on, and it tests on the same day.
-
-**What a fingerprint identifies.** Han [14] asks whether a fingerprint separates individual units or only their
-hardware family, with held-out devices and a pre-registered replication. Our locked test meets the same question in
-practice (section 9): devices from the development collection keep most of their acceptance, never-seen hardware
-does not.
-
-**Back-ends from speaker verification.** PLDA [6] comes from speaker verification, where nuisance attribute
-projection [15] removes a session or channel subspace from the embeddings. Our receiver centering is the simplest
-case of that idea: it removes only the mean embedding of each receiver.
-
-**The gap.** None of these works reports a week-later test of devices the network never saw, at new receivers, with
-thresholds fixed in advance, and the effect of a spectrum-copy attacker on the chosen design. We also know of no RF
-fingerprinting study that selects its system under a security constraint and then reports a locked test.
+**Published WiSig results are not open-set verification over time.** CRODA-ST [4] adapts to one target receiver with
+labelled packets and tests on the same day. DRIFT [5] and related domain-adaptation work add a receiver adversary.
+None reports a week-later test of devices the network never saw, at new receivers, with thresholds fixed in advance,
+and the effect of a spectrum-copy attacker on the chosen design.
 
 ## 3. Question and pre-registered hypotheses
 
@@ -150,12 +126,11 @@ single-family and cosine variants. The three outside comparators span the simple
 no learning (CFO), classical features (LDA) and the published closed-set CNN (ORACLE). We did not reimplement the two
 recent WiSig methods cited in section 2, for two reasons.
 
-* **CRODA-ST [4] adapts the model at the target receiver; our system does not.** Both use labelled enrollment
-  packets at the verifying receiver: ours takes 10 + 10 packets per claimed device, but only as templates. The
-  networks and the PLDA are never changed after training. CRODA-ST uses its enrollment packets to adapt the model to
-  the receiver, its known classes were seen in training, and it is evaluated on the same day. A fair comparison needs
-  a protocol in which both methods get the same enrollment packets, the claimed devices are new and the test is a
-  week later. We did not build it, so CRODA-ST remains untested in our setting.
+* **CRODA-ST [4] needs information the deployed system does not have.** It adapts to the target receiver with
+  *labelled* packets and tests on the same day. In our setting the claimed devices were never seen, the receiver may
+  be new, and the test is a week later. No labels exist at the point of use. Running CRODA-ST fairly would mean
+  either giving it labels our system is denied (an unequal comparison) or removing its adaptation step (no longer
+  CRODA-ST).
 * **DRIFT's [5] central idea was tested directly.** Its key component is a receiver adversary: a small discriminator
   tries to predict the receiver from the embedding, and a gradient reversal layer trains the network against it.
   `archive/Zahraa` nb 60 added exactly this to the spectrum network, with two adversary weights, keeping everything
@@ -365,8 +340,8 @@ uncertain.
   and again. The locked test shows who that is: owners of hardware types not seen in development. The model card
   therefore requires a human to approve such devices (`docs/model_card.md`, conditions of use).
 * **Data.** Public lab radios, with no personal data.
-* **Limits of the claims.** One building and one capture campaign. Static links. No test on other WiFi channels,
-  where fingerprints are known to transfer poorly [9]. No adaptive attacker that knows the network.
+* **Limits of the claims.** One building and one capture campaign. Static links. No adaptive attacker that knows the
+  network.
 
 ## 12. Recommendation
 
@@ -393,11 +368,6 @@ uncertain.
 * PLDA re-estimated from a few enrolled new devices;
 * an acceptance condition on TAR at 1 % FAR per device group, not on EER alone.
 
-This study is now pre-registered in `PREREGISTRATION_v2.md`, with code in `scripts/study2_*.py` and
-`notebooks/04_second_study.ipynb`. WiSig holds no hardware outside ManyTx that the first locked test did not touch.
-The test therefore uses the 12 transmitters that were only attackers there: they were never enrolled, so none of their
-genuine trials was ever scored. The 11 transmitters claimed in the first locked test serve as its development set.
-
 ## Reproducibility
 
 * Every step is one script with a resumable Colab notebook (`README.md`). Every result file stores its configuration
@@ -415,25 +385,7 @@ through Convolutional neuraL nEtworks. IEEE INFOCOM 2019.
 [2] S. Hanna, S. Karunaratne, D. Cabric. WiSig: A Large-Scale WiFi Signal Dataset for Receiver and Channel Agnostic RF
 Fingerprinting. IEEE Access, 2022.
 [3] Zhao et al. IEEE INFOCOM 2024 (ORACLE across distances, about 7 % accuracy).
-[4] F. Yao et al. Cross-Receiver Open-Set Radio Frequency Fingerprinting via Structure-First Adaptation (CRODA-ST).
-arXiv:2607.02567, 2026.
-[5] Y. Pan, X. Wang, N. Cheng, W. Xu. Cross-Receiver Generalization for RF Fingerprint Identification via Feature
-Disentanglement and Adversarial Training (DRIFT). arXiv:2510.09405, 2025.
+[4] Yao et al. CRODA-ST, 2026 (receiver adaptation on WiSig).
+[5] DRIFT, 2025 (receiver-adversarial training on WiSig).
 [6] S. Ioffe. Probabilistic Linear Discriminant Analysis. ECCV 2006.
 [7] J. Deng, J. Guo, N. Xue, S. Zafeiriou. ArcFace: Additive Angular Margin Loss for Deep Face Recognition. CVPR 2019.
-[8] A. Al-Shawabka et al. Exposing the Fingerprint: Dissecting the Impact of the Wireless Channel on Radio
-Fingerprinting. IEEE INFOCOM 2020.
-[9] J. A. Gutierrez del Arroyo, B. J. Borghetti, M. A. Temple. Considerations for Radio Frequency Fingerprinting
-across Multiple Frequency Channels. Sensors 22(6), 2111, 2022.
-[10] Channel-Resilient RF Fingerprint Identification Based on Nonlinear Features With Memory Effect. IEEE
-Communications Letters, 2024. DOI 10.1109/LCOMM.2024.3364494. [TODO: authors]
-[11] G. Shen, J. Zhang, A. Marshall, R. Woods, J. Cavallaro, L. Chen. Towards Receiver-Agnostic and Collaborative
-Radio Frequency Fingerprint Identification. IEEE Transactions on Mobile Computing 23(7), 7618–7634, 2024.
-[12] Y. Wang et al. Information Bottleneck-Driven Cross-Receiver RF Fingerprinting for Physical-Layer Security
-(IB-RFF). IEEE Transactions on Information Forensics and Security, 2026.
-[13] J. Ma, J. Zhang, G. Shen, L. Peng, A. Marshall. Towards Channel-Robust and Receiver-Independent Radio Frequency
-Fingerprint Identification. arXiv:2512.12070, 2025.
-[14] H. Han. What Does an RF Fingerprint Identify? A Cross-Corpus Evaluation of Hardware-Family-Associated and
-Unit-Level Signal. arXiv:2611.14835, 2026.
-[15] A. Solomonoff, W. M. Campbell, I. Boardman. Advances in Channel Compensation for SVM Speaker Recognition.
-IEEE ICASSP 2005.

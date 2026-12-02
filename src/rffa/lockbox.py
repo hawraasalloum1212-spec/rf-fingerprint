@@ -88,18 +88,9 @@ def propose_manifest(cfg, manytx_schema: dict, index: dict, fold_unseen: dict, s
 
 
 # ---------------------------------------------------------------------- freeze
-# A later study (PREREGISTRATION_v2.md) has its own freeze record and access log in lockbox/<study>/; study=None is the
-# first locked test (lockbox/FROZEN.json, lockbox/ACCESS_LOG.md).
-def _study_paths(study: str | None):
-    if study is None:
-        return LOCK_DIR, FROZEN, ACCESS_LOG
-    d = LOCK_DIR / study
-    return d, d / "FROZEN.json", d / "ACCESS_LOG.md"
-
-
-def tree_hash(extra=()) -> dict:
+def tree_hash() -> dict:
     out = {}
-    for item in list(HASHED) + list(extra):
+    for item in HASHED:
         p = REPO_ROOT / item
         # generated files (byte code, the egg-info that `pip install -e .` writes into src/, notebook checkpoints) are not code
         files = [p] if p.is_file() else sorted(
@@ -110,47 +101,37 @@ def tree_hash(extra=()) -> dict:
     return out
 
 
-def freeze(note: str = "", study: str | None = None, extra=()) -> dict:
-    """extra: further files hashed with the code (a later study's preregistration and development choice)."""
+def freeze(note: str = "") -> dict:
     assert MANIFEST.exists(), "write lockbox/manifest.json first (scripts/lockbox_index.py)"
-    for item in extra:
-        assert (REPO_ROOT / item).exists(), f"{item} missing: it must exist before the freeze"
-    _, frozen, _ = _study_paths(study)
-    rec = {"frozen_at": dt.datetime.now().isoformat(timespec="seconds"), "note": note, "study": study, "hashed_extra": list(extra),
-           "files": tree_hash(extra), "manifest_sha256": hashlib.sha256(MANIFEST.read_bytes().replace(b"\r\n", b"\n")).hexdigest()}
+    rec = {"frozen_at": dt.datetime.now().isoformat(timespec="seconds"), "note": note, "files": tree_hash(),
+           "manifest_sha256": hashlib.sha256(MANIFEST.read_bytes().replace(b"\r\n", b"\n")).hexdigest()}
     try:
         rec["git_commit"] = subprocess.run(["git", "rev-parse", "HEAD"], cwd=REPO_ROOT, capture_output=True, text=True, check=True).stdout.strip()
     except Exception:
         rec["git_commit"] = None
-    save_json(rec, frozen)
-    log_access("FREEZE", note, study=study)
+    save_json(rec, FROZEN)
+    log_access("FREEZE", note)
     return rec
 
 
-def verify_freeze(study: str | None = None) -> dict:
-    _, frozen, _ = _study_paths(study)
-    if not frozen.exists():
-        raise PermissionError("The locked test is closed: freeze the code first (scripts/freeze.py) after PREREGISTRATION.md is final."
-                              if study is None else f"Study {study} is closed: freeze it first after its preregistration is final.")
-    rec = json.load(open(frozen, encoding="utf-8"))
-    now = tree_hash(rec.get("hashed_extra", []))
+def verify_freeze() -> dict:
+    if not FROZEN.exists():
+        raise PermissionError("The locked test is closed: freeze the code first (scripts/freeze.py) after PREREGISTRATION.md is final.")
+    rec = json.load(open(FROZEN, encoding="utf-8"))
+    now = tree_hash()
     changed = sorted(k for k in set(rec["files"]) | set(now) if rec["files"].get(k) != now.get(k))
     if changed:
         raise PermissionError("Code or configuration changed after the freeze, the locked test stays closed: " + ", ".join(changed[:10]))
     return rec
 
 
-def log_access(event: str, detail: str = "", study: str | None = None) -> None:
-    d, _, log = _study_paths(study)
-    d.mkdir(parents=True, exist_ok=True)
-    new = not log.exists()
-    with open(log, "a", encoding="utf-8") as f:
+def log_access(event: str, detail: str = "") -> None:
+    LOCK_DIR.mkdir(exist_ok=True)
+    new = not ACCESS_LOG.exists()
+    with open(ACCESS_LOG, "a", encoding="utf-8") as f:
         if new:
-            head = ("# Locked test access log\n\nEvery freeze, download and evaluation of the locked test is appended here automatically.\n\n"
-                    if study is None else
-                    f"# Access log of the {study} test (PREREGISTRATION_v2.md)\n\nEvery development run, freeze, evaluation and result "
-                    "of this study is appended here automatically.\n\n")
-            f.write(head + "| time | event | detail |\n|---|---|---|\n")
+            f.write("# Locked test access log\n\nEvery freeze, download and evaluation of the locked test is appended here automatically.\n\n"
+                    "| time | event | detail |\n|---|---|---|\n")
         f.write(f"| {dt.datetime.now().isoformat(timespec='seconds')} | {event} | {detail} |\n")
 
 
