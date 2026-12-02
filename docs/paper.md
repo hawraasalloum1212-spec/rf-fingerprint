@@ -441,6 +441,7 @@ unfamiliar hardware, not how much worse it is there.
 
 ## Reproducibility
 
+* **Recorded independent rerun.** On 2026-12-02 an independent rerun with notebook 04 (fold 0, Colab T4, a fresh clone of commit `9164d87`, a new output folder) retrained all five networks from scratch (its training record and log are in the record). Nine of the ten systems reproduced the committed main EER bit for bit, because training is deterministic on the same GPU type and software, and `oracle_cos` came within 0.08 points. H1 holds and the pre-registered rule selects `crnn_plda` again. Verdict: main comparison reproduced, every system within tolerance (`results/reproduction/2026-12-02_Colab_Tesla_T4/report.md`).
 * Every step is one script with a resumable Colab notebook (`README.md`). Every result file stores its configuration
   hash.
 * A rerun is accepted if every candidate's main EER is within 0.5 points per fold and 0.3 points on the 5-fold mean,

@@ -175,7 +175,9 @@ skipped.
 is set there, and which conclusions it can and cannot move: [`results/reproduction/tolerance.md`](results/reproduction/tolerance.md).
 In short, H1 rests on gaps of 5.4 points or more and cannot be reversed inside the tolerance. The choice of `crnn_plda`
 over the simpler `crnn_cos` (0.87 points against a 0.3-point margin) could in principle flip, so the check re-applies the
-selection rule rather than assuming it. Recorded reruns are in `results/reproduction/`.
+selection rule rather than assuming it.
+
+**Recorded reproduction.** On 2026-12-02 an independent rerun with notebook 04 (fold 0, Colab T4, a fresh clone of commit `9164d87`, a new output folder) retrained all five networks from scratch (its training record and log are in the record). Nine of the ten systems reproduced the committed main EER bit for bit, because training is deterministic on the same GPU type and software, and `oracle_cos` came within 0.08 points. H1 holds and the pre-registered rule selects `crnn_plda` again. Verdict: main comparison reproduced, every system within tolerance ([`results/reproduction/2026-12-02_Colab_Tesla_T4/report.md`](results/reproduction/2026-12-02_Colab_Tesla_T4/report.md)).
 `scripts/compare_reproduction.py` is the original, frozen checker. It does not check the selection
 (`docs/known_issues.md`).
 
