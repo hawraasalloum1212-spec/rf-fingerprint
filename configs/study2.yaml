@@ -1,0 +1,12 @@
+# Second study (PREREGISTRATION_v2.md): back-ends for never-seen hardware.
+# Merged on top of configs/default.yaml:   python scripts/study2_*.py --config configs/study2.yaml
+# Everything else (networks, protocol, quality check, attack) is the default configuration, unchanged.
+
+study2:
+  alpha_grid: [0.25, 0.5, 0.75, 1.0]   # adaptation weights tried in development (0 is crnn_plda itself)
+  alpha: null                           # set from results/study2/dev/choice.json before the freeze; "none" drops the candidate
+  guard_pts: 2.0                        # ManyTx-group TAR@1%FAR may fall at most this many points below crnn_plda
+  margin_pts: 2.0                       # a simpler eligible system within this many points of TAR_new is preferred
+  bar: 0.30                             # strongest copy accepted at the calibrated 1 % FAR threshold (as in study 1)
+  n_boot: 1000                          # device bootstrap over the never-seen transmitters
+  boot_seed: 11

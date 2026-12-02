@@ -48,9 +48,11 @@ def forge_jobs(ds, plan, cfg, protocol_rx: dict, seed: int = 0):
     return jobs
 
 
-def run_attack(ds, plan, cfg, systems: dict, thresholds: dict, qcheck, genuine: dict, variant="two", seed=0, log=print, prx=None):
+def run_attack(ds, plan, cfg, systems: dict, thresholds: dict, qcheck, genuine: dict, variant="two", seed=0, log=print, prx=None,
+               groups: dict | None = None):
     """systems: name -> System (whose fusion stats are already set by evaluate()). thresholds: name -> {far: thr}.
-    genuine: name -> {protocol: genuine scores} (for the genuine-vs-forged EER). Returns a results dict."""
+    genuine: name -> {protocol: genuine scores} (for the genuine-vs-forged EER). groups: optional name -> claimed device
+    ids; the strongest-copy acceptance is then also reported per group of claimed devices. Returns a results dict."""
     dev = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     a = cfg["attack"]
     L = ds.X.shape[1]
@@ -100,7 +102,7 @@ def run_attack(ds, plan, cfg, systems: dict, thresholds: dict, qcheck, genuine: 
             for sname, sysm in systems.items():
                 fam = [fm.scores(T, new_vecs=vecs) for fm in sysm.families]
                 s = sysm.combine(fam)
-                acc[sname][pname][lv].append(np.c_[s, ok])
+                acc[sname][pname][lv].append(np.c_[s, ok, np.full(len(s), V)])
     out = {"jobs": len(jobs), "pass_rate": {}, "systems": {}}
     for p in prx:
         out["pass_rate"][p] = {lv: float(np.concatenate(v).mean()) if v else float("nan") for lv, v in passed[p].items()}
@@ -125,5 +127,21 @@ def run_attack(ds, plan, cfg, systems: dict, thresholds: dict, qcheck, genuine: 
         strongest = [res[p][lv]["accepted_at_1%FAR_threshold"] for p in prx for lv in ("shift+exact", "shift+band") if lv in res[p]]
         res["strongest_accept"] = float(np.nanmax([np.mean([res[p][lv]["accepted_at_1%FAR_threshold"] for p in prx if lv in res[p]])
                                                    for lv in ("shift+exact", "shift+band")])) if strongest else float("nan")
+        if groups:
+            res["by_group"] = {}
+            for g, ids in groups.items():
+                per_lv = {}
+                for lv in ("shift+exact", "shift+band"):
+                    vals = []
+                    for p in prx:
+                        if not acc[sname][p][lv]:
+                            continue
+                        arr = np.concatenate(acc[sname][p][lv])
+                        sel = np.isin(arr[:, 2].astype(np.int64), np.asarray(ids, np.int64)) & (arr[:, 1] > 0.5)
+                        if sel.any():
+                            vals.append(float((arr[sel, 0] >= thr["0.01"]).mean()))
+                    per_lv[lv] = float(np.mean(vals)) if vals else float("nan")
+                fin = [v for v in per_lv.values() if np.isfinite(v)]
+                res["by_group"][g] = {**per_lv, "strongest_accept": float(max(fin)) if fin else float("nan")}
         out["systems"][sname] = res
     return out

@@ -13,7 +13,10 @@ from __future__ import annotations
 import numpy as np
 import scipy.linalg
 
-from .train import l2n
+
+def l2n(a):
+    """Unit length along the last axis (the same as train.l2n; kept here so the back-ends need no torch)."""
+    return a / (np.linalg.norm(a, axis=-1, keepdims=True) + 1e-12)
 
 
 class NetView:
@@ -92,6 +95,38 @@ class PLDA:
         r2 = 1e-6 * np.trace(W2) / Z.shape[1]
         psi, self.V = scipy.linalg.eigh(B2, W2 + r2 * np.eye(Z.shape[1]))
         self.psi = np.maximum(psi, 1e-6)
+        return self
+
+    def fit_adapted(self, E: np.ndarray, y: np.ndarray, E_enr: np.ndarray, y_enr: np.ndarray, dim: int = 96, alpha: float = 0.5):
+        """PLDA whose statistics are moved towards the enrolled population (second study, PREREGISTRATION_v2.md).
+
+        The LDA projection is the one learned on the training devices (E, y). In the projected, length-normalised space
+        the mean, the within-device scatter and the between-device scatter are interpolated between the training devices
+        and the enrollment packets of the enrolled devices (E_enr, y_enr, one class per device):
+            stat = (1 - alpha) * training + alpha * enrolled.
+        alpha = 0 is exactly fit(E, y, dim). Only enrollment packets are used, which an operator has at the point of use;
+        no test-day packet and no impostor label enters."""
+        assert 0.0 <= alpha <= 1.0, alpha
+        E = E.astype(np.float64)
+        self.mu = E.mean(0)
+        X0 = E - self.mu
+        D = X0.shape[1]
+        Sw, Sb, _ = _class_scatter(X0, y)
+        reg = 1e-4 * np.trace(Sw) / D
+        lam, V = scipy.linalg.eigh(Sb, Sw + reg * np.eye(D))
+        V = V[:, ::-1]
+        self.P = np.eye(D) if dim >= D else V[:, :dim]
+        phi = l2n(X0 @ self.P)
+        phe = l2n((E_enr.astype(np.float64) - self.mu) @ self.P)
+        self.mp = (1 - alpha) * phi.mean(0) + alpha * phe.mean(0)
+        W_t, B_t, c_t = _class_scatter(phi - self.mp, y)
+        W_e, B_e, c_e = _class_scatter(phe - self.mp, y_enr)
+        W2 = (1 - alpha) * W_t + alpha * W_e
+        B2 = (1 - alpha) * (B_t - W_t / c_t.mean()) + alpha * (B_e - W_e / c_e.mean())
+        r2 = 1e-6 * np.trace(W2) / W2.shape[0]
+        psi, self.V = scipy.linalg.eigh(B2, W2 + r2 * np.eye(W2.shape[0]))
+        self.psi = np.maximum(psi, 1e-6)
+        self.alpha = float(alpha)
         return self
 
     def basis(self, E: np.ndarray) -> np.ndarray:

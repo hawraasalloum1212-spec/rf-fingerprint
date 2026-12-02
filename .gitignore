@@ -16,6 +16,8 @@ runs_*.log
 *.pt
 *.zip
 !tests/fixtures/*.npz
+# per-trial scores of the second study (small; kept so the device bootstrap can be rerun without data)
+!results/study2/**/*.npz
 
 # the locked test data (only the manifest, the freeze record and the access log are committed)
 lockbox/data/
