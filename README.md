@@ -83,8 +83,10 @@ Headline results, as reported in [`oracle/README.md`](oracle/README.md) (stage n
 **Reproducing the ORACLE results.** See [`oracle/README.md`](oracle/README.md). Its `verify` stage recomputes every
 table and compares it with the report: 107 of 107 match. That check replays the authors' saved per-frame traits, so it
 confirms the analysis code, not a rerun from the raw recordings. The fast replay needs the trait cache
-`oracle_cache.zip`, which is not published yet (`oracle/data/README.md`). Until it is, only the full run from the raw
-ORACLE recordings is possible.
+`oracle_cache.zip` (260.8 MB), published as the release
+[`oracle-bundle-v1`](https://github.com/hawraasalloum1212-spec/rf-fingerprint/releases/tag/oracle-bundle-v1). With
+it, all 79 stages rerun in about 75 minutes on Colab (measured, `oracle/results/logs/run_summary_full_run.csv`). The
+full run from the raw ORACLE recordings also repeats the trait extraction (`oracle/data/README.md`).
 
 ## Repository layout
 
