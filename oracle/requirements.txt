@@ -1,0 +1,9 @@
+# Exact versions used for the paper are in data/bundle/environment.json (written by the export stage).
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+tqdm
+torch        # stage P5 only
+pytest       # tests only

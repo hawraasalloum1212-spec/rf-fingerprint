@@ -1,0 +1,13 @@
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+# large or regenerated files
+data/bundle/cache/
+data/raw/
+results/run/
+results/logs/
+results/figures/
+*.zip
+*.npz
+*.sigmf-data

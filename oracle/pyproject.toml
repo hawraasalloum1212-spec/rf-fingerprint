@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oracle-auth"
+version = "1.0.0"
+description = "Distance-robust RF-fingerprint authentication on the ORACLE dataset"
+authors = [{name = "Aya Oueidat"}, {name = "Hawraa Salloum"}, {name = "Zahraa Salloum"}]
+requires-python = ">=3.9"
+dependencies = ["numpy", "pandas", "scipy", "scikit-learn", "matplotlib", "tqdm"]
+
+[project.optional-dependencies]
+neural = ["torch"]          # only stage P5 (triplet + domain-adversarial baseline)
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
