@@ -37,6 +37,9 @@ PER_FOLD, ON_MEAN = 0.005, 0.003
 # the same order as scripts/report.py (SIMPLICITY), restated here because scripts/ is frozen
 SIMPLICITY = {"crnn_cos": 2, "spec_cos": 2, "crnn_plda": 3, "spec_plda": 3, "fusion_cos": 4, "fusion_plda": 5}
 COMPARATORS = ["lda_cos", "oracle_cos", "nonml"]
+# systems without a trained network give the same value in every rerun; all others are retrained in a rerun, so an
+# exactly identical value means the networks (or their embeddings) were reused, not retrained
+NO_NETWORK = {"lda_cos", "nonml", "nonml_cfo_only"}
 
 
 def load(p: Path) -> dict:
@@ -184,6 +187,23 @@ def check(c: dict, r: dict, who: str) -> tuple[list, dict]:
             L.append(f"| `{n}` | mean | {100 * np.mean([ce[n][f] for f in folds]):.2f} | {100 * np.mean([re_[n][f] for f in folds]):.2f} | "
                      f"{pts(dm)} | {'yes' if ok else '**NO**'} |")
         res["systems"][n] = entry
+
+    # independence: a retrained network cannot reproduce the committed EER to the last digit
+    same = sorted({n for n in res["systems"] if n not in NO_NETWORK
+                   for f in folds if abs(re_[n][f] - ce[n][f]) < 1e-12})
+    nets = [n for n in res["systems"] if n not in NO_NETWORK]
+    res["identical_network_systems"] = same
+    if same:
+        res["failures"].append(f"not an independent retraining: {len(same)} of {len(nets)} network-based systems are "
+                               f"identical to the committed values to the last digit ({', '.join(same)}); their networks or "
+                               "embeddings were reused from the output folder. Rerun with a new, empty OUT_DIR.")
+        L += ["", f"**Not an independent retraining.** {len(same)} of {len(nets)} network-based systems match the committed "
+              "value to the last digit. Retrained networks cannot do that, so their networks or embeddings were loaded "
+              "from files already in the output folder. The comparison above then only re-scores the authors' networks."]
+    else:
+        L += ["", f"**Independence check passed:** none of the {len(nets)} network-based systems is identical to the "
+              "committed value, so the networks were retrained. (`lda_cos` and the non-ML comparators have no network "
+              "and are expected to be identical.)"]
 
     # decision level: H1 on the rerun folds
     sel_c = c["selection"]["selected"]
