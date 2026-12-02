@@ -1,0 +1,321 @@
+split,fold,tested,features,MAE_ft,baseline_MAE_ft
+paper split,0,new radios,SNR only,5.837009882649242,14.473496076721883
+paper split,0,new radios,drift coordinates,12.804508657378353,14.473496076721883
+paper split,0,new radios,drift coordinates + SNR,6.109539827161768,14.473496076721883
+paper split,0,new radios,relative drift coordinates,11.434341231435784,14.473496076721883
+paper split,0,new radios,relative drift coordinates + SNR,5.753543845237879,14.473496076721883
+paper split,0,strangers,SNR only,4.5272534143707475,14.418300079106972
+paper split,0,strangers,drift coordinates,10.888106660044247,14.418300079106972
+paper split,0,strangers,drift coordinates + SNR,4.683892935698327,14.418300079106972
+paper split,1,new radios,SNR only,3.9316301104201585,14.553132471123657
+paper split,1,new radios,drift coordinates,9.690395780026869,14.553132471123657
+paper split,1,new radios,drift coordinates + SNR,3.8393543146835665,14.553132471123657
+paper split,1,new radios,relative drift coordinates,9.386395430096513,14.553132471123657
+paper split,1,new radios,relative drift coordinates + SNR,3.8790148323255007,14.553132471123657
+paper split,1,strangers,SNR only,4.625079412442447,14.754077253218886
+paper split,1,strangers,drift coordinates,12.117490556799497,14.754077253218886
+paper split,1,strangers,drift coordinates + SNR,4.8864008404009915,14.754077253218886
+paper split,2,new radios,SNR only,4.245416499678763,14.682009724473257
+paper split,2,new radios,drift coordinates,12.594020886508037,14.682009724473257
+paper split,2,new radios,drift coordinates + SNR,4.315543235015212,14.682009724473257
+paper split,2,new radios,relative drift coordinates,11.995494805892315,14.682009724473257
+paper split,2,new radios,relative drift coordinates + SNR,4.268207564624694,14.682009724473257
+paper split,2,strangers,SNR only,4.0001492227642705,14.332182369107182
+paper split,2,strangers,drift coordinates,9.18641562172126,14.332182369107182
+paper split,2,strangers,drift coordinates + SNR,4.026380699520843,14.332182369107182
+paper split,3,new radios,SNR only,4.26948485017314,14.472747381281884
+paper split,3,new radios,drift coordinates,10.060906197014171,14.472747381281884
+paper split,3,new radios,drift coordinates + SNR,4.348260000250385,14.472747381281884
+paper split,3,new radios,relative drift coordinates,10.857555509908092,14.472747381281884
+paper split,3,new radios,relative drift coordinates + SNR,4.528099616406194,14.472747381281884
+paper split,3,strangers,SNR only,6.000871274585062,14.302087440634178
+paper split,3,strangers,drift coordinates,11.728760096050529,14.302087440634178
+paper split,3,strangers,drift coordinates + SNR,6.091585887463017,14.302087440634178
+paper split,4,new radios,SNR only,4.538034694080511,14.388969521044991
+paper split,4,new radios,drift coordinates,10.65641768648385,14.388969521044991
+paper split,4,new radios,drift coordinates + SNR,4.525292575295686,14.388969521044991
+paper split,4,new radios,relative drift coordinates,10.0725488962816,14.388969521044991
+paper split,4,new radios,relative drift coordinates + SNR,4.388787339291322,14.388969521044991
+paper split,4,strangers,SNR only,5.877998555078919,14.640812465773884
+paper split,4,strangers,drift coordinates,11.80862525288038,14.640812465773884
+paper split,4,strangers,drift coordinates + SNR,5.553718928450934,14.640812465773884
+paper split,5,new radios,SNR only,4.65817472115854,14.652095592650415
+paper split,5,new radios,drift coordinates,10.39073093405701,14.652095592650415
+paper split,5,new radios,drift coordinates + SNR,4.780067434540707,14.652095592650415
+paper split,5,new radios,relative drift coordinates,10.389952508167722,14.652095592650415
+paper split,5,new radios,relative drift coordinates + SNR,4.731796870497179,14.652095592650415
+paper split,5,strangers,SNR only,5.078112317073345,14.459433040078201
+paper split,5,strangers,drift coordinates,9.442657664128163,14.459433040078201
+paper split,5,strangers,drift coordinates + SNR,5.133000726854604,14.459433040078201
+paper split,6,new radios,SNR only,5.068095804771239,14.44167996337859
+paper split,6,new radios,drift coordinates,14.2246926108575,14.44167996337859
+paper split,6,new radios,drift coordinates + SNR,5.485634269549441,14.44167996337859
+paper split,6,new radios,relative drift coordinates,10.091130123094523,14.44167996337859
+paper split,6,new radios,relative drift coordinates + SNR,5.276123328282642,14.44167996337859
+paper split,6,strangers,SNR only,2.982399775492254,14.58900266678981
+paper split,6,strangers,drift coordinates,12.918551733526607,14.58900266678981
+paper split,6,strangers,drift coordinates + SNR,2.8610543335426706,14.58900266678981
+paper split,7,new radios,SNR only,3.7626613837506695,14.639461950643108
+paper split,7,new radios,drift coordinates,11.777534278454526,14.639461950643108
+paper split,7,new radios,drift coordinates + SNR,4.037147218374427,14.639461950643108
+paper split,7,new radios,relative drift coordinates,11.305975984686402,14.639461950643108
+paper split,7,new radios,relative drift coordinates + SNR,3.922188935256708,14.639461950643108
+paper split,7,strangers,SNR only,5.543057947035138,14.171581769436997
+paper split,7,strangers,drift coordinates,11.336904772508888,14.171581769436997
+paper split,7,strangers,drift coordinates + SNR,6.170283218572756,14.171581769436997
+paper split,8,new radios,SNR only,4.815826623086311,14.716632861186604
+paper split,8,new radios,drift coordinates,11.521287506310754,14.716632861186604
+paper split,8,new radios,drift coordinates + SNR,5.234519002137285,14.716632861186604
+paper split,8,new radios,relative drift coordinates,11.220204043813673,14.716632861186604
+paper split,8,new radios,relative drift coordinates + SNR,5.078295946739658,14.716632861186604
+paper split,8,strangers,SNR only,3.350222849620576,14.58094275823665
+paper split,8,strangers,drift coordinates,10.639967048750417,14.58094275823665
+paper split,8,strangers,drift coordinates + SNR,3.2118899357673065,14.58094275823665
+paper split,9,new radios,SNR only,3.7721231895893736,14.652406417112298
+paper split,9,new radios,drift coordinates,10.512740401945159,14.652406417112298
+paper split,9,new radios,drift coordinates + SNR,3.7481063283519997,14.652406417112298
+paper split,9,new radios,relative drift coordinates,10.18695834559316,14.652406417112298
+paper split,9,new radios,relative drift coordinates + SNR,3.7019975022031453,14.652406417112298
+paper split,9,strangers,SNR only,5.5726527689609515,14.528479878424681
+paper split,9,strangers,drift coordinates,10.643228643887968,14.528479878424681
+paper split,9,strangers,drift coordinates + SNR,5.723896027913652,14.528479878424681
+paper split,10,new radios,SNR only,5.234141905624046,14.304542315268348
+paper split,10,new radios,drift coordinates,12.191295949052055,14.304542315268348
+paper split,10,new radios,drift coordinates + SNR,5.8203589317116515,14.304542315268348
+paper split,10,new radios,relative drift coordinates,10.304578861403296,14.304542315268348
+paper split,10,new radios,relative drift coordinates + SNR,5.351294871575047,14.304542315268348
+paper split,10,strangers,SNR only,5.103059602658654,14.682230560761177
+paper split,10,strangers,drift coordinates,12.309211934364878,14.682230560761177
+paper split,10,strangers,drift coordinates + SNR,4.7527425794929465,14.682230560761177
+paper split,11,new radios,SNR only,4.441179164598087,14.550780779794929
+paper split,11,new radios,drift coordinates,11.123394814137892,14.550780779794929
+paper split,11,new radios,drift coordinates + SNR,4.393182656395602,14.550780779794929
+paper split,11,new radios,relative drift coordinates,11.380599666115577,14.550780779794929
+paper split,11,new radios,relative drift coordinates + SNR,4.405649125191142,14.550780779794929
+paper split,11,strangers,SNR only,4.908264302912823,14.736784741144414
+paper split,11,strangers,drift coordinates,12.901241033831019,14.736784741144414
+paper split,11,strangers,drift coordinates + SNR,5.454298326984958,14.736784741144414
+paper split,12,new radios,SNR only,4.548272322195823,14.446596903917667
+paper split,12,new radios,drift coordinates,12.786141871865215,14.446596903917667
+paper split,12,new radios,drift coordinates + SNR,4.389453852818311,14.446596903917667
+paper split,12,new radios,relative drift coordinates,12.192689715127809,14.446596903917667
+paper split,12,new radios,relative drift coordinates + SNR,4.342527773336327,14.446596903917667
+paper split,12,strangers,SNR only,4.900395586653976,14.645161290322578
+paper split,12,strangers,drift coordinates,12.416287702892134,14.645161290322578
+paper split,12,strangers,drift coordinates + SNR,4.995629923103204,14.645161290322578
+paper split,13,new radios,SNR only,4.240811520257899,14.564783505154638
+paper split,13,new radios,drift coordinates,9.917614839822475,14.564783505154638
+paper split,13,new radios,drift coordinates + SNR,4.451992778183059,14.564783505154638
+paper split,13,new radios,relative drift coordinates,10.022035327579705,14.564783505154638
+paper split,13,new radios,relative drift coordinates + SNR,4.433904646245689,14.564783505154638
+paper split,13,strangers,SNR only,4.856705441574503,14.44638341623364
+paper split,13,strangers,drift coordinates,8.858366796865097,14.44638341623364
+paper split,13,strangers,drift coordinates + SNR,5.00399826245743,14.44638341623364
+paper split,14,new radios,SNR only,5.381419952213289,14.450859502994827
+paper split,14,new radios,drift coordinates,10.946153608306147,14.450859502994827
+paper split,14,new radios,drift coordinates + SNR,5.412457118101397,14.450859502994827
+paper split,14,new radios,relative drift coordinates,9.835843762998152,14.450859502994827
+paper split,14,new radios,relative drift coordinates + SNR,5.496564820878118,14.450859502994827
+paper split,14,strangers,SNR only,4.227024301550184,14.652268004793807
+paper split,14,strangers,drift coordinates,12.842119733194407,14.652268004793807
+paper split,14,strangers,drift coordinates + SNR,4.387024435834715,14.652268004793807
+paper split,15,new radios,SNR only,4.224330549863408,14.655714221764626
+paper split,15,new radios,drift coordinates,11.047498517406629,14.655714221764626
+paper split,15,new radios,drift coordinates + SNR,4.340730852521529,14.655714221764626
+paper split,15,new radios,relative drift coordinates,10.367546185805923,14.655714221764626
+paper split,15,new radios,relative drift coordinates + SNR,4.217571228854305,14.655714221764626
+paper split,15,strangers,SNR only,3.6906771502401474,14.318290661263584
+paper split,15,strangers,drift coordinates,10.376358434060261,14.318290661263584
+paper split,15,strangers,drift coordinates + SNR,3.8658517625605766,14.318290661263584
+paper split,16,new radios,SNR only,4.051736620684951,14.407238441041258
+paper split,16,new radios,drift coordinates,8.503598346083134,14.407238441041258
+paper split,16,new radios,drift coordinates + SNR,4.101806591065498,14.407238441041258
+paper split,16,new radios,relative drift coordinates,8.203837185061596,14.407238441041258
+paper split,16,new radios,relative drift coordinates + SNR,4.074217577774562,14.407238441041258
+paper split,16,strangers,SNR only,4.371498762559604,14.69902491874323
+paper split,16,strangers,drift coordinates,10.681727121207551,14.69902491874323
+paper split,16,strangers,drift coordinates + SNR,4.571906117957179,14.69902491874323
+paper split,17,new radios,SNR only,4.520832955035185,14.696374687411176
+paper split,17,new radios,drift coordinates,14.084688882610894,14.696374687411176
+paper split,17,new radios,drift coordinates + SNR,4.873136213821273,14.696374687411176
+paper split,17,new radios,relative drift coordinates,12.12842201165693,14.696374687411176
+paper split,17,new radios,relative drift coordinates + SNR,4.735919730289765,14.696374687411176
+paper split,17,strangers,SNR only,4.9824570485162205,14.520568166237341
+paper split,17,strangers,drift coordinates,12.185170657254478,14.520568166237341
+paper split,17,strangers,drift coordinates + SNR,5.088080729745812,14.520568166237341
+paper split,18,new radios,SNR only,4.98839374699484,14.581986420717419
+paper split,18,new radios,drift coordinates,10.763428307500668,14.581986420717419
+paper split,18,new radios,drift coordinates + SNR,5.021977665040465,14.581986420717419
+paper split,18,new radios,relative drift coordinates,10.609012660563007,14.581986420717419
+paper split,18,new radios,relative drift coordinates + SNR,4.940226298893112,14.581986420717419
+paper split,18,strangers,SNR only,4.005614003613915,14.38006839276991
+paper split,18,strangers,drift coordinates,11.578942311560803,14.38006839276991
+paper split,18,strangers,drift coordinates + SNR,4.149940870796422,14.38006839276991
+paper split,19,new radios,SNR only,4.678133836547693,14.447975005785697
+paper split,19,new radios,drift coordinates,10.198575841568369,14.447975005785697
+paper split,19,new radios,drift coordinates + SNR,4.612809557537516,14.447975005785697
+paper split,19,new radios,relative drift coordinates,9.513710934022809,14.447975005785697
+paper split,19,new radios,relative drift coordinates + SNR,4.648713967788448,14.447975005785697
+paper split,19,strangers,SNR only,4.640485022350113,14.429922135706342
+paper split,19,strangers,drift coordinates,9.570173898364919,14.429922135706342
+paper split,19,strangers,drift coordinates + SNR,4.226943193644804,14.429922135706342
+confirmation split,0,new radios,SNR only,6.911279552945556,14.97041420118343
+confirmation split,0,new radios,drift coordinates,13.659664174915372,14.97041420118343
+confirmation split,0,new radios,drift coordinates + SNR,6.899515046082809,14.97041420118343
+confirmation split,0,new radios,relative drift coordinates,12.577142809942115,14.97041420118343
+confirmation split,0,new radios,relative drift coordinates + SNR,6.799602941329495,14.97041420118343
+confirmation split,0,strangers,SNR only,5.088499260268319,14.926430517711172
+confirmation split,0,strangers,drift coordinates,12.082751933626511,14.926430517711172
+confirmation split,0,strangers,drift coordinates + SNR,6.080477667156835,14.926430517711172
+confirmation split,1,new radios,SNR only,6.057280245793317,14.999194630872482
+confirmation split,1,new radios,drift coordinates,12.38621875408266,14.999194630872482
+confirmation split,1,new radios,drift coordinates + SNR,6.5878636115208105,14.999194630872482
+confirmation split,1,new radios,relative drift coordinates,11.930438888955639,14.999194630872482
+confirmation split,1,new radios,relative drift coordinates + SNR,6.707236352319553,14.999194630872482
+confirmation split,1,strangers,SNR only,7.9376401680108675,15.12
+confirmation split,1,strangers,drift coordinates,13.154071897897579,15.12
+confirmation split,1,strangers,drift coordinates + SNR,6.5124526884915905,15.12
+confirmation split,2,new radios,SNR only,7.858289804653971,15.09809751086359
+confirmation split,2,new radios,drift coordinates,13.94244972180767,15.09809751086359
+confirmation split,2,new radios,drift coordinates + SNR,7.213177526183694,15.09809751086359
+confirmation split,2,new radios,relative drift coordinates,13.899152694828583,15.09809751086359
+confirmation split,2,new radios,relative drift coordinates + SNR,7.530017594614326,15.09809751086359
+confirmation split,2,strangers,SNR only,5.717284848208688,14.894084320438894
+confirmation split,2,strangers,drift coordinates,11.266102203521816,14.894084320438894
+confirmation split,2,strangers,drift coordinates + SNR,6.447831533442831,14.894084320438894
+confirmation split,3,new radios,SNR only,6.48968881770301,14.980427155118123
+confirmation split,3,new radios,drift coordinates,11.153225000290092,14.980427155118123
+confirmation split,3,new radios,drift coordinates + SNR,6.704944321333899,14.980427155118123
+confirmation split,3,new radios,relative drift coordinates,11.921898046407671,14.980427155118123
+confirmation split,3,new radios,relative drift coordinates + SNR,6.48445376380776,14.980427155118123
+confirmation split,3,strangers,SNR only,7.448994843374417,14.892469984846718
+confirmation split,3,strangers,drift coordinates,12.606620653367715,14.892469984846718
+confirmation split,3,strangers,drift coordinates + SNR,7.860558942706588,14.892469984846718
+confirmation split,4,new radios,SNR only,7.084432370268646,14.923899629781982
+confirmation split,4,new radios,drift coordinates,12.708865740403779,14.923899629781982
+confirmation split,4,new radios,drift coordinates + SNR,6.632970626349368,14.923899629781982
+confirmation split,4,new radios,relative drift coordinates,12.63056092348305,14.923899629781982
+confirmation split,4,new radios,relative drift coordinates + SNR,6.5804333009089335,14.923899629781982
+confirmation split,4,strangers,SNR only,7.794704831498432,15.08663101604278
+confirmation split,4,strangers,drift coordinates,13.020876516963167,15.08663101604278
+confirmation split,4,strangers,drift coordinates + SNR,7.928010176119936,15.08663101604278
+confirmation split,5,new radios,SNR only,7.151683114697413,15.09204414710018
+confirmation split,5,new radios,drift coordinates,12.023367974082849,15.09204414710018
+confirmation split,5,new radios,drift coordinates + SNR,7.386980514726831,15.09204414710018
+confirmation split,5,new radios,relative drift coordinates,12.084395696098376,15.09204414710018
+confirmation split,5,new radios,relative drift coordinates + SNR,7.207363579489048,15.09204414710018
+confirmation split,5,strangers,SNR only,6.29530292039111,14.97710718002081
+confirmation split,5,strangers,drift coordinates,11.983361375928638,14.97710718002081
+confirmation split,5,strangers,drift coordinates + SNR,6.436911961461275,14.97710718002081
+confirmation split,6,new radios,SNR only,6.889249688960889,14.971971348489568
+confirmation split,6,new radios,drift coordinates,20.43522212750522,14.971971348489568
+confirmation split,6,new radios,drift coordinates + SNR,9.230571623786169,14.971971348489568
+confirmation split,6,new radios,relative drift coordinates,12.105007589763328,14.971971348489568
+confirmation split,6,new radios,relative drift coordinates + SNR,6.8220471301309695,14.971971348489568
+confirmation split,6,strangers,SNR only,6.777385508469192,15.061762425704195
+confirmation split,6,strangers,drift coordinates,18.73008061718237,15.061762425704195
+confirmation split,6,strangers,drift coordinates + SNR,8.505026099464024,15.061762425704195
+confirmation split,7,new radios,SNR only,6.113046433461874,15.04834469249614
+confirmation split,7,new radios,drift coordinates,13.52721565309415,15.04834469249614
+confirmation split,7,new radios,drift coordinates + SNR,6.446938135287623,15.04834469249614
+confirmation split,7,new radios,relative drift coordinates,13.24197295892946,15.04834469249614
+confirmation split,7,new radios,relative drift coordinates + SNR,6.492819956907181,15.04834469249614
+confirmation split,7,strangers,SNR only,6.840567024403169,14.77601473400864
+confirmation split,7,strangers,drift coordinates,13.05719393816054,14.77601473400864
+confirmation split,7,strangers,drift coordinates + SNR,7.0549091596620235,14.77601473400864
+confirmation split,8,new radios,SNR only,7.583475134957387,15.084805258448036
+confirmation split,8,new radios,drift coordinates,12.844089511749305,15.084805258448036
+confirmation split,8,new radios,drift coordinates + SNR,7.218853616319322,15.084805258448036
+confirmation split,8,new radios,relative drift coordinates,12.659268670975976,15.084805258448036
+confirmation split,8,new radios,relative drift coordinates + SNR,7.545325084776521,15.084805258448036
+confirmation split,8,strangers,SNR only,6.241872153421593,15.007102395572087
+confirmation split,8,strangers,drift coordinates,12.898748096082526,15.007102395572087
+confirmation split,8,strangers,drift coordinates + SNR,7.016330916933246,15.007102395572087
+confirmation split,9,new radios,SNR only,6.614760134302358,15.047640424218619
+confirmation split,9,new radios,drift coordinates,12.604182209684689,15.047640424218619
+confirmation split,9,new radios,drift coordinates + SNR,7.005459838261801,15.047640424218619
+confirmation split,9,new radios,relative drift coordinates,12.618025316619804,15.047640424218619
+confirmation split,9,new radios,relative drift coordinates + SNR,7.040163068242536,15.047640424218619
+confirmation split,9,strangers,SNR only,6.535486193949095,14.977845626035034
+confirmation split,9,strangers,drift coordinates,13.136011444830233,14.977845626035034
+confirmation split,9,strangers,drift coordinates + SNR,5.9837708750891565,14.977845626035034
+confirmation split,10,new radios,SNR only,5.888598664021261,14.890686651246769
+confirmation split,10,new radios,drift coordinates,13.552196517789916,14.890686651246769
+confirmation split,10,new radios,drift coordinates + SNR,5.893501091567728,14.890686651246769
+confirmation split,10,new radios,relative drift coordinates,11.942775333671158,14.890686651246769
+confirmation split,10,new radios,relative drift coordinates + SNR,6.002481182751975,14.890686651246769
+confirmation split,10,strangers,SNR only,7.690301027501566,15.13099730458221
+confirmation split,10,strangers,drift coordinates,13.223477255345392,15.13099730458221
+confirmation split,10,strangers,drift coordinates + SNR,7.218884850750756,15.13099730458221
+confirmation split,11,new radios,SNR only,7.015767396501784,15.060404440012425
+confirmation split,11,new radios,drift coordinates,13.478494881739369,15.060404440012425
+confirmation split,11,new radios,drift coordinates + SNR,7.172211730123406,15.060404440012425
+confirmation split,11,new radios,relative drift coordinates,13.495266589771562,15.060404440012425
+confirmation split,11,new radios,relative drift coordinates + SNR,6.567767914392515,15.060404440012425
+confirmation split,11,strangers,SNR only,8.63232104726972,15.155357775764974
+confirmation split,11,strangers,drift coordinates,14.85482905509288,15.155357775764974
+confirmation split,11,strangers,drift coordinates + SNR,8.205037326313825,15.155357775764974
+confirmation split,12,new radios,SNR only,7.433186442963626,14.94733512064343
+confirmation split,12,new radios,drift coordinates,13.372162486008238,14.94733512064343
+confirmation split,12,new radios,drift coordinates + SNR,7.116256124066122,14.94733512064343
+confirmation split,12,new radios,relative drift coordinates,13.156013582817682,14.94733512064343
+confirmation split,12,new radios,relative drift coordinates + SNR,7.4078875066684855,14.94733512064343
+confirmation split,12,strangers,SNR only,7.732388778942567,15.0648
+confirmation split,12,strangers,drift coordinates,12.369296235606349,15.0648
+confirmation split,12,strangers,drift coordinates + SNR,6.764087469355084,15.0648
+confirmation split,13,new radios,SNR only,7.157976617770785,15.039819893336993
+confirmation split,13,new radios,drift coordinates,12.432118558929583,15.039819893336993
+confirmation split,13,new radios,drift coordinates + SNR,7.07870913604175,15.039819893336993
+confirmation split,13,new radios,relative drift coordinates,12.05377386988548,15.039819893336993
+confirmation split,13,new radios,relative drift coordinates + SNR,6.802966530070037,15.039819893336993
+confirmation split,13,strangers,SNR only,6.392456641814471,14.97626539946237
+confirmation split,13,strangers,drift coordinates,12.32389835715622,14.97626539946237
+confirmation split,13,strangers,drift coordinates + SNR,6.585816364453106,14.97626539946237
+confirmation split,14,new radios,SNR only,6.491671416467637,14.988508127135313
+confirmation split,14,new radios,drift coordinates,12.754368427785277,14.988508127135313
+confirmation split,14,new radios,drift coordinates + SNR,9.528430808371358,14.988508127135313
+confirmation split,14,new radios,relative drift coordinates,12.282032956135575,14.988508127135313
+confirmation split,14,new radios,relative drift coordinates + SNR,6.9357348727982195,14.988508127135313
+confirmation split,14,strangers,SNR only,5.9252597324012175,15.103785103785105
+confirmation split,14,strangers,drift coordinates,13.99748166951317,15.103785103785105
+confirmation split,14,strangers,drift coordinates + SNR,7.138872696598049,15.103785103785105
+confirmation split,15,new radios,SNR only,6.067945046924958,15.051242011818497
+confirmation split,15,new radios,drift coordinates,13.013481510556451,15.051242011818497
+confirmation split,15,new radios,drift coordinates + SNR,6.051305527448965,15.051242011818497
+confirmation split,15,new radios,relative drift coordinates,12.614780392726747,15.051242011818497
+confirmation split,15,new radios,relative drift coordinates + SNR,6.138901960667856,15.051242011818497
+confirmation split,15,strangers,SNR only,6.6576166312023295,14.856441852789082
+confirmation split,15,strangers,drift coordinates,12.242096838458844,14.856441852789082
+confirmation split,15,strangers,drift coordinates + SNR,7.361308949215094,14.856441852789082
+confirmation split,16,new radios,SNR only,6.410526172680926,14.947275220757998
+confirmation split,16,new radios,drift coordinates,10.723620020494657,14.947275220757998
+confirmation split,16,new radios,drift coordinates + SNR,6.558813797882383,14.947275220757998
+confirmation split,16,new radios,relative drift coordinates,10.37854810923943,14.947275220757998
+confirmation split,16,new radios,relative drift coordinates + SNR,6.512130976752817,14.947275220757998
+confirmation split,16,strangers,SNR only,6.511899031035471,15.109847164832976
+confirmation split,16,strangers,drift coordinates,11.705383328827484,15.109847164832976
+confirmation split,16,strangers,drift coordinates + SNR,6.164116205120019,15.109847164832976
+confirmation split,17,new radios,SNR only,7.253337318652495,15.125724338581277
+confirmation split,17,new radios,drift coordinates,15.311957505080294,15.125724338581277
+confirmation split,17,new radios,drift coordinates + SNR,6.627642356069258,15.125724338581277
+confirmation split,17,new radios,relative drift coordinates,14.255647507060957,15.125724338581277
+confirmation split,17,new radios,relative drift coordinates + SNR,7.104477947437851,15.125724338581277
+confirmation split,17,strangers,SNR only,7.3404782692454384,15.026045476574684
+confirmation split,17,strangers,drift coordinates,14.771698705385475,15.026045476574684
+confirmation split,17,strangers,drift coordinates + SNR,7.4193745138967895,15.026045476574684
+confirmation split,18,new radios,SNR only,7.024368371768694,15.008085992176003
+confirmation split,18,new radios,drift coordinates,12.454549432664189,15.008085992176003
+confirmation split,18,new radios,drift coordinates + SNR,7.014050165577558,15.008085992176003
+confirmation split,18,new radios,relative drift coordinates,12.547654847981358,15.008085992176003
+confirmation split,18,new radios,relative drift coordinates + SNR,6.981055981665629,15.008085992176003
+confirmation split,18,strangers,SNR only,6.755056548039697,14.892588269623577
+confirmation split,18,strangers,drift coordinates,12.592209977658255,14.892588269623577
+confirmation split,18,strangers,drift coordinates + SNR,6.110188505022477,14.892588269623577
+confirmation split,19,new radios,SNR only,6.7797216450256474,14.964137390061623
+confirmation split,19,new radios,drift coordinates,11.97862026408087,14.964137390061623
+confirmation split,19,new radios,drift coordinates + SNR,6.718761800556981,14.964137390061623
+confirmation split,19,new radios,relative drift coordinates,11.9294290209523,14.964137390061623
+confirmation split,19,new radios,relative drift coordinates + SNR,6.580994456024688,14.964137390061623
+confirmation split,19,strangers,SNR only,5.799323973050945,14.94679681944534
+confirmation split,19,strangers,drift coordinates,11.597507760390348,14.94679681944534
+confirmation split,19,strangers,drift coordinates + SNR,5.945288146197282,14.94679681944534

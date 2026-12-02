@@ -1,0 +1,41 @@
+E32 paper split done
+E32 confirmation split done
+
+=== E32 (a). Spoof claims already REJECTED with certainty after each stage, cumulative (%), mean over folds ===
+stage                             1 CFO  2 + LO  3 + IQ
+split              copied                              
+paper split        no copy         39.0    71.5    95.3
+                   CFO              0.3    39.1    88.7
+                   IQ + LO         39.0    41.4    46.2
+                   CFO + IQ + LO    0.3     1.6     5.2
+                   all traits       0.3     1.6     5.2
+confirmation split no copy         49.2    79.2    97.9
+                   CFO              1.3    50.0    93.8
+                   IQ + LO         49.2    52.3    59.2
+                   CFO + IQ + LO    1.3     3.5     9.3
+                   all traits       1.3     3.5     9.3
+
+=== E32 (b). Spoof acceptance (%) at the usual gate (99 %) ===
+                                      GAR  no copy   CFO  IQ + LO  CFO + IQ + LO  all traits
+split              rule                                                                     
+paper split        full gate        87.79     2.22  6.36    38.56          83.52       84.44
+                   per-group gates  69.39     0.63  2.45    11.81          66.93       67.25
+confirmation split full gate        84.16     1.07  3.91    29.68          77.68       79.51
+                   per-group gates  79.44     0.28  1.10    19.22          74.56       72.16
+
+=== E32 (b). SAME GAR: lowest acceptance of each copy level among settings reaching the GAR ===
+                                                 no copy   CFO  IQ + LO  CFO + IQ + LO  all traits
+split              GAR_at_least rule                                                              
+paper split        95.0         full gate            NaN   NaN      NaN            NaN         NaN
+                                per-group gates      NaN   NaN      NaN            NaN         NaN
+                   90.0         full gate           3.26  9.96    43.08          86.75       87.14
+                                per-group gates      NaN   NaN      NaN            NaN         NaN
+                   85.0         full gate           1.45  4.53    35.39          81.08       82.24
+                                per-group gates      NaN   NaN      NaN            NaN         NaN
+confirmation split 95.0         full gate            NaN   NaN      NaN            NaN         NaN
+                                per-group gates      NaN   NaN      NaN            NaN         NaN
+                   90.0         full gate            NaN   NaN      NaN            NaN         NaN
+                                per-group gates      NaN   NaN      NaN            NaN         NaN
+                   85.0         full gate           1.60  5.38    32.73          80.95       82.63
+                                per-group gates      NaN   NaN      NaN            NaN         NaN
+PASS (per-group gates accept fewer CFO + IQ + LO copies at GAR >= 90 % and >= 85 %, both splits): False

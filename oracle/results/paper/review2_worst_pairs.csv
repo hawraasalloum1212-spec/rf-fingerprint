@@ -1,0 +1,61 @@
+attacker,claimed,accepted,attempts,variant,test
+3123D58,3123D79,16,59,L0 LDA,S3 8-56 ft
+3123D7D,3123D89,10,60,L0 LDA,S3 8-56 ft
+3123D79,3123EFE,8,60,L0 LDA,S3 8-56 ft
+3123D58,3123EFE,7,59,L0 LDA,S3 8-56 ft
+3123D89,3123D7D,7,60,L0 LDA,S3 8-56 ft
+3123D58,3123D79,8,12,L0 LDA,S3b 62 ft
+3123D7D,3123D89,6,9,L0 LDA,S3b 62 ft
+3124E4A,3123D89,6,12,L0 LDA,S3b 62 ft
+3123D76,3123D89,6,12,L0 LDA,S3b 62 ft
+3123D78,3123D7D,5,12,L0 LDA,S3b 62 ft
+3123D58,3123D79,19,59,L1 LDA + SNR reliability,S3 8-56 ft
+3123D7D,3123D89,11,60,L1 LDA + SNR reliability,S3 8-56 ft
+3123D65,3123D52,7,58,L1 LDA + SNR reliability,S3 8-56 ft
+3123D78,3123D7B,5,60,L1 LDA + SNR reliability,S3 8-56 ft
+3123D79,3123EFE,5,60,L1 LDA + SNR reliability,S3 8-56 ft
+3124E4A,3123D7B,6,12,L1 LDA + SNR reliability,S3b 62 ft
+3123D89,3123D7B,6,10,L1 LDA + SNR reliability,S3b 62 ft
+3123D78,3123EFE,6,12,L1 LDA + SNR reliability,S3b 62 ft
+3123D76,3123D89,6,12,L1 LDA + SNR reliability,S3b 62 ft
+3123D52,3123D65,5,10,L1 LDA + SNR reliability,S3b 62 ft
+3123D58,3123D79,23,59,L2 LDA + noise-aug. references,S3 8-56 ft
+3123D79,3123D58,10,60,L2 LDA + noise-aug. references,S3 8-56 ft
+3123D7D,3123D89,9,60,L2 LDA + noise-aug. references,S3 8-56 ft
+3123D79,3123EFE,8,60,L2 LDA + noise-aug. references,S3 8-56 ft
+3123D65,3123D52,8,58,L2 LDA + noise-aug. references,S3 8-56 ft
+3123D78,3123EFE,8,12,L2 LDA + noise-aug. references,S3b 62 ft
+3123D65,3123D58,6,12,L2 LDA + noise-aug. references,S3b 62 ft
+3123D89,3123D7B,6,10,L2 LDA + noise-aug. references,S3b 62 ft
+3123D79,3123D58,5,12,L2 LDA + noise-aug. references,S3b 62 ft
+3123D65,3123EFE,5,12,L2 LDA + noise-aug. references,S3b 62 ft
+3123D58,3123D79,28,59,L3 L1 + L2,S3 8-56 ft
+3123D65,3123D52,10,58,L3 L1 + L2,S3 8-56 ft
+3123D7D,3123D89,10,60,L3 L1 + L2,S3 8-56 ft
+3123D7D,3123D76,8,60,L3 L1 + L2,S3 8-56 ft
+3123D79,3123D58,8,60,L3 L1 + L2,S3 8-56 ft
+3123D76,3123D89,10,12,L3 L1 + L2,S3b 62 ft
+3124E4A,3123D7B,7,12,L3 L1 + L2,S3b 62 ft
+3123D58,3123D79,7,12,L3 L1 + L2,S3b 62 ft
+3123D80,3123D78,7,12,L3 L1 + L2,S3b 62 ft
+3123D78,3123EFE,6,12,L3 L1 + L2,S3b 62 ft
+3123D58,3123D79,14,59,L4 L1 + packet uncertainty,S3 8-56 ft
+3123D7D,3123D89,12,60,L4 L1 + packet uncertainty,S3 8-56 ft
+3123D65,3123D52,8,58,L4 L1 + packet uncertainty,S3 8-56 ft
+3124E4A,3123D54,7,58,L4 L1 + packet uncertainty,S3 8-56 ft
+3123D78,3123D7B,5,60,L4 L1 + packet uncertainty,S3 8-56 ft
+3123D58,3123D79,12,12,L4 L1 + packet uncertainty,S3b 62 ft
+3123D76,3123D89,11,12,L4 L1 + packet uncertainty,S3b 62 ft
+3123D78,3123D58,10,12,L4 L1 + packet uncertainty,S3b 62 ft
+3123D89,3123D7B,9,10,L4 L1 + packet uncertainty,S3b 62 ft
+3123D80,3123D78,8,12,L4 L1 + packet uncertainty,S3b 62 ft
+3123D58,3123D79,23,59,L5 L3 + packet uncertainty,S3 8-56 ft
+3123D7D,3123D89,12,60,L5 L3 + packet uncertainty,S3 8-56 ft
+3123D65,3123D52,11,58,L5 L3 + packet uncertainty,S3 8-56 ft
+3124E4A,3123D54,8,58,L5 L3 + packet uncertainty,S3 8-56 ft
+3123D7D,3123D76,6,60,L5 L3 + packet uncertainty,S3 8-56 ft
+3123D80,3123D78,12,12,L5 L3 + packet uncertainty,S3b 62 ft
+3123D76,3123D89,11,12,L5 L3 + packet uncertainty,S3b 62 ft
+3123D78,3123EFE,10,12,L5 L3 + packet uncertainty,S3b 62 ft
+3123D58,3123D79,10,12,L5 L3 + packet uncertainty,S3b 62 ft
+3123D89,3123D7B,9,10,L5 L3 + packet uncertainty,S3b 62 ft

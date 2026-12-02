@@ -1,0 +1,1153 @@
+test,fold,rule,metric,hits,attempts,fold_rate
+"S2 new recording, 8-56 ft",0,original,registered full access,688.0,710,96.90140845070422
+"S2 new recording, 8-56 ft",0,original,registered guest assignment,15.0,710,2.112676056338028
+"S2 new recording, 8-56 ft",0,original,registered rejected,7.0,710,0.9859154929577465
+"S2 new recording, 8-56 ft",0,original,random-impostor full access,0.0,710,0.0
+"S2 new recording, 8-56 ft",0,original,twin-impostor full access,2.0,710,0.28169014084507044
+"S2 new recording, 8-56 ft",0,original,stranger guest assignment,77.0,120,64.16666666666667
+"S2 new recording, 8-56 ft",0,original,stranger rejected,41.0,120,34.166666666666664
+"S2 new recording, 8-56 ft",0,original,stranger full access (claiming a registered id),2.0,120,1.6666666666666667
+"S2 new recording, 8-56 ft",0,original,registered-vs-stranger AUROC,97.19014084507043,830,97.19014084507043
+"S2 new recording, 8-56 ft",0,corrected,registered full access,696.0,710,98.02816901408451
+"S2 new recording, 8-56 ft",0,corrected,registered guest assignment,14.0,710,1.971830985915493
+"S2 new recording, 8-56 ft",0,corrected,registered rejected,0.0,710,0.0
+"S2 new recording, 8-56 ft",0,corrected,random-impostor full access,14.0,710,1.971830985915493
+"S2 new recording, 8-56 ft",0,corrected,twin-impostor full access,46.0,710,6.478873239436619
+"S2 new recording, 8-56 ft",0,corrected,stranger guest assignment,108.0,120,90.0
+"S2 new recording, 8-56 ft",0,corrected,stranger rejected,10.0,120,8.333333333333332
+"S2 new recording, 8-56 ft",0,corrected,stranger full access (claiming a registered id),2.0,120,1.6666666666666667
+"S2 new recording, 8-56 ft",0,corrected,registered-vs-stranger AUROC,97.71948356807509,830,97.71948356807509
+"S2 new recording, 8-56 ft",1,original,registered full access,662.0,712,92.97752808988764
+"S2 new recording, 8-56 ft",1,original,registered guest assignment,31.0,712,4.353932584269663
+"S2 new recording, 8-56 ft",1,original,registered rejected,19.0,712,2.6685393258426964
+"S2 new recording, 8-56 ft",1,original,random-impostor full access,2.0,712,0.2808988764044944
+"S2 new recording, 8-56 ft",1,original,twin-impostor full access,5.0,712,0.7022471910112359
+"S2 new recording, 8-56 ft",1,original,stranger guest assignment,85.0,120,70.83333333333334
+"S2 new recording, 8-56 ft",1,original,stranger rejected,30.0,120,25.0
+"S2 new recording, 8-56 ft",1,original,stranger full access (claiming a registered id),5.0,120,4.166666666666666
+"S2 new recording, 8-56 ft",1,original,registered-vs-stranger AUROC,93.59082397003743,832,93.59082397003743
+"S2 new recording, 8-56 ft",1,corrected,registered full access,702.0,712,98.59550561797754
+"S2 new recording, 8-56 ft",1,corrected,registered guest assignment,10.0,712,1.4044943820224718
+"S2 new recording, 8-56 ft",1,corrected,registered rejected,0.0,712,0.0
+"S2 new recording, 8-56 ft",1,corrected,random-impostor full access,14.0,712,1.9662921348314606
+"S2 new recording, 8-56 ft",1,corrected,twin-impostor full access,39.0,712,5.477528089887641
+"S2 new recording, 8-56 ft",1,corrected,stranger guest assignment,84.0,120,70.0
+"S2 new recording, 8-56 ft",1,corrected,stranger rejected,27.0,120,22.5
+"S2 new recording, 8-56 ft",1,corrected,stranger full access (claiming a registered id),9.0,120,7.5
+"S2 new recording, 8-56 ft",1,corrected,registered-vs-stranger AUROC,93.97120786516854,832,93.97120786516854
+"S2 new recording, 8-56 ft",2,original,registered full access,495.0,714,69.32773109243698
+"S2 new recording, 8-56 ft",2,original,registered guest assignment,210.0,714,29.411764705882355
+"S2 new recording, 8-56 ft",2,original,registered rejected,9.0,714,1.2605042016806722
+"S2 new recording, 8-56 ft",2,original,random-impostor full access,0.0,714,0.0
+"S2 new recording, 8-56 ft",2,original,twin-impostor full access,0.0,714,0.0
+"S2 new recording, 8-56 ft",2,original,stranger guest assignment,118.0,118,100.0
+"S2 new recording, 8-56 ft",2,original,stranger rejected,0.0,118,0.0
+"S2 new recording, 8-56 ft",2,original,stranger full access (claiming a registered id),0.0,118,0.0
+"S2 new recording, 8-56 ft",2,original,registered-vs-stranger AUROC,97.24516925414235,832,97.24516925414235
+"S2 new recording, 8-56 ft",2,corrected,registered full access,606.0,714,84.87394957983193
+"S2 new recording, 8-56 ft",2,corrected,registered guest assignment,108.0,714,15.126050420168067
+"S2 new recording, 8-56 ft",2,corrected,registered rejected,0.0,714,0.0
+"S2 new recording, 8-56 ft",2,corrected,random-impostor full access,28.0,714,3.9215686274509802
+"S2 new recording, 8-56 ft",2,corrected,twin-impostor full access,31.0,714,4.341736694677871
+"S2 new recording, 8-56 ft",2,corrected,stranger guest assignment,117.0,118,99.15254237288136
+"S2 new recording, 8-56 ft",2,corrected,stranger rejected,1.0,118,0.847457627118644
+"S2 new recording, 8-56 ft",2,corrected,stranger full access (claiming a registered id),0.0,118,0.0
+"S2 new recording, 8-56 ft",2,corrected,registered-vs-stranger AUROC,98.17333713146277,832,98.17333713146277
+"S2 new recording, 8-56 ft",3,original,registered full access,664.0,712,93.25842696629213
+"S2 new recording, 8-56 ft",3,original,registered guest assignment,31.0,712,4.353932584269663
+"S2 new recording, 8-56 ft",3,original,registered rejected,17.0,712,2.387640449438202
+"S2 new recording, 8-56 ft",3,original,random-impostor full access,1.0,712,0.1404494382022472
+"S2 new recording, 8-56 ft",3,original,twin-impostor full access,1.0,712,0.1404494382022472
+"S2 new recording, 8-56 ft",3,original,stranger guest assignment,86.0,118,72.88135593220339
+"S2 new recording, 8-56 ft",3,original,stranger rejected,29.0,118,24.576271186440678
+"S2 new recording, 8-56 ft",3,original,stranger full access (claiming a registered id),3.0,118,2.5423728813559325
+"S2 new recording, 8-56 ft",3,original,registered-vs-stranger AUROC,96.02218625023804,830,96.02218625023804
+"S2 new recording, 8-56 ft",3,corrected,registered full access,694.0,712,97.47191011235955
+"S2 new recording, 8-56 ft",3,corrected,registered guest assignment,18.0,712,2.528089887640449
+"S2 new recording, 8-56 ft",3,corrected,registered rejected,0.0,712,0.0
+"S2 new recording, 8-56 ft",3,corrected,random-impostor full access,27.0,712,3.7921348314606744
+"S2 new recording, 8-56 ft",3,corrected,twin-impostor full access,27.0,712,3.7921348314606744
+"S2 new recording, 8-56 ft",3,corrected,stranger guest assignment,78.0,118,66.10169491525424
+"S2 new recording, 8-56 ft",3,corrected,stranger rejected,32.0,118,27.11864406779661
+"S2 new recording, 8-56 ft",3,corrected,stranger full access (claiming a registered id),8.0,118,6.779661016949152
+"S2 new recording, 8-56 ft",3,corrected,registered-vs-stranger AUROC,96.26380689392496,830,96.26380689392496
+"S2 new recording, 8-56 ft",4,original,registered full access,487.0,711,68.49507735583686
+"S2 new recording, 8-56 ft",4,original,registered guest assignment,220.0,711,30.942334739803094
+"S2 new recording, 8-56 ft",4,original,registered rejected,4.0,711,0.5625879043600562
+"S2 new recording, 8-56 ft",4,original,random-impostor full access,1.0,711,0.14064697609001406
+"S2 new recording, 8-56 ft",4,original,twin-impostor full access,0.0,711,0.0
+"S2 new recording, 8-56 ft",4,original,stranger guest assignment,111.0,120,92.5
+"S2 new recording, 8-56 ft",4,original,stranger rejected,7.0,120,5.833333333333333
+"S2 new recording, 8-56 ft",4,original,stranger full access (claiming a registered id),2.0,120,1.6666666666666667
+"S2 new recording, 8-56 ft",4,original,registered-vs-stranger AUROC,93.6052508204407,831,93.6052508204407
+"S2 new recording, 8-56 ft",4,corrected,registered full access,579.0,711,81.43459915611815
+"S2 new recording, 8-56 ft",4,corrected,registered guest assignment,132.0,711,18.565400843881857
+"S2 new recording, 8-56 ft",4,corrected,registered rejected,0.0,711,0.0
+"S2 new recording, 8-56 ft",4,corrected,random-impostor full access,43.0,711,6.047819971870605
+"S2 new recording, 8-56 ft",4,corrected,twin-impostor full access,47.0,711,6.610407876230662
+"S2 new recording, 8-56 ft",4,corrected,stranger guest assignment,108.0,120,90.0
+"S2 new recording, 8-56 ft",4,corrected,stranger rejected,2.0,120,1.6666666666666667
+"S2 new recording, 8-56 ft",4,corrected,stranger full access (claiming a registered id),10.0,120,8.333333333333332
+"S2 new recording, 8-56 ft",4,corrected,registered-vs-stranger AUROC,94.36240037505861,831,94.36240037505861
+"S2 new recording, 8-56 ft",5,original,registered full access,680.0,711,95.63994374120956
+"S2 new recording, 8-56 ft",5,original,registered guest assignment,19.0,711,2.6722925457102673
+"S2 new recording, 8-56 ft",5,original,registered rejected,12.0,711,1.6877637130801686
+"S2 new recording, 8-56 ft",5,original,random-impostor full access,2.0,711,0.2812939521800281
+"S2 new recording, 8-56 ft",5,original,twin-impostor full access,0.0,711,0.0
+"S2 new recording, 8-56 ft",5,original,stranger guest assignment,66.0,119,55.46218487394958
+"S2 new recording, 8-56 ft",5,original,stranger rejected,51.0,119,42.857142857142854
+"S2 new recording, 8-56 ft",5,original,stranger full access (claiming a registered id),2.0,119,1.680672268907563
+"S2 new recording, 8-56 ft",5,original,registered-vs-stranger AUROC,92.44643004881279,830,92.44643004881279
+"S2 new recording, 8-56 ft",5,corrected,registered full access,692.0,711,97.32770745428974
+"S2 new recording, 8-56 ft",5,corrected,registered guest assignment,19.0,711,2.6722925457102673
+"S2 new recording, 8-56 ft",5,corrected,registered rejected,0.0,711,0.0
+"S2 new recording, 8-56 ft",5,corrected,random-impostor full access,58.0,711,8.157524613220815
+"S2 new recording, 8-56 ft",5,corrected,twin-impostor full access,76.0,711,10.68917018284107
+"S2 new recording, 8-56 ft",5,corrected,stranger guest assignment,86.0,119,72.26890756302521
+"S2 new recording, 8-56 ft",5,corrected,stranger rejected,20.0,119,16.80672268907563
+"S2 new recording, 8-56 ft",5,corrected,stranger full access (claiming a registered id),13.0,119,10.92436974789916
+"S2 new recording, 8-56 ft",5,corrected,registered-vs-stranger AUROC,93.2205793709889,830,93.2205793709889
+"S2 new recording, 8-56 ft",6,original,registered full access,680.0,715,95.1048951048951
+"S2 new recording, 8-56 ft",6,original,registered guest assignment,23.0,715,3.2167832167832167
+"S2 new recording, 8-56 ft",6,original,registered rejected,12.0,715,1.6783216783216783
+"S2 new recording, 8-56 ft",6,original,random-impostor full access,0.0,715,0.0
+"S2 new recording, 8-56 ft",6,original,twin-impostor full access,8.0,715,1.118881118881119
+"S2 new recording, 8-56 ft",6,original,stranger guest assignment,93.0,120,77.5
+"S2 new recording, 8-56 ft",6,original,stranger rejected,26.0,120,21.666666666666668
+"S2 new recording, 8-56 ft",6,original,stranger full access (claiming a registered id),1.0,120,0.8333333333333334
+"S2 new recording, 8-56 ft",6,original,registered-vs-stranger AUROC,98.03263403263404,835,98.03263403263404
+"S2 new recording, 8-56 ft",6,corrected,registered full access,705.0,715,98.6013986013986
+"S2 new recording, 8-56 ft",6,corrected,registered guest assignment,10.0,715,1.3986013986013985
+"S2 new recording, 8-56 ft",6,corrected,registered rejected,0.0,715,0.0
+"S2 new recording, 8-56 ft",6,corrected,random-impostor full access,1.0,715,0.13986013986013987
+"S2 new recording, 8-56 ft",6,corrected,twin-impostor full access,14.0,715,1.9580419580419581
+"S2 new recording, 8-56 ft",6,corrected,stranger guest assignment,92.0,120,76.66666666666667
+"S2 new recording, 8-56 ft",6,corrected,stranger rejected,25.0,120,20.833333333333336
+"S2 new recording, 8-56 ft",6,corrected,stranger full access (claiming a registered id),3.0,120,2.5
+"S2 new recording, 8-56 ft",6,corrected,registered-vs-stranger AUROC,98.64685314685315,835,98.64685314685315
+"S2 new recording, 8-56 ft",7,original,registered full access,681.0,715,95.24475524475524
+"S2 new recording, 8-56 ft",7,original,registered guest assignment,22.0,715,3.076923076923077
+"S2 new recording, 8-56 ft",7,original,registered rejected,12.0,715,1.6783216783216783
+"S2 new recording, 8-56 ft",7,original,random-impostor full access,2.0,715,0.27972027972027974
+"S2 new recording, 8-56 ft",7,original,twin-impostor full access,5.0,715,0.6993006993006993
+"S2 new recording, 8-56 ft",7,original,stranger guest assignment,105.0,115,91.30434782608695
+"S2 new recording, 8-56 ft",7,original,stranger rejected,10.0,115,8.695652173913043
+"S2 new recording, 8-56 ft",7,original,stranger full access (claiming a registered id),0.0,115,0.0
+"S2 new recording, 8-56 ft",7,original,registered-vs-stranger AUROC,98.81179689875343,830,98.81179689875343
+"S2 new recording, 8-56 ft",7,corrected,registered full access,704.0,715,98.46153846153847
+"S2 new recording, 8-56 ft",7,corrected,registered guest assignment,10.0,715,1.3986013986013985
+"S2 new recording, 8-56 ft",7,corrected,registered rejected,1.0,715,0.13986013986013987
+"S2 new recording, 8-56 ft",7,corrected,random-impostor full access,5.0,715,0.6993006993006993
+"S2 new recording, 8-56 ft",7,corrected,twin-impostor full access,32.0,715,4.475524475524476
+"S2 new recording, 8-56 ft",7,corrected,stranger guest assignment,105.0,115,91.30434782608695
+"S2 new recording, 8-56 ft",7,corrected,stranger rejected,10.0,115,8.695652173913043
+"S2 new recording, 8-56 ft",7,corrected,stranger full access (claiming a registered id),0.0,115,0.0
+"S2 new recording, 8-56 ft",7,corrected,registered-vs-stranger AUROC,99.6862268166616,830,99.6862268166616
+"S3 never enrolled, 8 ft",0,original,registered full access,72.0,72,100.0
+"S3 never enrolled, 8 ft",0,original,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 8 ft",0,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 8 ft",0,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",0,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",0,original,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 8 ft",0,original,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 8 ft",0,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 8 ft",0,original,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 8 ft",0,corrected,registered full access,72.0,72,100.0
+"S3 never enrolled, 8 ft",0,corrected,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 8 ft",0,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 8 ft",0,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",0,corrected,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",0,corrected,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 8 ft",0,corrected,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 8 ft",0,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 8 ft",0,corrected,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 8 ft",1,original,registered full access,72.0,72,100.0
+"S3 never enrolled, 8 ft",1,original,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 8 ft",1,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 8 ft",1,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",1,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",1,original,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 8 ft",1,original,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 8 ft",1,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 8 ft",1,original,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 8 ft",1,corrected,registered full access,70.0,72,97.22222222222221
+"S3 never enrolled, 8 ft",1,corrected,registered guest assignment,2.0,72,2.7777777777777777
+"S3 never enrolled, 8 ft",1,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 8 ft",1,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",1,corrected,twin-impostor full access,1.0,72,1.3888888888888888
+"S3 never enrolled, 8 ft",1,corrected,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 8 ft",1,corrected,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 8 ft",1,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 8 ft",1,corrected,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 8 ft",2,original,registered full access,33.0,72,45.83333333333333
+"S3 never enrolled, 8 ft",2,original,registered guest assignment,39.0,72,54.166666666666664
+"S3 never enrolled, 8 ft",2,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 8 ft",2,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",2,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",2,original,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 8 ft",2,original,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 8 ft",2,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 8 ft",2,original,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 8 ft",2,corrected,registered full access,30.0,72,41.66666666666667
+"S3 never enrolled, 8 ft",2,corrected,registered guest assignment,42.0,72,58.333333333333336
+"S3 never enrolled, 8 ft",2,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 8 ft",2,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",2,corrected,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",2,corrected,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 8 ft",2,corrected,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 8 ft",2,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 8 ft",2,corrected,registered-vs-stranger AUROC,99.4212962962963,84,99.4212962962963
+"S3 never enrolled, 8 ft",3,original,registered full access,72.0,72,100.0
+"S3 never enrolled, 8 ft",3,original,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 8 ft",3,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 8 ft",3,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",3,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",3,original,stranger guest assignment,6.0,12,50.0
+"S3 never enrolled, 8 ft",3,original,stranger rejected,6.0,12,50.0
+"S3 never enrolled, 8 ft",3,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 8 ft",3,original,registered-vs-stranger AUROC,97.4537037037037,84,97.4537037037037
+"S3 never enrolled, 8 ft",3,corrected,registered full access,72.0,72,100.0
+"S3 never enrolled, 8 ft",3,corrected,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 8 ft",3,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 8 ft",3,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",3,corrected,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",3,corrected,stranger guest assignment,6.0,12,50.0
+"S3 never enrolled, 8 ft",3,corrected,stranger rejected,6.0,12,50.0
+"S3 never enrolled, 8 ft",3,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 8 ft",3,corrected,registered-vs-stranger AUROC,96.18055555555556,84,96.18055555555556
+"S3 never enrolled, 8 ft",4,original,registered full access,70.0,72,97.22222222222221
+"S3 never enrolled, 8 ft",4,original,registered guest assignment,2.0,72,2.7777777777777777
+"S3 never enrolled, 8 ft",4,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 8 ft",4,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",4,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",4,original,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 8 ft",4,original,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 8 ft",4,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 8 ft",4,original,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 8 ft",4,corrected,registered full access,70.0,72,97.22222222222221
+"S3 never enrolled, 8 ft",4,corrected,registered guest assignment,2.0,72,2.7777777777777777
+"S3 never enrolled, 8 ft",4,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 8 ft",4,corrected,random-impostor full access,2.0,72,2.7777777777777777
+"S3 never enrolled, 8 ft",4,corrected,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",4,corrected,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 8 ft",4,corrected,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 8 ft",4,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 8 ft",4,corrected,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 8 ft",5,original,registered full access,72.0,72,100.0
+"S3 never enrolled, 8 ft",5,original,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 8 ft",5,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 8 ft",5,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",5,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",5,original,stranger guest assignment,0.0,12,0.0
+"S3 never enrolled, 8 ft",5,original,stranger rejected,11.0,12,91.66666666666666
+"S3 never enrolled, 8 ft",5,original,stranger full access (claiming a registered id),1.0,12,8.333333333333332
+"S3 never enrolled, 8 ft",5,original,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 8 ft",5,corrected,registered full access,72.0,72,100.0
+"S3 never enrolled, 8 ft",5,corrected,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 8 ft",5,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 8 ft",5,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",5,corrected,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",5,corrected,stranger guest assignment,0.0,12,0.0
+"S3 never enrolled, 8 ft",5,corrected,stranger rejected,11.0,12,91.66666666666666
+"S3 never enrolled, 8 ft",5,corrected,stranger full access (claiming a registered id),1.0,12,8.333333333333332
+"S3 never enrolled, 8 ft",5,corrected,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 8 ft",6,original,registered full access,72.0,72,100.0
+"S3 never enrolled, 8 ft",6,original,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 8 ft",6,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 8 ft",6,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",6,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",6,original,stranger guest assignment,6.0,12,50.0
+"S3 never enrolled, 8 ft",6,original,stranger rejected,5.0,12,41.66666666666667
+"S3 never enrolled, 8 ft",6,original,stranger full access (claiming a registered id),1.0,12,8.333333333333332
+"S3 never enrolled, 8 ft",6,original,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 8 ft",6,corrected,registered full access,72.0,72,100.0
+"S3 never enrolled, 8 ft",6,corrected,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 8 ft",6,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 8 ft",6,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",6,corrected,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",6,corrected,stranger guest assignment,6.0,12,50.0
+"S3 never enrolled, 8 ft",6,corrected,stranger rejected,4.0,12,33.33333333333333
+"S3 never enrolled, 8 ft",6,corrected,stranger full access (claiming a registered id),2.0,12,16.666666666666664
+"S3 never enrolled, 8 ft",6,corrected,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 8 ft",7,original,registered full access,72.0,72,100.0
+"S3 never enrolled, 8 ft",7,original,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 8 ft",7,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 8 ft",7,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",7,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",7,original,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 8 ft",7,original,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 8 ft",7,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 8 ft",7,original,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 8 ft",7,corrected,registered full access,72.0,72,100.0
+"S3 never enrolled, 8 ft",7,corrected,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 8 ft",7,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 8 ft",7,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",7,corrected,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 8 ft",7,corrected,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 8 ft",7,corrected,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 8 ft",7,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 8 ft",7,corrected,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 20 ft",0,original,registered full access,72.0,72,100.0
+"S3 never enrolled, 20 ft",0,original,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 20 ft",0,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 20 ft",0,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",0,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",0,original,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 20 ft",0,original,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 20 ft",0,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 20 ft",0,original,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 20 ft",0,corrected,registered full access,72.0,72,100.0
+"S3 never enrolled, 20 ft",0,corrected,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 20 ft",0,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 20 ft",0,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",0,corrected,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",0,corrected,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 20 ft",0,corrected,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 20 ft",0,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 20 ft",0,corrected,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 20 ft",1,original,registered full access,72.0,72,100.0
+"S3 never enrolled, 20 ft",1,original,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 20 ft",1,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 20 ft",1,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",1,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",1,original,stranger guest assignment,10.0,12,83.33333333333334
+"S3 never enrolled, 20 ft",1,original,stranger rejected,1.0,12,8.333333333333332
+"S3 never enrolled, 20 ft",1,original,stranger full access (claiming a registered id),1.0,12,8.333333333333332
+"S3 never enrolled, 20 ft",1,original,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 20 ft",1,corrected,registered full access,72.0,72,100.0
+"S3 never enrolled, 20 ft",1,corrected,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 20 ft",1,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 20 ft",1,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",1,corrected,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",1,corrected,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 20 ft",1,corrected,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 20 ft",1,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 20 ft",1,corrected,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 20 ft",2,original,registered full access,47.0,72,65.27777777777779
+"S3 never enrolled, 20 ft",2,original,registered guest assignment,25.0,72,34.72222222222222
+"S3 never enrolled, 20 ft",2,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 20 ft",2,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",2,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",2,original,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 20 ft",2,original,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 20 ft",2,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 20 ft",2,original,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 20 ft",2,corrected,registered full access,50.0,72,69.44444444444444
+"S3 never enrolled, 20 ft",2,corrected,registered guest assignment,22.0,72,30.555555555555557
+"S3 never enrolled, 20 ft",2,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 20 ft",2,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",2,corrected,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",2,corrected,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 20 ft",2,corrected,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 20 ft",2,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 20 ft",2,corrected,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 20 ft",3,original,registered full access,72.0,72,100.0
+"S3 never enrolled, 20 ft",3,original,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 20 ft",3,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 20 ft",3,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",3,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",3,original,stranger guest assignment,6.0,12,50.0
+"S3 never enrolled, 20 ft",3,original,stranger rejected,6.0,12,50.0
+"S3 never enrolled, 20 ft",3,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 20 ft",3,original,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 20 ft",3,corrected,registered full access,72.0,72,100.0
+"S3 never enrolled, 20 ft",3,corrected,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 20 ft",3,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 20 ft",3,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",3,corrected,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",3,corrected,stranger guest assignment,6.0,12,50.0
+"S3 never enrolled, 20 ft",3,corrected,stranger rejected,6.0,12,50.0
+"S3 never enrolled, 20 ft",3,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 20 ft",3,corrected,registered-vs-stranger AUROC,99.65277777777779,84,99.65277777777779
+"S3 never enrolled, 20 ft",4,original,registered full access,72.0,72,100.0
+"S3 never enrolled, 20 ft",4,original,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 20 ft",4,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 20 ft",4,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",4,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",4,original,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 20 ft",4,original,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 20 ft",4,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 20 ft",4,original,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 20 ft",4,corrected,registered full access,72.0,72,100.0
+"S3 never enrolled, 20 ft",4,corrected,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 20 ft",4,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 20 ft",4,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",4,corrected,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",4,corrected,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 20 ft",4,corrected,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 20 ft",4,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 20 ft",4,corrected,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 20 ft",5,original,registered full access,72.0,72,100.0
+"S3 never enrolled, 20 ft",5,original,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 20 ft",5,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 20 ft",5,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",5,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",5,original,stranger guest assignment,0.0,12,0.0
+"S3 never enrolled, 20 ft",5,original,stranger rejected,11.0,12,91.66666666666666
+"S3 never enrolled, 20 ft",5,original,stranger full access (claiming a registered id),1.0,12,8.333333333333332
+"S3 never enrolled, 20 ft",5,original,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 20 ft",5,corrected,registered full access,72.0,72,100.0
+"S3 never enrolled, 20 ft",5,corrected,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 20 ft",5,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 20 ft",5,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",5,corrected,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",5,corrected,stranger guest assignment,0.0,12,0.0
+"S3 never enrolled, 20 ft",5,corrected,stranger rejected,11.0,12,91.66666666666666
+"S3 never enrolled, 20 ft",5,corrected,stranger full access (claiming a registered id),1.0,12,8.333333333333332
+"S3 never enrolled, 20 ft",5,corrected,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 20 ft",6,original,registered full access,72.0,72,100.0
+"S3 never enrolled, 20 ft",6,original,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 20 ft",6,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 20 ft",6,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",6,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",6,original,stranger guest assignment,6.0,12,50.0
+"S3 never enrolled, 20 ft",6,original,stranger rejected,5.0,12,41.66666666666667
+"S3 never enrolled, 20 ft",6,original,stranger full access (claiming a registered id),1.0,12,8.333333333333332
+"S3 never enrolled, 20 ft",6,original,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 20 ft",6,corrected,registered full access,72.0,72,100.0
+"S3 never enrolled, 20 ft",6,corrected,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 20 ft",6,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 20 ft",6,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",6,corrected,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",6,corrected,stranger guest assignment,6.0,12,50.0
+"S3 never enrolled, 20 ft",6,corrected,stranger rejected,3.0,12,25.0
+"S3 never enrolled, 20 ft",6,corrected,stranger full access (claiming a registered id),3.0,12,25.0
+"S3 never enrolled, 20 ft",6,corrected,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 20 ft",7,original,registered full access,72.0,72,100.0
+"S3 never enrolled, 20 ft",7,original,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 20 ft",7,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 20 ft",7,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",7,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",7,original,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 20 ft",7,original,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 20 ft",7,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 20 ft",7,original,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 20 ft",7,corrected,registered full access,72.0,72,100.0
+"S3 never enrolled, 20 ft",7,corrected,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 20 ft",7,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 20 ft",7,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",7,corrected,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 20 ft",7,corrected,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 20 ft",7,corrected,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 20 ft",7,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 20 ft",7,corrected,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 32 ft",0,original,registered full access,72.0,72,100.0
+"S3 never enrolled, 32 ft",0,original,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 32 ft",0,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 32 ft",0,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",0,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",0,original,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 32 ft",0,original,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 32 ft",0,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 32 ft",0,original,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 32 ft",0,corrected,registered full access,72.0,72,100.0
+"S3 never enrolled, 32 ft",0,corrected,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 32 ft",0,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 32 ft",0,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",0,corrected,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",0,corrected,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 32 ft",0,corrected,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 32 ft",0,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 32 ft",0,corrected,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 32 ft",1,original,registered full access,72.0,72,100.0
+"S3 never enrolled, 32 ft",1,original,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 32 ft",1,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 32 ft",1,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",1,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",1,original,stranger guest assignment,11.0,12,91.66666666666666
+"S3 never enrolled, 32 ft",1,original,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 32 ft",1,original,stranger full access (claiming a registered id),1.0,12,8.333333333333332
+"S3 never enrolled, 32 ft",1,original,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 32 ft",1,corrected,registered full access,72.0,72,100.0
+"S3 never enrolled, 32 ft",1,corrected,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 32 ft",1,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 32 ft",1,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",1,corrected,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",1,corrected,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 32 ft",1,corrected,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 32 ft",1,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 32 ft",1,corrected,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 32 ft",2,original,registered full access,20.0,72,27.77777777777778
+"S3 never enrolled, 32 ft",2,original,registered guest assignment,52.0,72,72.22222222222221
+"S3 never enrolled, 32 ft",2,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 32 ft",2,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",2,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",2,original,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 32 ft",2,original,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 32 ft",2,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 32 ft",2,original,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 32 ft",2,corrected,registered full access,20.0,72,27.77777777777778
+"S3 never enrolled, 32 ft",2,corrected,registered guest assignment,52.0,72,72.22222222222221
+"S3 never enrolled, 32 ft",2,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 32 ft",2,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",2,corrected,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",2,corrected,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 32 ft",2,corrected,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 32 ft",2,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 32 ft",2,corrected,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 32 ft",3,original,registered full access,72.0,72,100.0
+"S3 never enrolled, 32 ft",3,original,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 32 ft",3,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 32 ft",3,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",3,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",3,original,stranger guest assignment,6.0,12,50.0
+"S3 never enrolled, 32 ft",3,original,stranger rejected,6.0,12,50.0
+"S3 never enrolled, 32 ft",3,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 32 ft",3,original,registered-vs-stranger AUROC,99.53703703703704,84,99.53703703703704
+"S3 never enrolled, 32 ft",3,corrected,registered full access,72.0,72,100.0
+"S3 never enrolled, 32 ft",3,corrected,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 32 ft",3,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 32 ft",3,corrected,random-impostor full access,1.0,72,1.3888888888888888
+"S3 never enrolled, 32 ft",3,corrected,twin-impostor full access,1.0,72,1.3888888888888888
+"S3 never enrolled, 32 ft",3,corrected,stranger guest assignment,6.0,12,50.0
+"S3 never enrolled, 32 ft",3,corrected,stranger rejected,6.0,12,50.0
+"S3 never enrolled, 32 ft",3,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 32 ft",3,corrected,registered-vs-stranger AUROC,98.37962962962963,84,98.37962962962963
+"S3 never enrolled, 32 ft",4,original,registered full access,71.0,72,98.61111111111111
+"S3 never enrolled, 32 ft",4,original,registered guest assignment,1.0,72,1.3888888888888888
+"S3 never enrolled, 32 ft",4,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 32 ft",4,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",4,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",4,original,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 32 ft",4,original,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 32 ft",4,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 32 ft",4,original,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 32 ft",4,corrected,registered full access,70.0,72,97.22222222222221
+"S3 never enrolled, 32 ft",4,corrected,registered guest assignment,2.0,72,2.7777777777777777
+"S3 never enrolled, 32 ft",4,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 32 ft",4,corrected,random-impostor full access,1.0,72,1.3888888888888888
+"S3 never enrolled, 32 ft",4,corrected,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",4,corrected,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 32 ft",4,corrected,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 32 ft",4,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 32 ft",4,corrected,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 32 ft",5,original,registered full access,72.0,72,100.0
+"S3 never enrolled, 32 ft",5,original,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 32 ft",5,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 32 ft",5,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",5,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",5,original,stranger guest assignment,4.0,12,33.33333333333333
+"S3 never enrolled, 32 ft",5,original,stranger rejected,7.0,12,58.333333333333336
+"S3 never enrolled, 32 ft",5,original,stranger full access (claiming a registered id),1.0,12,8.333333333333332
+"S3 never enrolled, 32 ft",5,original,registered-vs-stranger AUROC,99.88425925925925,84,99.88425925925925
+"S3 never enrolled, 32 ft",5,corrected,registered full access,72.0,72,100.0
+"S3 never enrolled, 32 ft",5,corrected,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 32 ft",5,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 32 ft",5,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",5,corrected,twin-impostor full access,1.0,72,1.3888888888888888
+"S3 never enrolled, 32 ft",5,corrected,stranger guest assignment,3.0,12,25.0
+"S3 never enrolled, 32 ft",5,corrected,stranger rejected,8.0,12,66.66666666666666
+"S3 never enrolled, 32 ft",5,corrected,stranger full access (claiming a registered id),1.0,12,8.333333333333332
+"S3 never enrolled, 32 ft",5,corrected,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 32 ft",6,original,registered full access,72.0,72,100.0
+"S3 never enrolled, 32 ft",6,original,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 32 ft",6,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 32 ft",6,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",6,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",6,original,stranger guest assignment,6.0,12,50.0
+"S3 never enrolled, 32 ft",6,original,stranger rejected,5.0,12,41.66666666666667
+"S3 never enrolled, 32 ft",6,original,stranger full access (claiming a registered id),1.0,12,8.333333333333332
+"S3 never enrolled, 32 ft",6,original,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 32 ft",6,corrected,registered full access,72.0,72,100.0
+"S3 never enrolled, 32 ft",6,corrected,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 32 ft",6,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 32 ft",6,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",6,corrected,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",6,corrected,stranger guest assignment,6.0,12,50.0
+"S3 never enrolled, 32 ft",6,corrected,stranger rejected,3.0,12,25.0
+"S3 never enrolled, 32 ft",6,corrected,stranger full access (claiming a registered id),3.0,12,25.0
+"S3 never enrolled, 32 ft",6,corrected,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 32 ft",7,original,registered full access,72.0,72,100.0
+"S3 never enrolled, 32 ft",7,original,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 32 ft",7,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 32 ft",7,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",7,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",7,original,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 32 ft",7,original,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 32 ft",7,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 32 ft",7,original,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 32 ft",7,corrected,registered full access,72.0,72,100.0
+"S3 never enrolled, 32 ft",7,corrected,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 32 ft",7,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 32 ft",7,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",7,corrected,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 32 ft",7,corrected,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 32 ft",7,corrected,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 32 ft",7,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 32 ft",7,corrected,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 44 ft",0,original,registered full access,72.0,72,100.0
+"S3 never enrolled, 44 ft",0,original,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 44 ft",0,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 44 ft",0,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",0,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",0,original,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 44 ft",0,original,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 44 ft",0,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 44 ft",0,original,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 44 ft",0,corrected,registered full access,72.0,72,100.0
+"S3 never enrolled, 44 ft",0,corrected,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 44 ft",0,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 44 ft",0,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",0,corrected,twin-impostor full access,1.0,72,1.3888888888888888
+"S3 never enrolled, 44 ft",0,corrected,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 44 ft",0,corrected,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 44 ft",0,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 44 ft",0,corrected,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 44 ft",1,original,registered full access,71.0,72,98.61111111111111
+"S3 never enrolled, 44 ft",1,original,registered guest assignment,1.0,72,1.3888888888888888
+"S3 never enrolled, 44 ft",1,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 44 ft",1,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",1,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",1,original,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 44 ft",1,original,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 44 ft",1,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 44 ft",1,original,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 44 ft",1,corrected,registered full access,70.0,72,97.22222222222221
+"S3 never enrolled, 44 ft",1,corrected,registered guest assignment,2.0,72,2.7777777777777777
+"S3 never enrolled, 44 ft",1,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 44 ft",1,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",1,corrected,twin-impostor full access,1.0,72,1.3888888888888888
+"S3 never enrolled, 44 ft",1,corrected,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 44 ft",1,corrected,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 44 ft",1,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 44 ft",1,corrected,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 44 ft",2,original,registered full access,20.0,72,27.77777777777778
+"S3 never enrolled, 44 ft",2,original,registered guest assignment,52.0,72,72.22222222222221
+"S3 never enrolled, 44 ft",2,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 44 ft",2,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",2,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",2,original,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 44 ft",2,original,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 44 ft",2,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 44 ft",2,original,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 44 ft",2,corrected,registered full access,21.0,72,29.166666666666668
+"S3 never enrolled, 44 ft",2,corrected,registered guest assignment,51.0,72,70.83333333333334
+"S3 never enrolled, 44 ft",2,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 44 ft",2,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",2,corrected,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",2,corrected,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 44 ft",2,corrected,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 44 ft",2,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 44 ft",2,corrected,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 44 ft",3,original,registered full access,72.0,72,100.0
+"S3 never enrolled, 44 ft",3,original,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 44 ft",3,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 44 ft",3,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",3,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",3,original,stranger guest assignment,6.0,12,50.0
+"S3 never enrolled, 44 ft",3,original,stranger rejected,6.0,12,50.0
+"S3 never enrolled, 44 ft",3,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 44 ft",3,original,registered-vs-stranger AUROC,97.80092592592592,84,97.80092592592592
+"S3 never enrolled, 44 ft",3,corrected,registered full access,72.0,72,100.0
+"S3 never enrolled, 44 ft",3,corrected,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 44 ft",3,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 44 ft",3,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",3,corrected,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",3,corrected,stranger guest assignment,6.0,12,50.0
+"S3 never enrolled, 44 ft",3,corrected,stranger rejected,6.0,12,50.0
+"S3 never enrolled, 44 ft",3,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 44 ft",3,corrected,registered-vs-stranger AUROC,97.45370370370371,84,97.45370370370371
+"S3 never enrolled, 44 ft",4,original,registered full access,65.0,72,90.27777777777779
+"S3 never enrolled, 44 ft",4,original,registered guest assignment,7.0,72,9.722222222222223
+"S3 never enrolled, 44 ft",4,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 44 ft",4,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",4,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",4,original,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 44 ft",4,original,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 44 ft",4,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 44 ft",4,original,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 44 ft",4,corrected,registered full access,67.0,72,93.05555555555556
+"S3 never enrolled, 44 ft",4,corrected,registered guest assignment,5.0,72,6.944444444444445
+"S3 never enrolled, 44 ft",4,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 44 ft",4,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",4,corrected,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",4,corrected,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 44 ft",4,corrected,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 44 ft",4,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 44 ft",4,corrected,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 44 ft",5,original,registered full access,72.0,72,100.0
+"S3 never enrolled, 44 ft",5,original,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 44 ft",5,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 44 ft",5,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",5,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",5,original,stranger guest assignment,0.0,12,0.0
+"S3 never enrolled, 44 ft",5,original,stranger rejected,12.0,12,100.0
+"S3 never enrolled, 44 ft",5,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 44 ft",5,original,registered-vs-stranger AUROC,93.63425925925925,84,93.63425925925925
+"S3 never enrolled, 44 ft",5,corrected,registered full access,72.0,72,100.0
+"S3 never enrolled, 44 ft",5,corrected,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 44 ft",5,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 44 ft",5,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",5,corrected,twin-impostor full access,1.0,72,1.3888888888888888
+"S3 never enrolled, 44 ft",5,corrected,stranger guest assignment,0.0,12,0.0
+"S3 never enrolled, 44 ft",5,corrected,stranger rejected,11.0,12,91.66666666666666
+"S3 never enrolled, 44 ft",5,corrected,stranger full access (claiming a registered id),1.0,12,8.333333333333332
+"S3 never enrolled, 44 ft",5,corrected,registered-vs-stranger AUROC,94.90740740740739,84,94.90740740740739
+"S3 never enrolled, 44 ft",6,original,registered full access,72.0,72,100.0
+"S3 never enrolled, 44 ft",6,original,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 44 ft",6,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 44 ft",6,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",6,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",6,original,stranger guest assignment,6.0,12,50.0
+"S3 never enrolled, 44 ft",6,original,stranger rejected,5.0,12,41.66666666666667
+"S3 never enrolled, 44 ft",6,original,stranger full access (claiming a registered id),1.0,12,8.333333333333332
+"S3 never enrolled, 44 ft",6,original,registered-vs-stranger AUROC,99.76851851851852,84,99.76851851851852
+"S3 never enrolled, 44 ft",6,corrected,registered full access,72.0,72,100.0
+"S3 never enrolled, 44 ft",6,corrected,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 44 ft",6,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 44 ft",6,corrected,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",6,corrected,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",6,corrected,stranger guest assignment,6.0,12,50.0
+"S3 never enrolled, 44 ft",6,corrected,stranger rejected,5.0,12,41.66666666666667
+"S3 never enrolled, 44 ft",6,corrected,stranger full access (claiming a registered id),1.0,12,8.333333333333332
+"S3 never enrolled, 44 ft",6,corrected,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 44 ft",7,original,registered full access,72.0,72,100.0
+"S3 never enrolled, 44 ft",7,original,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 44 ft",7,original,registered rejected,0.0,72,0.0
+"S3 never enrolled, 44 ft",7,original,random-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",7,original,twin-impostor full access,0.0,72,0.0
+"S3 never enrolled, 44 ft",7,original,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 44 ft",7,original,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 44 ft",7,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 44 ft",7,original,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 44 ft",7,corrected,registered full access,72.0,72,100.0
+"S3 never enrolled, 44 ft",7,corrected,registered guest assignment,0.0,72,0.0
+"S3 never enrolled, 44 ft",7,corrected,registered rejected,0.0,72,0.0
+"S3 never enrolled, 44 ft",7,corrected,random-impostor full access,1.0,72,1.3888888888888888
+"S3 never enrolled, 44 ft",7,corrected,twin-impostor full access,1.0,72,1.3888888888888888
+"S3 never enrolled, 44 ft",7,corrected,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 44 ft",7,corrected,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 44 ft",7,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 44 ft",7,corrected,registered-vs-stranger AUROC,100.0,84,100.0
+"S3 never enrolled, 56 ft",0,original,registered full access,15.0,66,22.727272727272727
+"S3 never enrolled, 56 ft",0,original,registered guest assignment,50.0,66,75.75757575757575
+"S3 never enrolled, 56 ft",0,original,registered rejected,1.0,66,1.5151515151515151
+"S3 never enrolled, 56 ft",0,original,random-impostor full access,0.0,66,0.0
+"S3 never enrolled, 56 ft",0,original,twin-impostor full access,1.0,66,1.5151515151515151
+"S3 never enrolled, 56 ft",0,original,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 56 ft",0,original,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 56 ft",0,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 56 ft",0,original,registered-vs-stranger AUROC,96.33838383838385,78,96.33838383838385
+"S3 never enrolled, 56 ft",0,corrected,registered full access,11.0,66,16.666666666666664
+"S3 never enrolled, 56 ft",0,corrected,registered guest assignment,54.0,66,81.81818181818183
+"S3 never enrolled, 56 ft",0,corrected,registered rejected,1.0,66,1.5151515151515151
+"S3 never enrolled, 56 ft",0,corrected,random-impostor full access,0.0,66,0.0
+"S3 never enrolled, 56 ft",0,corrected,twin-impostor full access,1.0,66,1.5151515151515151
+"S3 never enrolled, 56 ft",0,corrected,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 56 ft",0,corrected,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 56 ft",0,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 56 ft",0,corrected,registered-vs-stranger AUROC,97.22222222222221,78,97.22222222222221
+"S3 never enrolled, 56 ft",1,original,registered full access,19.0,67,28.35820895522388
+"S3 never enrolled, 56 ft",1,original,registered guest assignment,47.0,67,70.1492537313433
+"S3 never enrolled, 56 ft",1,original,registered rejected,1.0,67,1.4925373134328357
+"S3 never enrolled, 56 ft",1,original,random-impostor full access,0.0,67,0.0
+"S3 never enrolled, 56 ft",1,original,twin-impostor full access,0.0,67,0.0
+"S3 never enrolled, 56 ft",1,original,stranger guest assignment,10.0,12,83.33333333333334
+"S3 never enrolled, 56 ft",1,original,stranger rejected,2.0,12,16.666666666666664
+"S3 never enrolled, 56 ft",1,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 56 ft",1,original,registered-vs-stranger AUROC,64.92537313432835,79,64.92537313432835
+"S3 never enrolled, 56 ft",1,corrected,registered full access,4.0,67,5.970149253731343
+"S3 never enrolled, 56 ft",1,corrected,registered guest assignment,62.0,67,92.53731343283582
+"S3 never enrolled, 56 ft",1,corrected,registered rejected,1.0,67,1.4925373134328357
+"S3 never enrolled, 56 ft",1,corrected,random-impostor full access,0.0,67,0.0
+"S3 never enrolled, 56 ft",1,corrected,twin-impostor full access,0.0,67,0.0
+"S3 never enrolled, 56 ft",1,corrected,stranger guest assignment,11.0,12,91.66666666666666
+"S3 never enrolled, 56 ft",1,corrected,stranger rejected,1.0,12,8.333333333333332
+"S3 never enrolled, 56 ft",1,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 56 ft",1,corrected,registered-vs-stranger AUROC,61.442786069651746,79,61.442786069651746
+"S3 never enrolled, 56 ft",2,original,registered full access,0.0,68,0.0
+"S3 never enrolled, 56 ft",2,original,registered guest assignment,68.0,68,100.0
+"S3 never enrolled, 56 ft",2,original,registered rejected,0.0,68,0.0
+"S3 never enrolled, 56 ft",2,original,random-impostor full access,0.0,68,0.0
+"S3 never enrolled, 56 ft",2,original,twin-impostor full access,0.0,68,0.0
+"S3 never enrolled, 56 ft",2,original,stranger guest assignment,11.0,11,100.0
+"S3 never enrolled, 56 ft",2,original,stranger rejected,0.0,11,0.0
+"S3 never enrolled, 56 ft",2,original,stranger full access (claiming a registered id),0.0,11,0.0
+"S3 never enrolled, 56 ft",2,original,registered-vs-stranger AUROC,78.20855614973262,79,78.20855614973262
+"S3 never enrolled, 56 ft",2,corrected,registered full access,0.0,68,0.0
+"S3 never enrolled, 56 ft",2,corrected,registered guest assignment,68.0,68,100.0
+"S3 never enrolled, 56 ft",2,corrected,registered rejected,0.0,68,0.0
+"S3 never enrolled, 56 ft",2,corrected,random-impostor full access,0.0,68,0.0
+"S3 never enrolled, 56 ft",2,corrected,twin-impostor full access,0.0,68,0.0
+"S3 never enrolled, 56 ft",2,corrected,stranger guest assignment,11.0,11,100.0
+"S3 never enrolled, 56 ft",2,corrected,stranger rejected,0.0,11,0.0
+"S3 never enrolled, 56 ft",2,corrected,stranger full access (claiming a registered id),0.0,11,0.0
+"S3 never enrolled, 56 ft",2,corrected,registered-vs-stranger AUROC,69.5187165775401,79,69.5187165775401
+"S3 never enrolled, 56 ft",3,original,registered full access,38.0,67,56.71641791044776
+"S3 never enrolled, 56 ft",3,original,registered guest assignment,25.0,67,37.3134328358209
+"S3 never enrolled, 56 ft",3,original,registered rejected,4.0,67,5.970149253731343
+"S3 never enrolled, 56 ft",3,original,random-impostor full access,1.0,67,1.4925373134328357
+"S3 never enrolled, 56 ft",3,original,twin-impostor full access,0.0,67,0.0
+"S3 never enrolled, 56 ft",3,original,stranger guest assignment,11.0,11,100.0
+"S3 never enrolled, 56 ft",3,original,stranger rejected,0.0,11,0.0
+"S3 never enrolled, 56 ft",3,original,stranger full access (claiming a registered id),0.0,11,0.0
+"S3 never enrolled, 56 ft",3,original,registered-vs-stranger AUROC,96.06512890094979,78,96.06512890094979
+"S3 never enrolled, 56 ft",3,corrected,registered full access,41.0,67,61.19402985074627
+"S3 never enrolled, 56 ft",3,corrected,registered guest assignment,23.0,67,34.32835820895522
+"S3 never enrolled, 56 ft",3,corrected,registered rejected,3.0,67,4.477611940298507
+"S3 never enrolled, 56 ft",3,corrected,random-impostor full access,2.0,67,2.9850746268656714
+"S3 never enrolled, 56 ft",3,corrected,twin-impostor full access,0.0,67,0.0
+"S3 never enrolled, 56 ft",3,corrected,stranger guest assignment,11.0,11,100.0
+"S3 never enrolled, 56 ft",3,corrected,stranger rejected,0.0,11,0.0
+"S3 never enrolled, 56 ft",3,corrected,stranger full access (claiming a registered id),0.0,11,0.0
+"S3 never enrolled, 56 ft",3,corrected,registered-vs-stranger AUROC,95.65807327001356,78,95.65807327001356
+"S3 never enrolled, 56 ft",4,original,registered full access,13.0,67,19.402985074626866
+"S3 never enrolled, 56 ft",4,original,registered guest assignment,54.0,67,80.59701492537313
+"S3 never enrolled, 56 ft",4,original,registered rejected,0.0,67,0.0
+"S3 never enrolled, 56 ft",4,original,random-impostor full access,0.0,67,0.0
+"S3 never enrolled, 56 ft",4,original,twin-impostor full access,0.0,67,0.0
+"S3 never enrolled, 56 ft",4,original,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 56 ft",4,original,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 56 ft",4,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 56 ft",4,original,registered-vs-stranger AUROC,87.18905472636816,79,87.18905472636816
+"S3 never enrolled, 56 ft",4,corrected,registered full access,9.0,67,13.432835820895523
+"S3 never enrolled, 56 ft",4,corrected,registered guest assignment,58.0,67,86.56716417910447
+"S3 never enrolled, 56 ft",4,corrected,registered rejected,0.0,67,0.0
+"S3 never enrolled, 56 ft",4,corrected,random-impostor full access,0.0,67,0.0
+"S3 never enrolled, 56 ft",4,corrected,twin-impostor full access,0.0,67,0.0
+"S3 never enrolled, 56 ft",4,corrected,stranger guest assignment,12.0,12,100.0
+"S3 never enrolled, 56 ft",4,corrected,stranger rejected,0.0,12,0.0
+"S3 never enrolled, 56 ft",4,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 56 ft",4,corrected,registered-vs-stranger AUROC,84.70149253731343,79,84.70149253731343
+"S3 never enrolled, 56 ft",5,original,registered full access,27.0,67,40.298507462686565
+"S3 never enrolled, 56 ft",5,original,registered guest assignment,40.0,67,59.70149253731343
+"S3 never enrolled, 56 ft",5,original,registered rejected,0.0,67,0.0
+"S3 never enrolled, 56 ft",5,original,random-impostor full access,0.0,67,0.0
+"S3 never enrolled, 56 ft",5,original,twin-impostor full access,0.0,67,0.0
+"S3 never enrolled, 56 ft",5,original,stranger guest assignment,9.0,11,81.81818181818183
+"S3 never enrolled, 56 ft",5,original,stranger rejected,2.0,11,18.181818181818183
+"S3 never enrolled, 56 ft",5,original,stranger full access (claiming a registered id),0.0,11,0.0
+"S3 never enrolled, 56 ft",5,original,registered-vs-stranger AUROC,65.40027137042063,78,65.40027137042063
+"S3 never enrolled, 56 ft",5,corrected,registered full access,33.0,67,49.25373134328358
+"S3 never enrolled, 56 ft",5,corrected,registered guest assignment,34.0,67,50.74626865671642
+"S3 never enrolled, 56 ft",5,corrected,registered rejected,0.0,67,0.0
+"S3 never enrolled, 56 ft",5,corrected,random-impostor full access,0.0,67,0.0
+"S3 never enrolled, 56 ft",5,corrected,twin-impostor full access,0.0,67,0.0
+"S3 never enrolled, 56 ft",5,corrected,stranger guest assignment,8.0,11,72.72727272727273
+"S3 never enrolled, 56 ft",5,corrected,stranger rejected,1.0,11,9.090909090909092
+"S3 never enrolled, 56 ft",5,corrected,stranger full access (claiming a registered id),2.0,11,18.181818181818183
+"S3 never enrolled, 56 ft",5,corrected,registered-vs-stranger AUROC,68.24966078697422,78,68.24966078697422
+"S3 never enrolled, 56 ft",6,original,registered full access,49.0,69,71.01449275362319
+"S3 never enrolled, 56 ft",6,original,registered guest assignment,7.0,69,10.144927536231885
+"S3 never enrolled, 56 ft",6,original,registered rejected,13.0,69,18.84057971014493
+"S3 never enrolled, 56 ft",6,original,random-impostor full access,2.0,69,2.898550724637681
+"S3 never enrolled, 56 ft",6,original,twin-impostor full access,1.0,69,1.4492753623188406
+"S3 never enrolled, 56 ft",6,original,stranger guest assignment,10.0,12,83.33333333333334
+"S3 never enrolled, 56 ft",6,original,stranger rejected,2.0,12,16.666666666666664
+"S3 never enrolled, 56 ft",6,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 56 ft",6,original,registered-vs-stranger AUROC,95.28985507246377,81,95.28985507246377
+"S3 never enrolled, 56 ft",6,corrected,registered full access,56.0,69,81.15942028985508
+"S3 never enrolled, 56 ft",6,corrected,registered guest assignment,6.0,69,8.695652173913043
+"S3 never enrolled, 56 ft",6,corrected,registered rejected,7.0,69,10.144927536231885
+"S3 never enrolled, 56 ft",6,corrected,random-impostor full access,2.0,69,2.898550724637681
+"S3 never enrolled, 56 ft",6,corrected,twin-impostor full access,3.0,69,4.3478260869565215
+"S3 never enrolled, 56 ft",6,corrected,stranger guest assignment,8.0,12,66.66666666666666
+"S3 never enrolled, 56 ft",6,corrected,stranger rejected,4.0,12,33.33333333333333
+"S3 never enrolled, 56 ft",6,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3 never enrolled, 56 ft",6,corrected,registered-vs-stranger AUROC,93.4782608695652,81,93.4782608695652
+"S3 never enrolled, 56 ft",7,original,registered full access,43.0,69,62.31884057971014
+"S3 never enrolled, 56 ft",7,original,registered guest assignment,15.0,69,21.73913043478261
+"S3 never enrolled, 56 ft",7,original,registered rejected,11.0,69,15.942028985507244
+"S3 never enrolled, 56 ft",7,original,random-impostor full access,3.0,69,4.3478260869565215
+"S3 never enrolled, 56 ft",7,original,twin-impostor full access,1.0,69,1.4492753623188406
+"S3 never enrolled, 56 ft",7,original,stranger guest assignment,9.0,9,100.0
+"S3 never enrolled, 56 ft",7,original,stranger rejected,0.0,9,0.0
+"S3 never enrolled, 56 ft",7,original,stranger full access (claiming a registered id),0.0,9,0.0
+"S3 never enrolled, 56 ft",7,original,registered-vs-stranger AUROC,98.38969404186795,78,98.38969404186795
+"S3 never enrolled, 56 ft",7,corrected,registered full access,44.0,69,63.76811594202898
+"S3 never enrolled, 56 ft",7,corrected,registered guest assignment,18.0,69,26.08695652173913
+"S3 never enrolled, 56 ft",7,corrected,registered rejected,7.0,69,10.144927536231885
+"S3 never enrolled, 56 ft",7,corrected,random-impostor full access,2.0,69,2.898550724637681
+"S3 never enrolled, 56 ft",7,corrected,twin-impostor full access,1.0,69,1.4492753623188406
+"S3 never enrolled, 56 ft",7,corrected,stranger guest assignment,9.0,9,100.0
+"S3 never enrolled, 56 ft",7,corrected,stranger rejected,0.0,9,0.0
+"S3 never enrolled, 56 ft",7,corrected,stranger full access (claiming a registered id),0.0,9,0.0
+"S3 never enrolled, 56 ft",7,corrected,registered-vs-stranger AUROC,99.19484702093398,78,99.19484702093398
+"S3 never enrolled, 8-56 ft pooled",0,original,registered full access,303.0,354,85.59322033898306
+"S3 never enrolled, 8-56 ft pooled",0,original,registered guest assignment,50.0,354,14.124293785310735
+"S3 never enrolled, 8-56 ft pooled",0,original,registered rejected,1.0,354,0.2824858757062147
+"S3 never enrolled, 8-56 ft pooled",0,original,random-impostor full access,0.0,354,0.0
+"S3 never enrolled, 8-56 ft pooled",0,original,twin-impostor full access,1.0,354,0.2824858757062147
+"S3 never enrolled, 8-56 ft pooled",0,original,stranger guest assignment,60.0,60,100.0
+"S3 never enrolled, 8-56 ft pooled",0,original,stranger rejected,0.0,60,0.0
+"S3 never enrolled, 8-56 ft pooled",0,original,stranger full access (claiming a registered id),0.0,60,0.0
+"S3 never enrolled, 8-56 ft pooled",0,original,registered-vs-stranger AUROC,98.9689265536723,414,98.9689265536723
+"S3 never enrolled, 8-56 ft pooled",0,corrected,registered full access,299.0,354,84.4632768361582
+"S3 never enrolled, 8-56 ft pooled",0,corrected,registered guest assignment,54.0,354,15.254237288135593
+"S3 never enrolled, 8-56 ft pooled",0,corrected,registered rejected,1.0,354,0.2824858757062147
+"S3 never enrolled, 8-56 ft pooled",0,corrected,random-impostor full access,0.0,354,0.0
+"S3 never enrolled, 8-56 ft pooled",0,corrected,twin-impostor full access,2.0,354,0.5649717514124294
+"S3 never enrolled, 8-56 ft pooled",0,corrected,stranger guest assignment,60.0,60,100.0
+"S3 never enrolled, 8-56 ft pooled",0,corrected,stranger rejected,0.0,60,0.0
+"S3 never enrolled, 8-56 ft pooled",0,corrected,stranger full access (claiming a registered id),0.0,60,0.0
+"S3 never enrolled, 8-56 ft pooled",0,corrected,registered-vs-stranger AUROC,98.68173258003766,414,98.68173258003766
+"S3 never enrolled, 8-56 ft pooled",1,original,registered full access,306.0,355,86.19718309859155
+"S3 never enrolled, 8-56 ft pooled",1,original,registered guest assignment,48.0,355,13.521126760563378
+"S3 never enrolled, 8-56 ft pooled",1,original,registered rejected,1.0,355,0.28169014084507044
+"S3 never enrolled, 8-56 ft pooled",1,original,random-impostor full access,0.0,355,0.0
+"S3 never enrolled, 8-56 ft pooled",1,original,twin-impostor full access,0.0,355,0.0
+"S3 never enrolled, 8-56 ft pooled",1,original,stranger guest assignment,55.0,60,91.66666666666666
+"S3 never enrolled, 8-56 ft pooled",1,original,stranger rejected,5.0,60,8.333333333333332
+"S3 never enrolled, 8-56 ft pooled",1,original,stranger full access (claiming a registered id),0.0,60,0.0
+"S3 never enrolled, 8-56 ft pooled",1,original,registered-vs-stranger AUROC,93.38967136150235,415,93.38967136150235
+"S3 never enrolled, 8-56 ft pooled",1,corrected,registered full access,288.0,355,81.12676056338029
+"S3 never enrolled, 8-56 ft pooled",1,corrected,registered guest assignment,66.0,355,18.591549295774648
+"S3 never enrolled, 8-56 ft pooled",1,corrected,registered rejected,1.0,355,0.28169014084507044
+"S3 never enrolled, 8-56 ft pooled",1,corrected,random-impostor full access,0.0,355,0.0
+"S3 never enrolled, 8-56 ft pooled",1,corrected,twin-impostor full access,2.0,355,0.5633802816901409
+"S3 never enrolled, 8-56 ft pooled",1,corrected,stranger guest assignment,59.0,60,98.33333333333333
+"S3 never enrolled, 8-56 ft pooled",1,corrected,stranger rejected,1.0,60,1.6666666666666667
+"S3 never enrolled, 8-56 ft pooled",1,corrected,stranger full access (claiming a registered id),0.0,60,0.0
+"S3 never enrolled, 8-56 ft pooled",1,corrected,registered-vs-stranger AUROC,92.71361502347418,415,92.71361502347418
+"S3 never enrolled, 8-56 ft pooled",2,original,registered full access,120.0,356,33.70786516853933
+"S3 never enrolled, 8-56 ft pooled",2,original,registered guest assignment,236.0,356,66.29213483146067
+"S3 never enrolled, 8-56 ft pooled",2,original,registered rejected,0.0,356,0.0
+"S3 never enrolled, 8-56 ft pooled",2,original,random-impostor full access,0.0,356,0.0
+"S3 never enrolled, 8-56 ft pooled",2,original,twin-impostor full access,0.0,356,0.0
+"S3 never enrolled, 8-56 ft pooled",2,original,stranger guest assignment,59.0,59,100.0
+"S3 never enrolled, 8-56 ft pooled",2,original,stranger rejected,0.0,59,0.0
+"S3 never enrolled, 8-56 ft pooled",2,original,stranger full access (claiming a registered id),0.0,59,0.0
+"S3 never enrolled, 8-56 ft pooled",2,original,registered-vs-stranger AUROC,92.89659112549991,415,92.89659112549991
+"S3 never enrolled, 8-56 ft pooled",2,corrected,registered full access,121.0,356,33.98876404494382
+"S3 never enrolled, 8-56 ft pooled",2,corrected,registered guest assignment,235.0,356,66.01123595505618
+"S3 never enrolled, 8-56 ft pooled",2,corrected,registered rejected,0.0,356,0.0
+"S3 never enrolled, 8-56 ft pooled",2,corrected,random-impostor full access,0.0,356,0.0
+"S3 never enrolled, 8-56 ft pooled",2,corrected,twin-impostor full access,0.0,356,0.0
+"S3 never enrolled, 8-56 ft pooled",2,corrected,stranger guest assignment,59.0,59,100.0
+"S3 never enrolled, 8-56 ft pooled",2,corrected,stranger rejected,0.0,59,0.0
+"S3 never enrolled, 8-56 ft pooled",2,corrected,stranger full access (claiming a registered id),0.0,59,0.0
+"S3 never enrolled, 8-56 ft pooled",2,corrected,registered-vs-stranger AUROC,91.49685774138258,415,91.49685774138258
+"S3 never enrolled, 8-56 ft pooled",3,original,registered full access,326.0,355,91.83098591549296
+"S3 never enrolled, 8-56 ft pooled",3,original,registered guest assignment,25.0,355,7.042253521126761
+"S3 never enrolled, 8-56 ft pooled",3,original,registered rejected,4.0,355,1.1267605633802817
+"S3 never enrolled, 8-56 ft pooled",3,original,random-impostor full access,0.0,355,0.0
+"S3 never enrolled, 8-56 ft pooled",3,original,twin-impostor full access,0.0,355,0.0
+"S3 never enrolled, 8-56 ft pooled",3,original,stranger guest assignment,35.0,59,59.32203389830508
+"S3 never enrolled, 8-56 ft pooled",3,original,stranger rejected,23.0,59,38.983050847457626
+"S3 never enrolled, 8-56 ft pooled",3,original,stranger full access (claiming a registered id),1.0,59,1.694915254237288
+"S3 never enrolled, 8-56 ft pooled",3,original,registered-vs-stranger AUROC,92.90522797803771,414,92.90522797803771
+"S3 never enrolled, 8-56 ft pooled",3,corrected,registered full access,329.0,355,92.67605633802816
+"S3 never enrolled, 8-56 ft pooled",3,corrected,registered guest assignment,23.0,355,6.478873239436619
+"S3 never enrolled, 8-56 ft pooled",3,corrected,registered rejected,3.0,355,0.8450704225352111
+"S3 never enrolled, 8-56 ft pooled",3,corrected,random-impostor full access,2.0,355,0.5633802816901409
+"S3 never enrolled, 8-56 ft pooled",3,corrected,twin-impostor full access,1.0,355,0.28169014084507044
+"S3 never enrolled, 8-56 ft pooled",3,corrected,stranger guest assignment,35.0,59,59.32203389830508
+"S3 never enrolled, 8-56 ft pooled",3,corrected,stranger rejected,23.0,59,38.983050847457626
+"S3 never enrolled, 8-56 ft pooled",3,corrected,stranger full access (claiming a registered id),1.0,59,1.694915254237288
+"S3 never enrolled, 8-56 ft pooled",3,corrected,registered-vs-stranger AUROC,91.27238004296969,414,91.27238004296969
+"S3 never enrolled, 8-56 ft pooled",4,original,registered full access,291.0,355,81.97183098591549
+"S3 never enrolled, 8-56 ft pooled",4,original,registered guest assignment,64.0,355,18.028169014084508
+"S3 never enrolled, 8-56 ft pooled",4,original,registered rejected,0.0,355,0.0
+"S3 never enrolled, 8-56 ft pooled",4,original,random-impostor full access,0.0,355,0.0
+"S3 never enrolled, 8-56 ft pooled",4,original,twin-impostor full access,0.0,355,0.0
+"S3 never enrolled, 8-56 ft pooled",4,original,stranger guest assignment,60.0,60,100.0
+"S3 never enrolled, 8-56 ft pooled",4,original,stranger rejected,0.0,60,0.0
+"S3 never enrolled, 8-56 ft pooled",4,original,stranger full access (claiming a registered id),0.0,60,0.0
+"S3 never enrolled, 8-56 ft pooled",4,original,registered-vs-stranger AUROC,93.62910798122066,415,93.62910798122066
+"S3 never enrolled, 8-56 ft pooled",4,corrected,registered full access,288.0,355,81.12676056338029
+"S3 never enrolled, 8-56 ft pooled",4,corrected,registered guest assignment,67.0,355,18.87323943661972
+"S3 never enrolled, 8-56 ft pooled",4,corrected,registered rejected,0.0,355,0.0
+"S3 never enrolled, 8-56 ft pooled",4,corrected,random-impostor full access,2.0,355,0.5633802816901409
+"S3 never enrolled, 8-56 ft pooled",4,corrected,twin-impostor full access,0.0,355,0.0
+"S3 never enrolled, 8-56 ft pooled",4,corrected,stranger guest assignment,60.0,60,100.0
+"S3 never enrolled, 8-56 ft pooled",4,corrected,stranger rejected,0.0,60,0.0
+"S3 never enrolled, 8-56 ft pooled",4,corrected,stranger full access (claiming a registered id),0.0,60,0.0
+"S3 never enrolled, 8-56 ft pooled",4,corrected,registered-vs-stranger AUROC,93.59154929577466,415,93.59154929577466
+"S3 never enrolled, 8-56 ft pooled",5,original,registered full access,315.0,355,88.73239436619718
+"S3 never enrolled, 8-56 ft pooled",5,original,registered guest assignment,40.0,355,11.267605633802818
+"S3 never enrolled, 8-56 ft pooled",5,original,registered rejected,0.0,355,0.0
+"S3 never enrolled, 8-56 ft pooled",5,original,random-impostor full access,0.0,355,0.0
+"S3 never enrolled, 8-56 ft pooled",5,original,twin-impostor full access,0.0,355,0.0
+"S3 never enrolled, 8-56 ft pooled",5,original,stranger guest assignment,13.0,59,22.033898305084744
+"S3 never enrolled, 8-56 ft pooled",5,original,stranger rejected,42.0,59,71.1864406779661
+"S3 never enrolled, 8-56 ft pooled",5,original,stranger full access (claiming a registered id),4.0,59,6.779661016949152
+"S3 never enrolled, 8-56 ft pooled",5,original,registered-vs-stranger AUROC,87.5913105753163,414,87.5913105753163
+"S3 never enrolled, 8-56 ft pooled",5,corrected,registered full access,321.0,355,90.4225352112676
+"S3 never enrolled, 8-56 ft pooled",5,corrected,registered guest assignment,34.0,355,9.577464788732394
+"S3 never enrolled, 8-56 ft pooled",5,corrected,registered rejected,0.0,355,0.0
+"S3 never enrolled, 8-56 ft pooled",5,corrected,random-impostor full access,1.0,355,0.28169014084507044
+"S3 never enrolled, 8-56 ft pooled",5,corrected,twin-impostor full access,2.0,355,0.5633802816901409
+"S3 never enrolled, 8-56 ft pooled",5,corrected,stranger guest assignment,11.0,59,18.64406779661017
+"S3 never enrolled, 8-56 ft pooled",5,corrected,stranger rejected,44.0,59,74.57627118644068
+"S3 never enrolled, 8-56 ft pooled",5,corrected,stranger full access (claiming a registered id),4.0,59,6.779661016949152
+"S3 never enrolled, 8-56 ft pooled",5,corrected,registered-vs-stranger AUROC,86.75101456194795,414,86.75101456194795
+"S3 never enrolled, 8-56 ft pooled",6,original,registered full access,337.0,357,94.39775910364145
+"S3 never enrolled, 8-56 ft pooled",6,original,registered guest assignment,7.0,357,1.9607843137254901
+"S3 never enrolled, 8-56 ft pooled",6,original,registered rejected,13.0,357,3.6414565826330536
+"S3 never enrolled, 8-56 ft pooled",6,original,random-impostor full access,1.0,357,0.2801120448179272
+"S3 never enrolled, 8-56 ft pooled",6,original,twin-impostor full access,1.0,357,0.2801120448179272
+"S3 never enrolled, 8-56 ft pooled",6,original,stranger guest assignment,34.0,60,56.666666666666664
+"S3 never enrolled, 8-56 ft pooled",6,original,stranger rejected,23.0,60,38.333333333333336
+"S3 never enrolled, 8-56 ft pooled",6,original,stranger full access (claiming a registered id),3.0,60,5.0
+"S3 never enrolled, 8-56 ft pooled",6,original,registered-vs-stranger AUROC,96.77404295051353,417,96.77404295051353
+"S3 never enrolled, 8-56 ft pooled",6,corrected,registered full access,344.0,357,96.35854341736695
+"S3 never enrolled, 8-56 ft pooled",6,corrected,registered guest assignment,6.0,357,1.680672268907563
+"S3 never enrolled, 8-56 ft pooled",6,corrected,registered rejected,7.0,357,1.9607843137254901
+"S3 never enrolled, 8-56 ft pooled",6,corrected,random-impostor full access,2.0,357,0.5602240896358543
+"S3 never enrolled, 8-56 ft pooled",6,corrected,twin-impostor full access,3.0,357,0.8403361344537815
+"S3 never enrolled, 8-56 ft pooled",6,corrected,stranger guest assignment,32.0,60,53.333333333333336
+"S3 never enrolled, 8-56 ft pooled",6,corrected,stranger rejected,23.0,60,38.333333333333336
+"S3 never enrolled, 8-56 ft pooled",6,corrected,stranger full access (claiming a registered id),5.0,60,8.333333333333332
+"S3 never enrolled, 8-56 ft pooled",6,corrected,registered-vs-stranger AUROC,97.35760971055089,417,97.35760971055089
+"S3 never enrolled, 8-56 ft pooled",7,original,registered full access,331.0,357,92.71708683473389
+"S3 never enrolled, 8-56 ft pooled",7,original,registered guest assignment,15.0,357,4.201680672268908
+"S3 never enrolled, 8-56 ft pooled",7,original,registered rejected,11.0,357,3.081232492997199
+"S3 never enrolled, 8-56 ft pooled",7,original,random-impostor full access,2.0,357,0.5602240896358543
+"S3 never enrolled, 8-56 ft pooled",7,original,twin-impostor full access,1.0,357,0.2801120448179272
+"S3 never enrolled, 8-56 ft pooled",7,original,stranger guest assignment,57.0,57,100.0
+"S3 never enrolled, 8-56 ft pooled",7,original,stranger rejected,0.0,57,0.0
+"S3 never enrolled, 8-56 ft pooled",7,original,stranger full access (claiming a registered id),0.0,57,0.0
+"S3 never enrolled, 8-56 ft pooled",7,original,registered-vs-stranger AUROC,99.28252002555409,414,99.28252002555409
+"S3 never enrolled, 8-56 ft pooled",7,corrected,registered full access,332.0,357,92.99719887955182
+"S3 never enrolled, 8-56 ft pooled",7,corrected,registered guest assignment,18.0,357,5.042016806722689
+"S3 never enrolled, 8-56 ft pooled",7,corrected,registered rejected,7.0,357,1.9607843137254901
+"S3 never enrolled, 8-56 ft pooled",7,corrected,random-impostor full access,3.0,357,0.8403361344537815
+"S3 never enrolled, 8-56 ft pooled",7,corrected,twin-impostor full access,2.0,357,0.5602240896358543
+"S3 never enrolled, 8-56 ft pooled",7,corrected,stranger guest assignment,57.0,57,100.0
+"S3 never enrolled, 8-56 ft pooled",7,corrected,stranger rejected,0.0,57,0.0
+"S3 never enrolled, 8-56 ft pooled",7,corrected,stranger full access (claiming a registered id),0.0,57,0.0
+"S3 never enrolled, 8-56 ft pooled",7,corrected,registered-vs-stranger AUROC,99.15966386554622,414,99.15966386554622
+"S3b never enrolled, 62 ft",0,original,registered full access,6.0,69,8.695652173913043
+"S3b never enrolled, 62 ft",0,original,registered guest assignment,63.0,69,91.30434782608695
+"S3b never enrolled, 62 ft",0,original,registered rejected,0.0,69,0.0
+"S3b never enrolled, 62 ft",0,original,random-impostor full access,0.0,69,0.0
+"S3b never enrolled, 62 ft",0,original,twin-impostor full access,0.0,69,0.0
+"S3b never enrolled, 62 ft",0,original,stranger guest assignment,11.0,11,100.0
+"S3b never enrolled, 62 ft",0,original,stranger rejected,0.0,11,0.0
+"S3b never enrolled, 62 ft",0,original,stranger full access (claiming a registered id),0.0,11,0.0
+"S3b never enrolled, 62 ft",0,original,registered-vs-stranger AUROC,62.582345191040844,80,62.582345191040844
+"S3b never enrolled, 62 ft",0,corrected,registered full access,5.0,69,7.246376811594203
+"S3b never enrolled, 62 ft",0,corrected,registered guest assignment,64.0,69,92.7536231884058
+"S3b never enrolled, 62 ft",0,corrected,registered rejected,0.0,69,0.0
+"S3b never enrolled, 62 ft",0,corrected,random-impostor full access,1.0,69,1.4492753623188406
+"S3b never enrolled, 62 ft",0,corrected,twin-impostor full access,0.0,69,0.0
+"S3b never enrolled, 62 ft",0,corrected,stranger guest assignment,11.0,11,100.0
+"S3b never enrolled, 62 ft",0,corrected,stranger rejected,0.0,11,0.0
+"S3b never enrolled, 62 ft",0,corrected,stranger full access (claiming a registered id),0.0,11,0.0
+"S3b never enrolled, 62 ft",0,corrected,registered-vs-stranger AUROC,64.16337285902503,80,64.16337285902503
+"S3b never enrolled, 62 ft",1,original,registered full access,0.0,68,0.0
+"S3b never enrolled, 62 ft",1,original,registered guest assignment,68.0,68,100.0
+"S3b never enrolled, 62 ft",1,original,registered rejected,0.0,68,0.0
+"S3b never enrolled, 62 ft",1,original,random-impostor full access,0.0,68,0.0
+"S3b never enrolled, 62 ft",1,original,twin-impostor full access,0.0,68,0.0
+"S3b never enrolled, 62 ft",1,original,stranger guest assignment,10.0,10,100.0
+"S3b never enrolled, 62 ft",1,original,stranger rejected,0.0,10,0.0
+"S3b never enrolled, 62 ft",1,original,stranger full access (claiming a registered id),0.0,10,0.0
+"S3b never enrolled, 62 ft",1,original,registered-vs-stranger AUROC,69.85294117647058,78,69.85294117647058
+"S3b never enrolled, 62 ft",1,corrected,registered full access,0.0,68,0.0
+"S3b never enrolled, 62 ft",1,corrected,registered guest assignment,68.0,68,100.0
+"S3b never enrolled, 62 ft",1,corrected,registered rejected,0.0,68,0.0
+"S3b never enrolled, 62 ft",1,corrected,random-impostor full access,0.0,68,0.0
+"S3b never enrolled, 62 ft",1,corrected,twin-impostor full access,0.0,68,0.0
+"S3b never enrolled, 62 ft",1,corrected,stranger guest assignment,10.0,10,100.0
+"S3b never enrolled, 62 ft",1,corrected,stranger rejected,0.0,10,0.0
+"S3b never enrolled, 62 ft",1,corrected,stranger full access (claiming a registered id),0.0,10,0.0
+"S3b never enrolled, 62 ft",1,corrected,registered-vs-stranger AUROC,72.49999999999999,78,72.49999999999999
+"S3b never enrolled, 62 ft",2,original,registered full access,0.0,66,0.0
+"S3b never enrolled, 62 ft",2,original,registered guest assignment,66.0,66,100.0
+"S3b never enrolled, 62 ft",2,original,registered rejected,0.0,66,0.0
+"S3b never enrolled, 62 ft",2,original,random-impostor full access,0.0,66,0.0
+"S3b never enrolled, 62 ft",2,original,twin-impostor full access,0.0,66,0.0
+"S3b never enrolled, 62 ft",2,original,stranger guest assignment,12.0,12,100.0
+"S3b never enrolled, 62 ft",2,original,stranger rejected,0.0,12,0.0
+"S3b never enrolled, 62 ft",2,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3b never enrolled, 62 ft",2,original,registered-vs-stranger AUROC,45.07575757575758,78,45.07575757575758
+"S3b never enrolled, 62 ft",2,corrected,registered full access,0.0,66,0.0
+"S3b never enrolled, 62 ft",2,corrected,registered guest assignment,66.0,66,100.0
+"S3b never enrolled, 62 ft",2,corrected,registered rejected,0.0,66,0.0
+"S3b never enrolled, 62 ft",2,corrected,random-impostor full access,0.0,66,0.0
+"S3b never enrolled, 62 ft",2,corrected,twin-impostor full access,0.0,66,0.0
+"S3b never enrolled, 62 ft",2,corrected,stranger guest assignment,12.0,12,100.0
+"S3b never enrolled, 62 ft",2,corrected,stranger rejected,0.0,12,0.0
+"S3b never enrolled, 62 ft",2,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3b never enrolled, 62 ft",2,corrected,registered-vs-stranger AUROC,45.580808080808076,78,45.580808080808076
+"S3b never enrolled, 62 ft",3,original,registered full access,6.0,67,8.955223880597014
+"S3b never enrolled, 62 ft",3,original,registered guest assignment,61.0,67,91.04477611940298
+"S3b never enrolled, 62 ft",3,original,registered rejected,0.0,67,0.0
+"S3b never enrolled, 62 ft",3,original,random-impostor full access,0.0,67,0.0
+"S3b never enrolled, 62 ft",3,original,twin-impostor full access,0.0,67,0.0
+"S3b never enrolled, 62 ft",3,original,stranger guest assignment,12.0,12,100.0
+"S3b never enrolled, 62 ft",3,original,stranger rejected,0.0,12,0.0
+"S3b never enrolled, 62 ft",3,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3b never enrolled, 62 ft",3,original,registered-vs-stranger AUROC,58.95522388059701,79,58.95522388059701
+"S3b never enrolled, 62 ft",3,corrected,registered full access,6.0,67,8.955223880597014
+"S3b never enrolled, 62 ft",3,corrected,registered guest assignment,61.0,67,91.04477611940298
+"S3b never enrolled, 62 ft",3,corrected,registered rejected,0.0,67,0.0
+"S3b never enrolled, 62 ft",3,corrected,random-impostor full access,0.0,67,0.0
+"S3b never enrolled, 62 ft",3,corrected,twin-impostor full access,0.0,67,0.0
+"S3b never enrolled, 62 ft",3,corrected,stranger guest assignment,12.0,12,100.0
+"S3b never enrolled, 62 ft",3,corrected,stranger rejected,0.0,12,0.0
+"S3b never enrolled, 62 ft",3,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3b never enrolled, 62 ft",3,corrected,registered-vs-stranger AUROC,61.318407960199,79,61.318407960199
+"S3b never enrolled, 62 ft",4,original,registered full access,5.0,68,7.352941176470589
+"S3b never enrolled, 62 ft",4,original,registered guest assignment,63.0,68,92.64705882352942
+"S3b never enrolled, 62 ft",4,original,registered rejected,0.0,68,0.0
+"S3b never enrolled, 62 ft",4,original,random-impostor full access,0.0,68,0.0
+"S3b never enrolled, 62 ft",4,original,twin-impostor full access,0.0,68,0.0
+"S3b never enrolled, 62 ft",4,original,stranger guest assignment,11.0,11,100.0
+"S3b never enrolled, 62 ft",4,original,stranger rejected,0.0,11,0.0
+"S3b never enrolled, 62 ft",4,original,stranger full access (claiming a registered id),0.0,11,0.0
+"S3b never enrolled, 62 ft",4,original,registered-vs-stranger AUROC,15.775401069518717,79,15.775401069518717
+"S3b never enrolled, 62 ft",4,corrected,registered full access,4.0,68,5.88235294117647
+"S3b never enrolled, 62 ft",4,corrected,registered guest assignment,64.0,68,94.11764705882352
+"S3b never enrolled, 62 ft",4,corrected,registered rejected,0.0,68,0.0
+"S3b never enrolled, 62 ft",4,corrected,random-impostor full access,1.0,68,1.4705882352941175
+"S3b never enrolled, 62 ft",4,corrected,twin-impostor full access,0.0,68,0.0
+"S3b never enrolled, 62 ft",4,corrected,stranger guest assignment,11.0,11,100.0
+"S3b never enrolled, 62 ft",4,corrected,stranger rejected,0.0,11,0.0
+"S3b never enrolled, 62 ft",4,corrected,stranger full access (claiming a registered id),0.0,11,0.0
+"S3b never enrolled, 62 ft",4,corrected,registered-vs-stranger AUROC,16.176470588235293,79,16.176470588235293
+"S3b never enrolled, 62 ft",5,original,registered full access,6.0,67,8.955223880597014
+"S3b never enrolled, 62 ft",5,original,registered guest assignment,61.0,67,91.04477611940298
+"S3b never enrolled, 62 ft",5,original,registered rejected,0.0,67,0.0
+"S3b never enrolled, 62 ft",5,original,random-impostor full access,0.0,67,0.0
+"S3b never enrolled, 62 ft",5,original,twin-impostor full access,0.0,67,0.0
+"S3b never enrolled, 62 ft",5,original,stranger guest assignment,11.0,11,100.0
+"S3b never enrolled, 62 ft",5,original,stranger rejected,0.0,11,0.0
+"S3b never enrolled, 62 ft",5,original,stranger full access (claiming a registered id),0.0,11,0.0
+"S3b never enrolled, 62 ft",5,original,registered-vs-stranger AUROC,43.69063772048847,78,43.69063772048847
+"S3b never enrolled, 62 ft",5,corrected,registered full access,7.0,67,10.44776119402985
+"S3b never enrolled, 62 ft",5,corrected,registered guest assignment,60.0,67,89.55223880597015
+"S3b never enrolled, 62 ft",5,corrected,registered rejected,0.0,67,0.0
+"S3b never enrolled, 62 ft",5,corrected,random-impostor full access,0.0,67,0.0
+"S3b never enrolled, 62 ft",5,corrected,twin-impostor full access,0.0,67,0.0
+"S3b never enrolled, 62 ft",5,corrected,stranger guest assignment,11.0,11,100.0
+"S3b never enrolled, 62 ft",5,corrected,stranger rejected,0.0,11,0.0
+"S3b never enrolled, 62 ft",5,corrected,stranger full access (claiming a registered id),0.0,11,0.0
+"S3b never enrolled, 62 ft",5,corrected,registered-vs-stranger AUROC,43.82632293080054,78,43.82632293080054
+"S3b never enrolled, 62 ft",6,original,registered full access,10.0,67,14.925373134328357
+"S3b never enrolled, 62 ft",6,original,registered guest assignment,56.0,67,83.5820895522388
+"S3b never enrolled, 62 ft",6,original,registered rejected,1.0,67,1.4925373134328357
+"S3b never enrolled, 62 ft",6,original,random-impostor full access,0.0,67,0.0
+"S3b never enrolled, 62 ft",6,original,twin-impostor full access,0.0,67,0.0
+"S3b never enrolled, 62 ft",6,original,stranger guest assignment,12.0,12,100.0
+"S3b never enrolled, 62 ft",6,original,stranger rejected,0.0,12,0.0
+"S3b never enrolled, 62 ft",6,original,stranger full access (claiming a registered id),0.0,12,0.0
+"S3b never enrolled, 62 ft",6,original,registered-vs-stranger AUROC,62.68656716417911,79,62.68656716417911
+"S3b never enrolled, 62 ft",6,corrected,registered full access,11.0,67,16.417910447761194
+"S3b never enrolled, 62 ft",6,corrected,registered guest assignment,55.0,67,82.08955223880598
+"S3b never enrolled, 62 ft",6,corrected,registered rejected,1.0,67,1.4925373134328357
+"S3b never enrolled, 62 ft",6,corrected,random-impostor full access,0.0,67,0.0
+"S3b never enrolled, 62 ft",6,corrected,twin-impostor full access,0.0,67,0.0
+"S3b never enrolled, 62 ft",6,corrected,stranger guest assignment,12.0,12,100.0
+"S3b never enrolled, 62 ft",6,corrected,stranger rejected,0.0,12,0.0
+"S3b never enrolled, 62 ft",6,corrected,stranger full access (claiming a registered id),0.0,12,0.0
+"S3b never enrolled, 62 ft",6,corrected,registered-vs-stranger AUROC,64.05472636815921,79,64.05472636815921
+"S3b never enrolled, 62 ft",7,original,registered full access,7.0,68,10.294117647058822
+"S3b never enrolled, 62 ft",7,original,registered guest assignment,61.0,68,89.70588235294117
+"S3b never enrolled, 62 ft",7,original,registered rejected,0.0,68,0.0
+"S3b never enrolled, 62 ft",7,original,random-impostor full access,0.0,68,0.0
+"S3b never enrolled, 62 ft",7,original,twin-impostor full access,0.0,68,0.0
+"S3b never enrolled, 62 ft",7,original,stranger guest assignment,11.0,11,100.0
+"S3b never enrolled, 62 ft",7,original,stranger rejected,0.0,11,0.0
+"S3b never enrolled, 62 ft",7,original,stranger full access (claiming a registered id),0.0,11,0.0
+"S3b never enrolled, 62 ft",7,original,registered-vs-stranger AUROC,53.877005347593574,79,53.877005347593574
+"S3b never enrolled, 62 ft",7,corrected,registered full access,7.0,68,10.294117647058822
+"S3b never enrolled, 62 ft",7,corrected,registered guest assignment,61.0,68,89.70588235294117
+"S3b never enrolled, 62 ft",7,corrected,registered rejected,0.0,68,0.0
+"S3b never enrolled, 62 ft",7,corrected,random-impostor full access,0.0,68,0.0
+"S3b never enrolled, 62 ft",7,corrected,twin-impostor full access,0.0,68,0.0
+"S3b never enrolled, 62 ft",7,corrected,stranger guest assignment,11.0,11,100.0
+"S3b never enrolled, 62 ft",7,corrected,stranger rejected,0.0,11,0.0
+"S3b never enrolled, 62 ft",7,corrected,stranger full access (claiming a registered id),0.0,11,0.0
+"S3b never enrolled, 62 ft",7,corrected,registered-vs-stranger AUROC,52.54010695187166,79,52.54010695187166

@@ -1,0 +1,31 @@
+check, all 16 fitted together @ 1 %: GAR 98.52  FAR 0.844   (paper S3: 98.52/0.745 and 95.57/0.113)
+check, all 16 fitted together @ 0.1 %: GAR 95.36  FAR 0.098   (paper S3: 98.52/0.745 and 95.57/0.113)
+
+=== E1. ADDING AN APPROVED RADIO WITHOUT RETRAINING — S3 test, averaged over the 16 radios (%) ===
+                                                  stranger_accepted_before  new_GAR  new_GAR_worst_radio  attacks_on_new_accepted  attacks_on_new_worst_radio  new_as_impostor  existing_GAR_before  existing_GAR_after  existing_FAR_before  existing_FAR_after
+target        enrollment                                                                                                                                                                                                                                        
+1 % val FAR   all 5 gallery distances, both runs                    100.00    98.10                90.00                     1.31                        8.54             1.50                98.38               98.33                 0.81                0.79
+              one distance (26 ft), both runs                       100.00    97.67                86.67                     1.34                        8.99             1.47                98.38               98.35                 0.81                0.80
+              one distance (26 ft), one run                         100.00    97.67                86.67                     1.27                        8.31             1.54                98.38               98.35                 0.81                0.80
+0.1 % val FAR all 5 gallery distances, both runs                     70.42    95.15                83.33                     0.20                        1.57             0.20                95.50               95.37                 0.12                0.12
+              one distance (26 ft), both runs                        70.42    94.32                80.00                     0.14                        1.35             0.20                95.50               95.42                 0.12                0.12
+              one distance (26 ft), one run                          70.42    94.53                80.00                     0.17                        1.80             0.21                95.50               95.40                 0.12                0.12
+
+per radio (all 5 gallery distances, 0.1 % target):
+new_radio  stranger_accepted_before  new_GAR  attacks_on_new_accepted
+  3123D52                     26.67   100.00                     0.00
+  3123D54                     93.33   100.00                     0.23
+  3123D58                    100.00    93.10                     1.57
+  3123D64                     39.29   100.00                     0.00
+  3123D65                     24.14    86.21                     0.00
+  3123D70                    100.00   100.00                     0.00
+  3123D76                     56.67   100.00                     0.00
+  3123D78                     80.00    83.33                     0.00
+  3123D79                     93.33    83.33                     0.23
+  3123D7B                     43.33   100.00                     0.00
+  3123D7D                     56.67    86.67                     0.00
+  3123D7E                     80.00   100.00                     0.00
+  3123D80                     96.67   100.00                     0.00
+  3123D89                     76.67    96.67                     0.68
+  3123EFE                     63.33   100.00                     0.45
+  3124E4A                     96.55    93.10                     0.00

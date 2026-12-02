@@ -1,0 +1,7 @@
+,test,system,dGAR,dFAR,FAR_lower_significant,GAR_not_lower
+0,S3 8-56 ft,C2 conditioned refs (noise),-0.817 (-2.947 to +0.839),+0.574 (+0.306 to +0.886),False,False
+1,S3 8-56 ft,B0 + best match,-0.625 (-1.477 to +0.000),-0.338 (-0.520 to -0.183),True,False
+2,S3 8-56 ft,C2 + best match,-4.186 (-6.977 to -1.895),-0.256 (-0.478 to -0.055),True,False
+3,S3b 62 ft (exploratory),C2 conditioned refs (noise),+10.054 (-2.223 to +22.472),-0.369 (-1.087 to +0.307),False,False
+4,S3b 62 ft (exploratory),B0 + best match,+0.000 (+0.000 to +0.000),+0.000 (+0.000 to +0.000),False,True
+5,S3b 62 ft (exploratory),C2 + best match,+10.054 (-2.223 to +22.472),-0.369 (-1.087 to +0.307),False,False

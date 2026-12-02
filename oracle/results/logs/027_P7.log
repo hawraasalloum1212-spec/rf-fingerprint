@@ -1,0 +1,27 @@
+degraded copies used: 29 of 32 (excluded: 62 ft SNR not below the 56 ft SNR, or no frames); mean |measured - target| on the used copies = 1.03 dB
+=== P7. SNR (dB): 56 ft source, 62 ft target (same radio and run), degraded copy as measured by the receiver ===
+      snr_source  snr_target  snr_measured
+mean       14.10       10.03         11.06
+std         2.22        2.97          2.85
+min        10.27        5.46          6.60
+max        18.39       16.89         17.59
+
+=== P7. S3b model (enrolled 2-50 ft), threshold 1 % FAR on 38 ft — TEST (%) ===
+                                          acc     AUC     GAR    FAR  worst_pair_FAR  pairs_accepted  decisions
+B0 baseline LDA (A1/A2) real 62 ft     55.556  85.156  58.889  4.370           100.0            28.0       90.0
+                        56 ft natural  77.778  97.226  84.444  3.037           100.0            20.0       90.0
+
+=== P7. TRAIT SHIFT FROM 56 ft: real 62 ft vs 56 ft degraded to the same SNR (1.0 = typical gap between radios; corr = same direction per radio) ===
+                 real_62_shift  degraded_shift  corr_per_radio
+cfo_fine_khz              0.03            0.01            0.81
+cfo_cp_khz                0.10            0.01            0.23
+clock_drift               1.32            0.81           -0.47
+lo_leak_re                0.52            0.41           -0.07
+lo_leak_im                0.36            0.27            0.68
+iq_ratio_re               0.40            0.13            0.86
+iq_ratio_im               0.80            0.73            0.65
+iq_ratio_abs              1.22            1.04            0.93
+amp_compression           0.00            0.00             NaN
+phase_noise               1.42            0.77            0.88
+pilot_amp_drift           1.20            0.36            0.56
+-> similar results AND similar shifts = SNR explains the 62 ft drop; different = other propagation / hardware effects matter.

@@ -1,0 +1,31 @@
+=== E4. TWO-BRANCH SYSTEM — router accuracy and end-to-end results, 0.1 % val FAR, averaged over 16 unknown attackers (%) ===
+packets                         256    512
+router_registered_correct     91.04  87.96
+router_unknown_correct        69.98  86.25
+known_GAR                     89.13  86.83
+known_sent_to_unknown_branch   8.96  12.04
+insider_FAR                    0.05   0.10
+unknown_FAR                    1.91   1.21
+router_accuracy_balanced      80.51  87.10
+worst_twin_accepted           89.66  90.00
+unknown_radios_fully_blocked   7.00  11.00
+
+per unknown radio (router detected it as unknown, %):
+packets     256    512
+attacker              
+3123D52   100.0  100.0
+3123D54   100.0  100.0
+3123D58     7.0   10.0
+3123D64   100.0  100.0
+3123D65    83.0  100.0
+3123D70   100.0  100.0
+3123D76    77.0  100.0
+3123D78    60.0  100.0
+3123D79    20.0   20.0
+3123D7B    83.0  100.0
+3123D7D    33.0   90.0
+3123D7E   100.0  100.0
+3123D80   100.0  100.0
+3123D89    27.0   80.0
+3123EFE    30.0   80.0
+3124E4A   100.0  100.0

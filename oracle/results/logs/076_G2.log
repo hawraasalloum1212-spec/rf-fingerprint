@@ -1,0 +1,12 @@
+=== G2. TRAJECTORY RULES vs SIMPLY TIGHTENING THE GATE TO THE SAME GAR — 512 packets, averaged over 16 unknown attackers (%) ===
+                                                          known_GAR  unknown_FAR  lookalike_closest1  twin  insider_FAR  current_unknown_FAR_same_GAR  current_lookalike_closest1_same_GAR  current_twin_same_GAR
+split              system                                                                                                                                                                                        
+paper split        current system (gate 99 %)                 87.29         0.33                5.00  40.0          NaN                           NaN                                  NaN                    NaN
+                   + T-a: best match at all 8 points          81.62         0.25                3.75  30.0         0.00                           NaN                                  NaN                    NaN
+                   + T-b: best match at last 4 points         86.75         0.29                4.38  35.0         0.02                          0.29                                 4.33                  34.62
+                   + T-c: stable score (99 % of genuine)      86.17         0.33                5.00  40.0         0.03                          0.24                                 3.65                  29.23
+confirmation split current system (gate 99 %)                 82.46         0.25                3.75  30.0          NaN                           NaN                                  NaN                    NaN
+                   + T-a: best match at all 8 points          75.79         0.25                3.75  30.0         0.04                          0.10                                 1.48                  11.80
+                   + T-b: best match at last 4 points         80.58         0.25                3.75  30.0         0.08                          0.23                                 3.43                  27.45
+                   + T-c: stable score (99 % of genuine)      79.04         0.25                3.75  30.0         0.17                          0.14                                 2.12                  16.98
+-> a trajectory rule helps if its unknown_FAR / lookalike_closest1 / twin are LOWER than the 'current_..._same_GAR' columns of its row.

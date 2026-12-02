@@ -1,0 +1,11 @@
+=== F3. SEQUENTIAL AUTHENTICATION — 'both together', same 512-packet windows, averaged over 16 unknown attackers (%; packets = average listened) ===
+                                        known_GAR  unknown_FAR  lookalike_closest1  twin  packets_genuine  packets_attacker  decided_early_genuine
+split              system                                                                                                                         
+paper split        fixed 256                90.38         1.21               15.00  85.0           256.00            256.00                    NaN
+                   fixed 512                87.29         0.33                5.00  40.0           512.00            512.00                    NaN
+                   adaptive 256 -> 512      87.25         0.38                5.62  40.0           295.36            261.65                  84.62
+confirmation split fixed 256                82.21         0.33                5.00  40.0           256.00            256.00                    NaN
+                   fixed 512                82.46         0.25                3.75  30.0           512.00            512.00                    NaN
+                   adaptive 256 -> 512      80.29         0.25                3.75  30.0           272.85            256.43                  93.42
+-> adaptive is useful if its unknown / look-alike / twin FAR is close to 'fixed 512' while its average packets are clearly below 512.
+check: 'fixed 512' must equal E10 (v2) 'both together | 512 | gate 99 %' (paper split: 87.29 / 0.33)

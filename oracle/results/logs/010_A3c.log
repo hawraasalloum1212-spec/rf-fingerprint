@@ -1,0 +1,109 @@
+=== CHECKS ===
+  twins verified (not itself, closest eligible CFO): 2496
+  twin differs from earlier rule (CFO from 2-62 ft gallery, argsort[1]): 508
+  LDA identical to A1/A2 fit_model: 3
+  folds: 12 registered / 2 development strangers / 2 test strangers, disjoint in every fold (asserted)
+  development strangers never in LDA training; test strangers never in calibration (asserted)
+
+=== CALIBRATION (38 ft only, per fold; mean over folds) ===
+                                   tau_claim  val_FAR_claim_pct  val_impostor_claims  dev_stranger_decisions
+test                                                                                                        
+S2 new recording, 8-56 ft              0.000              0.947               1584.0                    24.0
+S3 never enrolled, 8 ft                0.072              0.884                792.0                    12.0
+S3 never enrolled, 20 ft               0.072              0.884                792.0                    12.0
+S3 never enrolled, 32 ft               0.072              0.884                792.0                    12.0
+S3 never enrolled, 44 ft               0.072              0.884                792.0                    12.0
+S3 never enrolled, 56 ft               0.072              0.884                792.0                    12.0
+S3 never enrolled, 8-56 ft pooled      0.072              0.884                792.0                    12.0
+S3b never enrolled, 62 ft              0.000              0.884                792.0                    12.0
+
+=== A3 ORIGINAL vs A3c CORRECTED — same folds, decisions and claims; pooled over 8 folds (%) ===
+(AUROC: mean over folds; attempts = registered + stranger decisions)
+                                                                                   original A3 %  corrected A3c %  change  attempts (8 folds)  fold std orig  fold std corr
+test                              metric                                                                                                                                   
+S2 new recording, 8-56 ft         registered full access                                   88.37            94.35    5.98                5700          12.08           6.99
+                                  registered guest assignment                              10.02             5.63   -4.39                5700          12.47           7.00
+                                  registered rejected                                       1.61             0.02   -1.60                5700           0.69           0.05
+                                  random-impostor full access                               0.14             3.33    3.19                5700           0.13           2.73
+                                  twin-impostor full access                                 0.37             5.47    5.11                5700           0.42           2.59
+                                  stranger guest assignment                                78.00            81.89    3.89                 950          15.35          12.12
+                                  stranger rejected                                        20.42            13.37   -7.05                 950          14.64           9.86
+                                  stranger full access (claiming a registered id)           1.58             4.74    3.16                 950           1.37           4.18
+                                  registered-vs-stranger AUROC                             95.87            96.51    0.64                6650           2.36           2.41
+S3 never enrolled, 8 ft           registered full access                                   92.88            92.01   -0.87                 576          19.04          20.38
+                                  registered guest assignment                               7.12             7.99    0.87                 576          19.04          20.38
+                                  registered rejected                                       0.00             0.00    0.00                 576           0.00           0.00
+                                  random-impostor full access                               0.00             0.35    0.35                 576           0.00           0.98
+                                  twin-impostor full access                                 0.00             0.17    0.17                 576           0.00           0.49
+                                  stranger guest assignment                                75.00            75.00    0.00                  96          37.80          37.80
+                                  stranger rejected                                        22.92            21.88   -1.04                  96          34.72          34.20
+                                  stranger full access (claiming a registered id)           2.08             3.12    1.04                  96           3.86           6.20
+                                  registered-vs-stranger AUROC                             99.68            99.45   -0.23                 672           0.90           1.34
+S3 never enrolled, 20 ft          registered full access                                   95.66            96.18    0.52                 576          12.28          10.80
+                                  registered guest assignment                               4.34             3.82   -0.52                 576          12.28          10.80
+                                  registered rejected                                       0.00             0.00    0.00                 576           0.00           0.00
+                                  random-impostor full access                               0.00             0.00    0.00                 576           0.00           0.00
+                                  twin-impostor full access                                 0.00             0.00    0.00                 576           0.00           0.00
+                                  stranger guest assignment                                72.92            75.00    2.08                  96          36.66          37.80
+                                  stranger rejected                                        23.96            20.83   -3.12                  96          34.05          33.92
+                                  stranger full access (claiming a registered id)           3.12             4.17    1.04                  96           4.31           8.91
+                                  registered-vs-stranger AUROC                            100.00            99.96   -0.04                 672           0.00           0.12
+S3 never enrolled, 32 ft          registered full access                                   90.80            90.62   -0.17                 576          25.47          25.41
+                                  registered guest assignment                               9.20             9.38    0.17                 576          25.47          25.41
+                                  registered rejected                                       0.00             0.00    0.00                 576           0.00           0.00
+                                  random-impostor full access                               0.00             0.35    0.35                 576           0.00           0.64
+                                  twin-impostor full access                                 0.00             0.35    0.35                 576           0.00           0.64
+                                  stranger guest assignment                                78.12            78.12    0.00                  96          28.50          31.16
+                                  stranger rejected                                        18.75            17.71   -1.04                  96          26.26          26.89
+                                  stranger full access (claiming a registered id)           3.12             4.17    1.04                  96           4.31           8.91
+                                  registered-vs-stranger AUROC                             99.93            99.80   -0.13                 672           0.16           0.57
+S3 never enrolled, 44 ft          registered full access                                   89.58            89.93    0.35                 576          25.20          24.68
+                                  registered guest assignment                              10.42            10.07   -0.35                 576          25.20          24.68
+                                  registered rejected                                       0.00             0.00    0.00                 576           0.00           0.00
+                                  random-impostor full access                               0.00             0.17    0.17                 576           0.00           0.49
+                                  twin-impostor full access                                 0.00             0.69    0.69                 576           0.00           0.74
+                                  stranger guest assignment                                75.00            75.00    0.00                  96          37.80          37.80
+                                  stranger rejected                                        23.96            22.92   -1.04                  96          37.12          34.72
+                                  stranger full access (claiming a registered id)           1.04             2.08    1.04                  96           2.95           3.86
+                                  registered-vs-stranger AUROC                             98.90            99.05    0.14                 672           2.26           1.89
+S3 never enrolled, 56 ft          registered full access                                   37.78            36.67   -1.11                 540          24.35          30.94
+                                  registered guest assignment                              56.67            59.81    3.15                 540          31.09          34.57
+                                  registered rejected                                       5.56             3.52   -2.04                 540           7.65           4.37
+                                  random-impostor full access                               1.11             1.11    0.00                 540           1.69           1.52
+                                  twin-impostor full access                                 0.56             0.93    0.37                 540           0.76           1.54
+                                  stranger guest assignment                                93.33            91.11   -2.22                  90           8.90          13.79
+                                  stranger rejected                                         6.67             6.67    0.00                  90           8.90          11.60
+                                  stranger full access (claiming a registered id)           0.00             2.22    2.22                  90           0.00           6.43
+                                  registered-vs-stranger AUROC                             85.23            83.68   -1.54                 630          14.01          15.11
+S3 never enrolled, 8-56 ft pooled registered full access                                   81.89            81.65   -0.25                2844          19.90          20.08
+                                  registered guest assignment                              17.05            17.69    0.63                2844          20.61          20.53
+                                  registered rejected                                       1.05             0.67   -0.39                2844           1.48           0.85
+                                  random-impostor full access                               0.11             0.35    0.25                2844           0.21           0.33
+                                  twin-impostor full access                                 0.11             0.42    0.32                2844           0.15           0.30
+                                  stranger guest assignment                                78.69            78.69    0.00                 474          29.41          31.23
+                                  stranger rejected                                        19.62            19.20   -0.42                 474          26.86          28.30
+                                  stranger full access (claiming a registered id)           1.69             2.11    0.42                 474           2.70           3.44
+                                  registered-vs-stranger AUROC                             94.43            93.88   -0.55                3318           3.83           4.27
+S3b never enrolled, 62 ft         registered full access                                    7.41             7.41    0.00                 540           5.09           5.52
+                                  registered guest assignment                              92.41            92.41    0.00                 540           5.42           5.88
+                                  registered rejected                                       0.19             0.19    0.00                 540           0.53           0.53
+                                  random-impostor full access                               0.00             0.37    0.37                 540           0.00           0.68
+                                  twin-impostor full access                                 0.00             0.00    0.00                 540           0.00           0.00
+                                  stranger guest assignment                               100.00           100.00    0.00                  90           0.00           0.00
+                                  stranger rejected                                         0.00             0.00    0.00                  90           0.00           0.00
+                                  stranger full access (claiming a registered id)           0.00             0.00    0.00                  90           0.00           0.00
+                                  registered-vs-stranger AUROC                             51.56            52.52    0.96                 630          17.01          17.69
+
+=== WORST-PAIR IMPOSTOR FULL ACCESS — every registered attacker x every registered claim, searched again at each test distance ===
+(per fold: highest full-access rate of any attacker-target pair; then mean and max over the 8 folds)
+                                  worst_pair_mean           worst_pair_max           attempts_per_pair           most_frequent_worst                    
+rule                                     original corrected       original corrected          original corrected            original           corrected
+test                                                                                                                                                    
+S2 new recording, 8-56 ft                     6.1      17.1            8.3      28.3              60.0      60.0  3123D54 as 3123D80  3123D79 as 3123D58
+S3 never enrolled, 8 ft                       0.0      25.0            0.0      83.3               6.0       6.0       none accepted       none accepted
+S3 never enrolled, 20 ft                      0.0      16.7            0.0      33.3               6.0       6.0       none accepted  3123D58 as 3123D79
+S3 never enrolled, 32 ft                      0.0      33.3            0.0      50.0               6.0       6.0       none accepted  3123D58 as 3123EFE
+S3 never enrolled, 44 ft                      0.0      29.2            0.0      66.7               6.0       6.0       none accepted  3123D58 as 3123D79
+S3 never enrolled, 56 ft                     21.7      40.4           50.0     100.0               6.0       6.0       none accepted  3123D7D as 3123D89
+S3 never enrolled, 8-56 ft pooled             4.2      16.0           10.0      23.3              30.0      30.0       none accepted  3123D58 as 3123D79
+S3b never enrolled, 62 ft                     2.1      14.6           16.7      33.3               5.0       6.0       none accepted       none accepted

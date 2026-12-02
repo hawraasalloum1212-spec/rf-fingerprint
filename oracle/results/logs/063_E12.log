@@ -1,0 +1,81 @@
+E12 finished: 640 rows saved, 0 folds failed []
+
+=== E12 [gate 99 %] GENUINE + INSIDER ATTACKS (%) — 10 known, 4 new (never trained), averaged over 20 folds ===
+                                                                     new_GAR  known_GAR  known_attacks_new  new_attacks_new  lookalike_attacks_new
+data        split              packets enrollment                                                                                                 
+development paper split        256     all enrolled distances          85.42      88.06               0.19             0.14                   1.43
+UNTOUCHED   paper split        256     all enrolled distances          84.29      86.67               0.19             0.12                   1.62
+development paper split        256     one recording (26 ft, run 1)    87.15      88.01               0.18             0.33                   1.84
+UNTOUCHED   paper split        256     one recording (26 ft, run 1)    86.78      86.53               0.17             0.33                   1.81
+development paper split        512     all enrolled distances          79.50      86.55               0.40             0.08                   4.00
+UNTOUCHED   paper split        512     all enrolled distances          78.17      85.32               0.42             0.12                   3.81
+development paper split        512     one recording (26 ft, run 1)    83.62      86.55               0.31             0.17                   3.25
+UNTOUCHED   paper split        512     one recording (26 ft, run 1)    84.04      85.32               0.32             0.23                   3.12
+development confirmation split 256     all enrolled distances          73.98      81.76               0.26             0.06                   2.25
+UNTOUCHED   confirmation split 256     all enrolled distances          71.83      80.66               0.23             0.02                   1.91
+development confirmation split 256     one recording (26 ft, run 1)    79.43      81.71               0.20             0.13                   1.81
+UNTOUCHED   confirmation split 256     one recording (26 ft, run 1)    79.25      80.65               0.19             0.11                   1.56
+development confirmation split 512     all enrolled distances          71.00      82.15               0.25             0.08                   2.62
+UNTOUCHED   confirmation split 512     all enrolled distances          69.40      82.19               0.17             0.10                   1.88
+development confirmation split 512     one recording (26 ft, run 1)    80.12      82.20               0.10             0.04                   0.88
+UNTOUCHED   confirmation split 512     one recording (26 ft, run 1)    79.94      82.21               0.11             0.04                   0.75
+
+=== E12 [gate 99 %] OUTSIDER ATTACKS: 2 strangers (never trained, never registered) (%) ===
+                                                                     stranger_attacks_new  stranger_attacks_known  stranger_lookalike  stranger_worst_target
+data        split              packets enrollment                                                                                                           
+development paper split        256     all enrolled distances                        1.46                    1.21               14.60                  28.37
+UNTOUCHED   paper split        256     all enrolled distances                        1.39                    1.26               14.75                  28.75
+development paper split        256     one recording (26 ft, run 1)                  1.37                    1.19               14.57                  27.96
+UNTOUCHED   paper split        256     one recording (26 ft, run 1)                  1.34                    1.25               14.75                  28.62
+development paper split        512     all enrolled distances                        0.38                    0.22                3.75                   7.50
+UNTOUCHED   paper split        512     all enrolled distances                        0.12                    0.22                2.38                   4.75
+development paper split        512     one recording (26 ft, run 1)                  0.19                    0.22                3.00                   6.00
+UNTOUCHED   paper split        512     one recording (26 ft, run 1)                  0.22                    0.22                2.75                   5.50
+development confirmation split 256     all enrolled distances                        0.67                    0.33                5.63                  11.92
+UNTOUCHED   confirmation split 256     all enrolled distances                        0.53                    0.39                5.75                  11.50
+development confirmation split 256     one recording (26 ft, run 1)                  0.46                    0.33                4.69                   9.87
+UNTOUCHED   confirmation split 256     one recording (26 ft, run 1)                  0.47                    0.39                5.25                  10.62
+development confirmation split 512     all enrolled distances                        0.38                    0.18                3.25                   6.50
+UNTOUCHED   confirmation split 512     all enrolled distances                        0.31                    0.24                3.62                   7.25
+development confirmation split 512     one recording (26 ft, run 1)                  0.38                    0.18                3.25                   6.50
+UNTOUCHED   confirmation split 512     one recording (26 ft, run 1)                  0.31                    0.24                3.62                   7.25
+
+=== E12 [no gate] GENUINE + INSIDER ATTACKS (%) — 10 known, 4 new (never trained), averaged over 20 folds ===
+                                                                     new_GAR  known_GAR  known_attacks_new  new_attacks_new  lookalike_attacks_new
+data        split              packets enrollment                                                                                                 
+development paper split        256     all enrolled distances          93.12      94.19               0.38             0.77                   3.32
+UNTOUCHED   paper split        256     all enrolled distances          93.80      93.41               0.44             0.61                   3.78
+development paper split        256     one recording (26 ft, run 1)    95.41      94.19               0.32             0.75                   3.10
+UNTOUCHED   paper split        256     one recording (26 ft, run 1)    95.23      93.45               0.39             0.65                   3.38
+development paper split        512     all enrolled distances          95.00      97.45               1.54             1.29                  11.12
+UNTOUCHED   paper split        512     all enrolled distances          95.86      97.86               1.53             1.00                  11.81
+development paper split        512     one recording (26 ft, run 1)    98.25      97.35               1.32             1.21                  12.75
+UNTOUCHED   paper split        512     one recording (26 ft, run 1)    98.23      98.01               1.39             1.09                  12.25
+development confirmation split 256     all enrolled distances          92.94      94.73               0.68             0.66                   4.62
+UNTOUCHED   confirmation split 256     all enrolled distances          92.32      94.34               0.71             0.47                   4.66
+development confirmation split 256     one recording (26 ft, run 1)    95.44      94.66               0.66             0.43                   4.60
+UNTOUCHED   confirmation split 256     one recording (26 ft, run 1)    95.07      94.33               0.73             0.41                   4.78
+development confirmation split 512     all enrolled distances          94.25      96.55               0.99             1.04                   6.50
+UNTOUCHED   confirmation split 512     all enrolled distances          95.86      97.58               1.02             1.01                   7.01
+development confirmation split 512     one recording (26 ft, run 1)    97.25      96.55               1.05             0.75                   7.38
+UNTOUCHED   confirmation split 512     one recording (26 ft, run 1)    97.67      97.63               0.96             0.79                   7.01
+
+=== E12 [no gate] OUTSIDER ATTACKS: 2 strangers (never trained, never registered) (%) ===
+                                                                     stranger_attacks_new  stranger_attacks_known  stranger_lookalike  stranger_worst_target
+data        split              packets enrollment                                                                                                           
+development paper split        256     all enrolled distances                        8.74                    6.88               66.16                  85.28
+UNTOUCHED   paper split        256     all enrolled distances                        8.54                    6.99               65.68                  86.97
+development paper split        256     one recording (26 ft, run 1)                  8.82                    6.94               69.72                  86.80
+UNTOUCHED   paper split        256     one recording (26 ft, run 1)                  8.30                    7.11               68.71                  86.97
+development paper split        512     all enrolled distances                       11.75                   10.48               82.75                  95.50
+UNTOUCHED   paper split        512     all enrolled distances                       11.37                   10.20               81.22                  95.21
+development paper split        512     one recording (26 ft, run 1)                 11.62                   10.90               84.00                  94.00
+UNTOUCHED   paper split        512     one recording (26 ft, run 1)                 11.64                   10.57               84.05                  93.72
+development confirmation split 256     all enrolled distances                        8.76                    7.11               66.90                  88.39
+UNTOUCHED   confirmation split 256     all enrolled distances                        8.60                    7.11               66.96                  88.56
+development confirmation split 256     one recording (26 ft, run 1)                  8.48                    7.25               68.15                  89.38
+UNTOUCHED   confirmation split 256     one recording (26 ft, run 1)                  8.31                    7.25               68.86                  90.34
+development confirmation split 512     all enrolled distances                       11.19                    8.82               77.50                  95.50
+UNTOUCHED   confirmation split 512     all enrolled distances                       11.15                    8.62               77.60                  94.74
+development confirmation split 512     one recording (26 ft, run 1)                 11.62                    9.07               77.50                  94.50
+UNTOUCHED   confirmation split 512     one recording (26 ft, run 1)                 11.15                    8.76               78.14                  94.68

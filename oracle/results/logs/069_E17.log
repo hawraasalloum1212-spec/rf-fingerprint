@@ -1,0 +1,27 @@
+E17 finished: 1040 rows saved, 0 folds failed []
+
+=== E17 [UNTOUCHED] risk-aware packets vs uniform vs RANDOM control (%; mean_packets per decision) ===
+                                                      GAR  mean_packets  stranger_any  stranger_closest  lookalike_insider  worst_pair
+split              policy_group                                                                                                       
+paper split        uniform 256                      86.60        256.00          1.28             15.50               1.38       31.00
+                   uniform 512                      84.97        512.00          0.22              2.75               2.12       20.25
+                   risk-aware (look-alike ranking)  86.92        347.43          0.78              9.38               2.22       23.62
+                   control: random identities       86.08        347.43          0.91             11.10               1.71       27.00
+confirmation split uniform 256                      80.26        256.00          0.42              5.12               1.59       19.12
+                   uniform 512                      81.59        512.00          0.26              3.62               1.14       16.25
+                   risk-aware (look-alike ranking)  80.99        347.43          0.32              4.06               1.18       16.50
+                   control: random identities       80.75        347.43          0.35              4.49               1.44       18.04
+
+=== E17 [development] risk-aware packets vs uniform vs RANDOM control (%; mean_packets per decision) ===
+                                                      GAR  mean_packets  stranger_any  stranger_closest  lookalike_insider  worst_pair
+split              policy_group                                                                                                       
+paper split        uniform 256                      87.75        256.00          1.24             15.07               1.30       31.10
+                   uniform 512                      85.71        512.00          0.21              3.00               2.25       21.50
+                   risk-aware (look-alike ranking)  88.27        347.43          0.76              9.07               2.33       24.29
+                   control: random identities       87.08        347.43          0.90             11.21               1.68       27.42
+confirmation split uniform 256                      81.09        256.00          0.36              4.43               1.57       19.07
+                   uniform 512                      81.61        512.00          0.23              3.25               1.68       20.00
+                   risk-aware (look-alike ranking)  81.95        347.43          0.29              3.59               1.67       20.71
+                   control: random identities       81.29        347.43          0.29              3.67               1.60       19.25
+
+The risk-aware policy is useful only if it beats the RANDOM control (same number of 512-packet identities) on look-alike attacks.

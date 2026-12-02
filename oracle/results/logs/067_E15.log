@@ -1,0 +1,102 @@
+E15 finished: 3584 rows saved, 0 folds failed []
+
+=== E15 [UNTOUCHED | paper split | 256 packets] spoofing stranger accepted (%): CHECK vs STRICTER GATE AT THE SAME GAR — average target (nan = baseline cannot reach that GAR) ===
+                                                            GAR   L0 no spoof   L1 fake CFO L1b fake IQ + LO L2 fake CFO + IQ + LO L3 copy all, alpha 0.5 L3 copy all, alpha 1
+gate + wander check      check passes 99 % of genuine val  77.1  1.18 vs 0.11  3.15 vs 0.32   25.78 vs 15.33        57.02 vs 51.06          12.06 vs 3.26       59.07 vs 56.01
+                         check passes 95 % of genuine val  74.1  1.15 vs 0.04  3.03 vs 0.17   25.00 vs 12.94        53.67 vs 46.68          11.68 vs 2.14       55.63 vs 52.09
+                         check passes 90 % of genuine val  71.7  1.12 vs 0.01  2.90 vs 0.08   24.19 vs 11.26        50.96 vs 43.24          11.31 vs 1.50       52.82 vs 48.90
+gate + co-movement check check passes 99 % of genuine val  81.3  1.22 vs 0.31  3.50 vs 0.82   26.33 vs 19.72        64.26 vs 57.75          12.62 vs 5.81       67.05 vs 61.46
+                         check passes 95 % of genuine val  71.5  1.15 vs 0.01  3.11 vs 0.07   19.58 vs 11.08        45.93 vs 42.83          11.31 vs 1.45       47.66 vs 48.51
+                         check passes 90 % of genuine val  54.5   0.83 vs nan   2.44 vs nan     10.66 vs nan          25.58 vs nan            7.93 vs nan         26.77 vs nan
+gate + both checks       check passes 99 % of genuine val  75.8  1.15 vs 0.07  3.11 vs 0.25   25.02 vs 14.30        55.32 vs 49.27          11.89 vs 2.74       57.35 vs 54.47
+                         check passes 95 % of genuine val  65.2   1.08 vs nan   2.71 vs nan     18.18 vs nan          37.99 vs nan           10.38 vs nan         39.09 vs nan
+                         check passes 90 % of genuine val  49.2   0.77 vs nan   2.08 vs nan      9.65 vs nan          20.57 vs nan            7.10 vs nan         21.25 vs nan
+
+=== E15 [UNTOUCHED | paper split | 256 packets] spoofing stranger accepted (%): CHECK vs STRICTER GATE AT THE SAME GAR — claiming its CLOSEST radio (nan = baseline cannot reach that GAR) ===
+                                                            GAR    L0 no spoof    L1 fake CFO L1b fake IQ + LO L2 fake CFO + IQ + LO L3 copy all, alpha 0.5 L3 copy all, alpha 1
+gate + wander check      check passes 99 % of genuine val  77.1  13.69 vs 1.39  12.45 vs 1.01   52.46 vs 38.93        58.85 vs 52.96         45.89 vs 17.79       61.66 vs 55.34
+                         check passes 95 % of genuine val  74.1  13.38 vs 0.44  12.32 vs 0.53   50.96 vs 33.96        56.65 vs 48.91         44.82 vs 13.25       59.46 vs 51.85
+                         check passes 90 % of genuine val  71.7  13.00 vs 0.09  11.88 vs 0.24   49.77 vs 30.73        54.32 vs 45.36         43.62 vs 10.17       57.01 vs 49.27
+gate + co-movement check check passes 99 % of genuine val  81.3  14.00 vs 3.86  13.21 vs 2.22   53.60 vs 47.80        62.57 vs 59.04         47.46 vs 26.68       66.07 vs 60.95
+                         check passes 95 % of genuine val  71.5  13.06 vs 0.08  11.00 vs 0.22   46.16 vs 30.38        51.97 vs 44.91          42.77 vs 9.89       54.60 vs 48.96
+                         check passes 90 % of genuine val  54.5    9.75 vs nan    8.11 vs nan     35.07 vs nan          39.07 vs nan           32.73 vs nan         41.20 vs nan
+gate + both checks       check passes 99 % of genuine val  75.8  13.25 vs 0.83  12.39 vs 0.81   51.15 vs 36.54        57.66 vs 51.43         45.07 vs 15.93       60.47 vs 53.79
+                         check passes 95 % of genuine val  65.2   12.38 vs nan   10.31 vs nan     43.71 vs nan          47.24 vs nan           39.94 vs nan         49.56 vs nan
+                         check passes 90 % of genuine val  49.2    9.00 vs nan    7.42 vs nan     32.81 vs nan          35.54 vs nan           30.08 vs nan         37.29 vs nan
+
+=== E15 [UNTOUCHED | paper split | 512 packets] spoofing stranger accepted (%): CHECK vs STRICTER GATE AT THE SAME GAR — average target (nan = baseline cannot reach that GAR) ===
+                                                            GAR  L0 no spoof  L1 fake CFO L1b fake IQ + LO L2 fake CFO + IQ + LO L3 copy all, alpha 0.5 L3 copy all, alpha 1
+gate + wander check      check passes 99 % of genuine val  69.8  0.19 vs nan  0.42 vs nan     20.57 vs nan          45.14 vs nan            5.32 vs nan         47.47 vs nan
+                         check passes 95 % of genuine val  65.5  0.19 vs nan  0.37 vs nan     19.02 vs nan          40.48 vs nan            4.88 vs nan         42.52 vs nan
+                         check passes 90 % of genuine val  57.7  0.18 vs nan  0.30 vs nan     17.34 vs nan          33.80 vs nan            4.35 vs nan         35.49 vs nan
+gate + co-movement check check passes 99 % of genuine val  61.7  0.19 vs nan  0.42 vs nan     14.39 vs nan          37.11 vs nan            4.85 vs nan         38.73 vs nan
+                         check passes 95 % of genuine val  50.9  0.17 vs nan  0.37 vs nan      9.14 vs nan          24.97 vs nan            4.01 vs nan         26.11 vs nan
+                         check passes 90 % of genuine val  36.3  0.14 vs nan  0.27 vs nan      4.78 vs nan          13.68 vs nan            2.34 vs nan         14.43 vs nan
+gate + both checks       check passes 99 % of genuine val  54.9  0.15 vs nan  0.30 vs nan     12.48 vs nan          27.97 vs nan            4.27 vs nan         29.21 vs nan
+                         check passes 95 % of genuine val  44.7  0.14 vs nan  0.24 vs nan      7.41 vs nan          17.29 vs nan            3.24 vs nan         17.98 vs nan
+                         check passes 90 % of genuine val  30.3  0.11 vs nan  0.17 vs nan      3.53 vs nan           7.91 vs nan            1.69 vs nan          8.11 vs nan
+
+=== E15 [UNTOUCHED | paper split | 512 packets] spoofing stranger accepted (%): CHECK vs STRICTER GATE AT THE SAME GAR — claiming its CLOSEST radio (nan = baseline cannot reach that GAR) ===
+                                                            GAR  L0 no spoof  L1 fake CFO L1b fake IQ + LO L2 fake CFO + IQ + LO L3 copy all, alpha 0.5 L3 copy all, alpha 1
+gate + wander check      check passes 99 % of genuine val  69.8  2.38 vs nan  3.01 vs nan     39.96 vs nan          51.04 vs nan           25.44 vs nan         53.31 vs nan
+                         check passes 95 % of genuine val  65.5  2.38 vs nan  2.76 vs nan     36.32 vs nan          46.74 vs nan           23.07 vs nan         49.01 vs nan
+                         check passes 90 % of genuine val  57.7  2.25 vs nan  2.63 vs nan     33.19 vs nan          41.52 vs nan           20.69 vs nan         43.15 vs nan
+gate + co-movement check check passes 99 % of genuine val  61.7  2.38 vs nan  2.51 vs nan     32.84 vs nan          47.12 vs nan           22.43 vs nan         49.90 vs nan
+                         check passes 95 % of genuine val  50.9  2.25 vs nan  2.51 vs nan     25.68 vs nan          39.43 vs nan           19.55 vs nan         42.09 vs nan
+                         check passes 90 % of genuine val  36.3  1.88 vs nan  2.26 vs nan     17.05 vs nan          28.41 vs nan           12.54 vs nan         30.57 vs nan
+gate + both checks       check passes 99 % of genuine val  54.9  2.00 vs nan  2.26 vs nan     30.59 vs nan          39.97 vs nan           20.43 vs nan         42.24 vs nan
+                         check passes 95 % of genuine val  44.7  1.88 vs nan  2.01 vs nan     22.18 vs nan          31.76 vs nan           15.92 vs nan         34.03 vs nan
+                         check passes 90 % of genuine val  30.3  1.38 vs nan  1.63 vs nan     13.79 vs nan          20.58 vs nan            9.16 vs nan         21.84 vs nan
+
+=== E15 [UNTOUCHED | confirmation split | 256 packets] spoofing stranger accepted (%): CHECK vs STRICTER GATE AT THE SAME GAR — average target (nan = baseline cannot reach that GAR) ===
+                                                            GAR   L0 no spoof   L1 fake CFO L1b fake IQ + LO L2 fake CFO + IQ + LO L3 copy all, alpha 0.5 L3 copy all, alpha 1
+gate + wander check      check passes 99 % of genuine val  75.4  0.39 vs 0.26  2.38 vs 1.66   16.12 vs 13.80        53.00 vs 51.99           6.66 vs 5.17       60.86 vs 60.01
+                         check passes 95 % of genuine val  68.6  0.35 vs 0.13  1.98 vs 0.85   14.79 vs 10.23        44.82 vs 42.48           6.18 vs 3.22       51.86 vs 51.09
+                         check passes 90 % of genuine val  62.1  0.29 vs 0.06  1.70 vs 0.55    13.65 vs 8.06        38.21 vs 35.09           5.70 vs 2.20       44.11 vs 43.66
+gate + co-movement check check passes 99 % of genuine val  76.3  0.40 vs 0.29  2.45 vs 1.82   16.16 vs 14.32        56.66 vs 53.41           6.68 vs 5.46       64.73 vs 61.38
+                         check passes 95 % of genuine val  73.2  0.37 vs 0.21  2.31 vs 1.30   14.77 vs 12.66        51.28 vs 48.85           6.46 vs 4.52       58.78 vs 56.99
+                         check passes 90 % of genuine val  58.9  0.27 vs 0.05  1.89 vs 0.44     8.49 vs 7.06        30.30 vs 31.24           5.12 vs 1.76       35.50 vs 39.76
+gate + both checks       check passes 99 % of genuine val  73.5  0.38 vs 0.22  2.35 vs 1.35   15.77 vs 12.81        52.12 vs 49.27           6.57 vs 4.61       59.88 vs 57.39
+                         check passes 95 % of genuine val  66.5  0.33 vs 0.09  1.91 vs 0.72    13.53 vs 9.48        41.14 vs 40.28           5.98 vs 2.84       47.71 vs 48.90
+                         check passes 90 % of genuine val  50.5   0.20 vs nan   1.41 vs nan      7.33 vs nan          22.08 vs nan            4.44 vs nan         25.99 vs nan
+
+=== E15 [UNTOUCHED | confirmation split | 256 packets] spoofing stranger accepted (%): CHECK vs STRICTER GATE AT THE SAME GAR — claiming its CLOSEST radio (nan = baseline cannot reach that GAR) ===
+                                                            GAR   L0 no spoof   L1 fake CFO L1b fake IQ + LO L2 fake CFO + IQ + LO L3 copy all, alpha 0.5 L3 copy all, alpha 1
+gate + wander check      check passes 99 % of genuine val  75.4  5.00 vs 3.31  8.73 vs 5.28   47.05 vs 43.23        60.90 vs 56.01         34.54 vs 29.49       66.36 vs 63.41
+                         check passes 95 % of genuine val  68.6  4.62 vs 1.57  7.91 vs 2.34   43.85 vs 36.73        55.37 vs 45.55         32.54 vs 21.25       59.80 vs 54.39
+                         check passes 90 % of genuine val  62.1  3.88 vs 0.88  7.03 vs 1.10   40.53 vs 31.66        50.84 vs 36.35         30.28 vs 15.87       53.82 vs 46.93
+gate + co-movement check check passes 99 % of genuine val  76.3  5.06 vs 3.61  9.11 vs 5.78   46.48 vs 44.29        61.60 vs 57.51         34.73 vs 30.83       67.63 vs 64.78
+                         check passes 95 % of genuine val  73.2  4.62 vs 2.65  8.23 vs 4.17   44.36 vs 40.90        58.20 vs 52.69         33.17 vs 26.54       64.16 vs 60.37
+                         check passes 90 % of genuine val  58.9  3.44 vs 0.71  6.40 vs 0.84   34.21 vs 28.66        45.02 vs 31.51         27.35 vs 13.46       49.52 vs 43.01
+gate + both checks       check passes 99 % of genuine val  73.5  4.94 vs 2.74  8.60 vs 4.31   46.05 vs 41.21        59.71 vs 53.13         34.29 vs 26.93       65.23 vs 60.77
+                         check passes 95 % of genuine val  66.5  4.38 vs 1.22  7.47 vs 1.67   41.97 vs 35.49        52.79 vs 42.84         31.03 vs 19.33       57.23 vs 52.19
+                         check passes 90 % of genuine val  50.5   2.63 vs nan   5.34 vs nan     30.39 vs nan          38.55 vs nan           23.77 vs nan         41.34 vs nan
+
+=== E15 [UNTOUCHED | confirmation split | 512 packets] spoofing stranger accepted (%): CHECK vs STRICTER GATE AT THE SAME GAR — average target (nan = baseline cannot reach that GAR) ===
+                                                            GAR   L0 no spoof   L1 fake CFO L1b fake IQ + LO L2 fake CFO + IQ + LO L3 copy all, alpha 0.5 L3 copy all, alpha 1
+gate + wander check      check passes 99 % of genuine val  54.4   0.16 vs nan   0.81 vs nan     11.04 vs nan          27.64 vs nan            4.25 vs nan         32.63 vs nan
+                         check passes 95 % of genuine val  50.7   0.15 vs nan   0.74 vs nan     10.25 vs nan          24.97 vs nan            3.93 vs nan         29.54 vs nan
+                         check passes 90 % of genuine val  46.9   0.13 vs nan   0.62 vs nan      9.61 vs nan          22.57 vs nan            3.62 vs nan         26.67 vs nan
+gate + co-movement check check passes 99 % of genuine val  61.3  0.22 vs 0.02  1.24 vs 0.30     9.59 vs 6.51        33.77 vs 28.50           4.70 vs 1.06       39.58 vs 38.53
+                         check passes 95 % of genuine val  55.5   0.16 vs nan   1.09 vs nan      7.70 vs nan          27.35 vs nan            4.24 vs nan         32.67 vs nan
+                         check passes 90 % of genuine val  50.2   0.13 vs nan   0.98 vs nan      6.54 vs nan          23.14 vs nan            3.74 vs nan         27.82 vs nan
+gate + both checks       check passes 99 % of genuine val  48.6   0.16 vs nan   0.75 vs nan      7.63 vs nan          19.98 vs nan            3.74 vs nan         23.79 vs nan
+                         check passes 95 % of genuine val  42.6   0.11 vs nan   0.62 vs nan      5.73 vs nan          15.07 vs nan            3.16 vs nan         18.31 vs nan
+                         check passes 90 % of genuine val  36.9   0.06 vs nan   0.44 vs nan      4.56 vs nan          11.86 vs nan            2.56 vs nan         14.40 vs nan
+
+=== E15 [UNTOUCHED | confirmation split | 512 packets] spoofing stranger accepted (%): CHECK vs STRICTER GATE AT THE SAME GAR — claiming its CLOSEST radio (nan = baseline cannot reach that GAR) ===
+                                                            GAR   L0 no spoof   L1 fake CFO L1b fake IQ + LO L2 fake CFO + IQ + LO L3 copy all, alpha 0.5 L3 copy all, alpha 1
+gate + wander check      check passes 99 % of genuine val  54.4   2.25 vs nan   2.25 vs nan     33.15 vs nan          38.26 vs nan           25.18 vs nan         42.76 vs nan
+                         check passes 95 % of genuine val  50.7   2.12 vs nan   2.12 vs nan     30.77 vs nan          34.69 vs nan           23.43 vs nan         38.67 vs nan
+                         check passes 90 % of genuine val  46.9   1.88 vs nan   1.88 vs nan     28.27 vs nan          31.28 vs nan           21.28 vs nan         34.62 vs nan
+gate + co-movement check check passes 99 % of genuine val  61.3  3.12 vs 0.25  3.51 vs 0.25   35.29 vs 23.75        43.27 vs 27.83          27.40 vs 7.94       49.92 vs 41.76
+                         check passes 95 % of genuine val  55.5   2.25 vs nan   2.63 vs nan     32.28 vs nan          38.97 vs nan           24.65 vs nan         45.36 vs nan
+                         check passes 90 % of genuine val  50.2   1.88 vs nan   2.12 vs nan     29.40 vs nan          34.67 vs nan           22.03 vs nan         40.68 vs nan
+gate + both checks       check passes 99 % of genuine val  48.6   2.25 vs nan   2.25 vs nan     28.65 vs nan          32.49 vs nan           21.53 vs nan         36.20 vs nan
+                         check passes 95 % of genuine val  42.6   1.50 vs nan   1.63 vs nan     24.14 vs nan          26.92 vs nan           18.03 vs nan         30.11 vs nan
+                         check passes 90 % of genuine val  36.9   0.88 vs nan   1.00 vs nan     19.76 vs nan          21.89 vs nan           14.27 vs nan         24.32 vs nan
+
+read 'a vs b': a = with the check, b = just a stricter gate at the SAME GAR. The check helps only if a < b.
+
+How to read: each line moves left as the check gets stricter. If a coloured line lies BELOW the grey-blue baseline at the same GAR,
+that check blocks spoofers better than just tightening the gate. If the lines overlap, the check adds nothing.

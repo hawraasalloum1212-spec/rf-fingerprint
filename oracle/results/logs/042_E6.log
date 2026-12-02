@@ -1,0 +1,17 @@
+=== E6. RICHER REPRESENTATION — unknown-device attack, 0.1 % val FAR, averaged over 16 attackers (%) ===
+                                                              known_GAR  insider_FAR  unknown_FAR  worst_twin  fully_blocked  unknown_D58_as_D79  unknown_D79_as_D58
+features                                   packets gate                                                                                                             
+11 traits (paper)                          256     no gate        95.50         0.12         4.92      100.00              0               93.10               86.67
+                                                   gate 99 %      89.13         0.05         1.91       89.66              7               89.66               80.00
+                                           512     no gate        97.54         0.21         6.71      100.00              0              100.00              100.00
+                                                   gate 99 %      86.83         0.08         1.04       90.00             11               90.00               80.00
+28 = 11 + 17 v1 traits                     256     no gate        97.17         0.17         6.31      100.00              0               93.10               90.00
+                                                   gate 99 %      87.61         0.04         3.07       80.00              5               79.31               80.00
+                                           512     no gate        98.12         0.16         6.67      100.00              0              100.00              100.00
+                                                   gate 99 %      83.83         0.02         1.25       80.00             10               80.00               60.00
+44 = 28 + 16 raw-burst (channel-dependent) 256     no gate        97.37         0.33         7.43      100.00              0               93.10               86.67
+                                                   gate 99 %      85.50         0.10         4.62       80.00              3               79.31               76.67
+                                           512     no gate        97.71         0.28         8.29      100.00              0              100.00               90.00
+                                                   gate 99 %      82.62         0.03         3.71       80.00              5               80.00               70.00
+
+check: the '11 traits' rows must match E2 (256 no gate: 95.50 / 0.12 / 4.92 ; 256 gate 99 %: 89.13 / 0.05 / 1.91)

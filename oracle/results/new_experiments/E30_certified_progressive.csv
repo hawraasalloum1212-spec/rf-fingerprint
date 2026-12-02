@@ -1,0 +1,801 @@
+split,fold,group,stage,rejected_by_this_stage
+paper split,0,GAR known radios,1 CFO (cyclic prefix),0.0
+paper split,0,GAR known radios,2 + CFO (pilots),0.0
+paper split,0,GAR known radios,3 + LO leakage,0.3333333333333333
+paper split,0,GAR known radios,4 + IQ imbalance,4.344827586206897
+paper split,0,GAR new radios,1 CFO (cyclic prefix),0.8620689655172413
+paper split,0,GAR new radios,2 + CFO (pilots),0.8620689655172413
+paper split,0,GAR new radios,3 + LO leakage,1.7241379310344827
+paper split,0,GAR new radios,4 + IQ imbalance,6.036535303776684
+paper split,0,stranger -> any radio,1 CFO (cyclic prefix),56.0344827586207
+paper split,0,stranger -> any radio,2 + CFO (pilots),61.57635467980296
+paper split,0,stranger -> any radio,3 + LO leakage,78.57142857142856
+paper split,0,stranger -> any radio,4 + IQ imbalance,93.22660098522168
+paper split,0,stranger -> closest radio,1 CFO (cyclic prefix),50.0
+paper split,0,stranger -> closest radio,2 + CFO (pilots),50.0
+paper split,0,stranger -> closest radio,3 + LO leakage,50.0
+paper split,0,stranger -> closest radio,4 + IQ imbalance,56.896551724137936
+paper split,0,look-alike -> new radio,1 CFO (cyclic prefix),0.0
+paper split,0,look-alike -> new radio,2 + CFO (pilots),0.0
+paper split,0,look-alike -> new radio,3 + LO leakage,38.333333333333336
+paper split,0,look-alike -> new radio,4 + IQ imbalance,71.66666666666669
+paper split,1,GAR known radios,1 CFO (cyclic prefix),0.3448275862068966
+paper split,1,GAR known radios,2 + CFO (pilots),0.3448275862068966
+paper split,1,GAR known radios,3 + LO leakage,2.3678160919540234
+paper split,1,GAR known radios,4 + IQ imbalance,8.449096880131362
+paper split,1,GAR new radios,1 CFO (cyclic prefix),0.0
+paper split,1,GAR new radios,2 + CFO (pilots),0.0
+paper split,1,GAR new radios,3 + LO leakage,0.0
+paper split,1,GAR new radios,4 + IQ imbalance,9.339080459770114
+paper split,1,stranger -> any radio,1 CFO (cyclic prefix),28.690476190476183
+paper split,1,stranger -> any radio,2 + CFO (pilots),47.738095238095234
+paper split,1,stranger -> any radio,3 + LO leakage,73.09523809523809
+paper split,1,stranger -> any radio,4 + IQ imbalance,95.83333333333333
+paper split,1,stranger -> closest radio,1 CFO (cyclic prefix),0.0
+paper split,1,stranger -> closest radio,2 + CFO (pilots),0.0
+paper split,1,stranger -> closest radio,3 + LO leakage,0.0
+paper split,1,stranger -> closest radio,4 + IQ imbalance,60.0
+paper split,1,look-alike -> new radio,1 CFO (cyclic prefix),26.695402298850578
+paper split,1,look-alike -> new radio,2 + CFO (pilots),32.729885057471265
+paper split,1,look-alike -> new radio,3 + LO leakage,54.9712643678161
+paper split,1,look-alike -> new radio,4 + IQ imbalance,64.16666666666666
+paper split,2,GAR known radios,1 CFO (cyclic prefix),0.3448275862068966
+paper split,2,GAR known radios,2 + CFO (pilots),0.3448275862068966
+paper split,2,GAR known radios,3 + LO leakage,1.35632183908046
+paper split,2,GAR known radios,4 + IQ imbalance,4.413793103448276
+paper split,2,GAR new radios,1 CFO (cyclic prefix),0.0
+paper split,2,GAR new radios,2 + CFO (pilots),0.0
+paper split,2,GAR new radios,3 + LO leakage,0.0
+paper split,2,GAR new radios,4 + IQ imbalance,0.8333333333333334
+paper split,2,stranger -> any radio,1 CFO (cyclic prefix),14.880952380952381
+paper split,2,stranger -> any radio,2 + CFO (pilots),15.714285714285717
+paper split,2,stranger -> any radio,3 + LO leakage,51.40394088669951
+paper split,2,stranger -> any radio,4 + IQ imbalance,90.7224958949097
+paper split,2,stranger -> closest radio,1 CFO (cyclic prefix),0.0
+paper split,2,stranger -> closest radio,2 + CFO (pilots),0.0
+paper split,2,stranger -> closest radio,3 + LO leakage,13.39080459770115
+paper split,2,stranger -> closest radio,4 + IQ imbalance,23.735632183908045
+paper split,2,look-alike -> new radio,1 CFO (cyclic prefix),0.0
+paper split,2,look-alike -> new radio,2 + CFO (pilots),0.0
+paper split,2,look-alike -> new radio,3 + LO leakage,4.166666666666666
+paper split,2,look-alike -> new radio,4 + IQ imbalance,45.833333333333336
+paper split,3,GAR known radios,1 CFO (cyclic prefix),0.3448275862068966
+paper split,3,GAR known radios,2 + CFO (pilots),0.3448275862068966
+paper split,3,GAR known radios,3 + LO leakage,1.367816091954023
+paper split,3,GAR known radios,4 + IQ imbalance,3.0689655172413794
+paper split,3,GAR new radios,1 CFO (cyclic prefix),0.0
+paper split,3,GAR new radios,2 + CFO (pilots),0.0
+paper split,3,GAR new radios,3 + LO leakage,0.8333333333333334
+paper split,3,GAR new radios,4 + IQ imbalance,13.419540229885058
+paper split,3,stranger -> any radio,1 CFO (cyclic prefix),19.005102040816325
+paper split,3,stranger -> any radio,2 + CFO (pilots),29.872448979591837
+paper split,3,stranger -> any radio,3 + LO leakage,67.52551020408163
+paper split,3,stranger -> any radio,4 + IQ imbalance,98.21428571428571
+paper split,3,stranger -> closest radio,1 CFO (cyclic prefix),7.142857142857142
+paper split,3,stranger -> closest radio,2 + CFO (pilots),17.857142857142858
+paper split,3,stranger -> closest radio,3 + LO leakage,70.0
+paper split,3,stranger -> closest radio,4 + IQ imbalance,80.0
+paper split,3,look-alike -> new radio,1 CFO (cyclic prefix),25.0
+paper split,3,look-alike -> new radio,2 + CFO (pilots),25.0
+paper split,3,look-alike -> new radio,3 + LO leakage,33.33333333333333
+paper split,3,look-alike -> new radio,4 + IQ imbalance,46.75287356321839
+paper split,4,GAR known radios,1 CFO (cyclic prefix),0.0
+paper split,4,GAR known radios,2 + CFO (pilots),0.0
+paper split,4,GAR known radios,3 + LO leakage,0.67816091954023
+paper split,4,GAR known radios,4 + IQ imbalance,6.045977011494254
+paper split,4,GAR new radios,1 CFO (cyclic prefix),0.8620689655172413
+paper split,4,GAR new radios,2 + CFO (pilots),0.8620689655172413
+paper split,4,GAR new radios,3 + LO leakage,1.7241379310344827
+paper split,4,GAR new radios,4 + IQ imbalance,8.655582922824303
+paper split,4,stranger -> any radio,1 CFO (cyclic prefix),33.57142857142858
+paper split,4,stranger -> any radio,2 + CFO (pilots),44.523809523809526
+paper split,4,stranger -> any radio,3 + LO leakage,71.66666666666667
+paper split,4,stranger -> any radio,4 + IQ imbalance,100.0
+paper split,4,stranger -> closest radio,1 CFO (cyclic prefix),40.0
+paper split,4,stranger -> closest radio,2 + CFO (pilots),50.0
+paper split,4,stranger -> closest radio,3 + LO leakage,96.66666666666667
+paper split,4,stranger -> closest radio,4 + IQ imbalance,100.0
+paper split,4,look-alike -> new radio,1 CFO (cyclic prefix),0.0
+paper split,4,look-alike -> new radio,2 + CFO (pilots),4.166666666666666
+paper split,4,look-alike -> new radio,3 + LO leakage,47.52873563218391
+paper split,4,look-alike -> new radio,4 + IQ imbalance,91.37931034482759
+paper split,5,GAR known radios,1 CFO (cyclic prefix),0.67816091954023
+paper split,5,GAR known radios,2 + CFO (pilots),0.67816091954023
+paper split,5,GAR known radios,3 + LO leakage,2.712643678160919
+paper split,5,GAR known radios,4 + IQ imbalance,6.138752052545156
+paper split,5,GAR new radios,1 CFO (cyclic prefix),0.0
+paper split,5,GAR new radios,2 + CFO (pilots),0.0
+paper split,5,GAR new radios,3 + LO leakage,4.166666666666666
+paper split,5,GAR new radios,4 + IQ imbalance,9.166666666666668
+paper split,5,stranger -> any radio,1 CFO (cyclic prefix),64.28571428571429
+paper split,5,stranger -> any radio,2 + CFO (pilots),72.73809523809524
+paper split,5,stranger -> any radio,3 + LO leakage,86.66666666666666
+paper split,5,stranger -> any radio,4 + IQ imbalance,97.14285714285714
+paper split,5,stranger -> closest radio,1 CFO (cyclic prefix),50.0
+paper split,5,stranger -> closest radio,2 + CFO (pilots),50.0
+paper split,5,stranger -> closest radio,3 + LO leakage,53.333333333333336
+paper split,5,stranger -> closest radio,4 + IQ imbalance,60.0
+paper split,5,look-alike -> new radio,1 CFO (cyclic prefix),1.7241379310344827
+paper split,5,look-alike -> new radio,2 + CFO (pilots),6.896551724137931
+paper split,5,look-alike -> new radio,3 + LO leakage,27.471264367816094
+paper split,5,look-alike -> new radio,4 + IQ imbalance,63.33333333333334
+paper split,6,GAR known radios,1 CFO (cyclic prefix),0.3448275862068966
+paper split,6,GAR known radios,2 + CFO (pilots),0.3448275862068966
+paper split,6,GAR known radios,3 + LO leakage,1.367816091954023
+paper split,6,GAR known radios,4 + IQ imbalance,3.402298850574713
+paper split,6,GAR new radios,1 CFO (cyclic prefix),0.0
+paper split,6,GAR new radios,2 + CFO (pilots),0.0
+paper split,6,GAR new radios,3 + LO leakage,0.0
+paper split,6,GAR new radios,4 + IQ imbalance,10.201149425287356
+paper split,6,stranger -> any radio,1 CFO (cyclic prefix),57.857142857142854
+paper split,6,stranger -> any radio,2 + CFO (pilots),60.5952380952381
+paper split,6,stranger -> any radio,3 + LO leakage,77.02380952380953
+paper split,6,stranger -> any radio,4 + IQ imbalance,93.57142857142857
+paper split,6,stranger -> closest radio,1 CFO (cyclic prefix),50.0
+paper split,6,stranger -> closest radio,2 + CFO (pilots),50.0
+paper split,6,stranger -> closest radio,3 + LO leakage,50.0
+paper split,6,stranger -> closest radio,4 + IQ imbalance,51.66666666666667
+paper split,6,look-alike -> new radio,1 CFO (cyclic prefix),25.0
+paper split,6,look-alike -> new radio,2 + CFO (pilots),25.0
+paper split,6,look-alike -> new radio,3 + LO leakage,25.0
+paper split,6,look-alike -> new radio,4 + IQ imbalance,43.56321839080459
+paper split,7,GAR known radios,1 CFO (cyclic prefix),0.0
+paper split,7,GAR known radios,2 + CFO (pilots),0.0
+paper split,7,GAR known radios,3 + LO leakage,0.0
+paper split,7,GAR known radios,4 + IQ imbalance,1.3448275862068964
+paper split,7,GAR new radios,1 CFO (cyclic prefix),0.0
+paper split,7,GAR new radios,2 + CFO (pilots),0.0
+paper split,7,GAR new radios,3 + LO leakage,0.8333333333333334
+paper split,7,GAR new radios,4 + IQ imbalance,2.528735632183908
+paper split,7,stranger -> any radio,1 CFO (cyclic prefix),18.424524982406755
+paper split,7,stranger -> any radio,2 + CFO (pilots),25.127551020408163
+paper split,7,stranger -> any radio,3 + LO leakage,92.6152357494722
+paper split,7,stranger -> any radio,4 + IQ imbalance,100.0
+paper split,7,stranger -> closest radio,1 CFO (cyclic prefix),1.7241379310344827
+paper split,7,stranger -> closest radio,2 + CFO (pilots),5.295566502463054
+paper split,7,stranger -> closest radio,3 + LO leakage,84.48275862068965
+paper split,7,stranger -> closest radio,4 + IQ imbalance,100.0
+paper split,7,look-alike -> new radio,1 CFO (cyclic prefix),25.0
+paper split,7,look-alike -> new radio,2 + CFO (pilots),25.0
+paper split,7,look-alike -> new radio,3 + LO leakage,27.500000000000004
+paper split,7,look-alike -> new radio,4 + IQ imbalance,31.66666666666667
+paper split,8,GAR known radios,1 CFO (cyclic prefix),0.3448275862068966
+paper split,8,GAR known radios,2 + CFO (pilots),0.3448275862068966
+paper split,8,GAR known radios,3 + LO leakage,1.0229885057471264
+paper split,8,GAR known radios,4 + IQ imbalance,2.4022988505747125
+paper split,8,GAR new radios,1 CFO (cyclic prefix),0.0
+paper split,8,GAR new radios,2 + CFO (pilots),0.0
+paper split,8,GAR new radios,3 + LO leakage,0.0
+paper split,8,GAR new radios,4 + IQ imbalance,8.333333333333334
+paper split,8,stranger -> any radio,1 CFO (cyclic prefix),18.304597701149426
+paper split,8,stranger -> any radio,2 + CFO (pilots),25.71428571428571
+paper split,8,stranger -> any radio,3 + LO leakage,61.38341543513957
+paper split,8,stranger -> any radio,4 + IQ imbalance,85.77175697865354
+paper split,8,stranger -> closest radio,1 CFO (cyclic prefix),0.0
+paper split,8,stranger -> closest radio,2 + CFO (pilots),0.0
+paper split,8,stranger -> closest radio,3 + LO leakage,0.0
+paper split,8,stranger -> closest radio,4 + IQ imbalance,6.781609195402299
+paper split,8,look-alike -> new radio,1 CFO (cyclic prefix),0.0
+paper split,8,look-alike -> new radio,2 + CFO (pilots),0.0
+paper split,8,look-alike -> new radio,3 + LO leakage,13.333333333333334
+paper split,8,look-alike -> new radio,4 + IQ imbalance,35.833333333333336
+paper split,9,GAR known radios,1 CFO (cyclic prefix),0.0
+paper split,9,GAR known radios,2 + CFO (pilots),0.0
+paper split,9,GAR known radios,3 + LO leakage,0.3333333333333333
+paper split,9,GAR known radios,4 + IQ imbalance,4.03448275862069
+paper split,9,GAR new radios,1 CFO (cyclic prefix),0.0
+paper split,9,GAR new radios,2 + CFO (pilots),0.0
+paper split,9,GAR new radios,3 + LO leakage,0.0
+paper split,9,GAR new radios,4 + IQ imbalance,4.195402298850574
+paper split,9,stranger -> any radio,1 CFO (cyclic prefix),19.04351395730706
+paper split,9,stranger -> any radio,2 + CFO (pilots),29.99178981937603
+paper split,9,stranger -> any radio,3 + LO leakage,75.63628899835795
+paper split,9,stranger -> any radio,4 + IQ imbalance,97.26190476190476
+paper split,9,stranger -> closest radio,1 CFO (cyclic prefix),1.7241379310344827
+paper split,9,stranger -> closest radio,2 + CFO (pilots),1.7241379310344827
+paper split,9,stranger -> closest radio,3 + LO leakage,46.55172413793103
+paper split,9,stranger -> closest radio,4 + IQ imbalance,91.66666666666667
+paper split,9,look-alike -> new radio,1 CFO (cyclic prefix),0.0
+paper split,9,look-alike -> new radio,2 + CFO (pilots),24.166666666666668
+paper split,9,look-alike -> new radio,3 + LO leakage,29.166666666666668
+paper split,9,look-alike -> new radio,4 + IQ imbalance,60.83333333333334
+paper split,10,GAR known radios,1 CFO (cyclic prefix),0.0
+paper split,10,GAR known radios,2 + CFO (pilots),0.0
+paper split,10,GAR known radios,3 + LO leakage,0.3333333333333333
+paper split,10,GAR known radios,4 + IQ imbalance,4.701149425287356
+paper split,10,GAR new radios,1 CFO (cyclic prefix),0.8620689655172413
+paper split,10,GAR new radios,2 + CFO (pilots),0.8620689655172413
+paper split,10,GAR new radios,3 + LO leakage,1.7241379310344827
+paper split,10,GAR new radios,4 + IQ imbalance,7.789408866995073
+paper split,10,stranger -> any radio,1 CFO (cyclic prefix),18.690476190476193
+paper split,10,stranger -> any radio,2 + CFO (pilots),22.02380952380953
+paper split,10,stranger -> any radio,3 + LO leakage,49.404761904761905
+paper split,10,stranger -> any radio,4 + IQ imbalance,92.85714285714286
+paper split,10,stranger -> closest radio,1 CFO (cyclic prefix),0.0
+paper split,10,stranger -> closest radio,2 + CFO (pilots),0.0
+paper split,10,stranger -> closest radio,3 + LO leakage,18.333333333333336
+paper split,10,stranger -> closest radio,4 + IQ imbalance,55.00000000000001
+paper split,10,look-alike -> new radio,1 CFO (cyclic prefix),25.0
+paper split,10,look-alike -> new radio,2 + CFO (pilots),25.0
+paper split,10,look-alike -> new radio,3 + LO leakage,61.149425287356316
+paper split,10,look-alike -> new radio,4 + IQ imbalance,84.16666666666667
+paper split,11,GAR known radios,1 CFO (cyclic prefix),0.3448275862068966
+paper split,11,GAR known radios,2 + CFO (pilots),0.3448275862068966
+paper split,11,GAR known radios,3 + LO leakage,1.7011494252873565
+paper split,11,GAR known radios,4 + IQ imbalance,6.104269293924467
+paper split,11,GAR new radios,1 CFO (cyclic prefix),0.0
+paper split,11,GAR new radios,2 + CFO (pilots),0.0
+paper split,11,GAR new radios,3 + LO leakage,0.8333333333333334
+paper split,11,GAR new radios,4 + IQ imbalance,5.086206896551724
+paper split,11,stranger -> any radio,1 CFO (cyclic prefix),17.380952380952383
+paper split,11,stranger -> any radio,2 + CFO (pilots),23.690476190476193
+paper split,11,stranger -> any radio,3 + LO leakage,51.90476190476191
+paper split,11,stranger -> any radio,4 + IQ imbalance,96.78571428571429
+paper split,11,stranger -> closest radio,1 CFO (cyclic prefix),0.0
+paper split,11,stranger -> closest radio,2 + CFO (pilots),8.333333333333332
+paper split,11,stranger -> closest radio,3 + LO leakage,26.666666666666668
+paper split,11,stranger -> closest radio,4 + IQ imbalance,56.666666666666664
+paper split,11,look-alike -> new radio,1 CFO (cyclic prefix),25.0
+paper split,11,look-alike -> new radio,2 + CFO (pilots),25.0
+paper split,11,look-alike -> new radio,3 + LO leakage,52.55747126436782
+paper split,11,look-alike -> new radio,4 + IQ imbalance,86.37931034482759
+paper split,12,GAR known radios,1 CFO (cyclic prefix),0.3448275862068966
+paper split,12,GAR known radios,2 + CFO (pilots),0.3448275862068966
+paper split,12,GAR known radios,3 + LO leakage,1.0229885057471264
+paper split,12,GAR known radios,4 + IQ imbalance,4.413793103448276
+paper split,12,GAR new radios,1 CFO (cyclic prefix),0.0
+paper split,12,GAR new radios,2 + CFO (pilots),0.0
+paper split,12,GAR new radios,3 + LO leakage,0.0
+paper split,12,GAR new radios,4 + IQ imbalance,5.178571428571428
+paper split,12,stranger -> any radio,1 CFO (cyclic prefix),18.92857142857143
+paper split,12,stranger -> any radio,2 + CFO (pilots),30.0
+paper split,12,stranger -> any radio,3 + LO leakage,58.80952380952381
+paper split,12,stranger -> any radio,4 + IQ imbalance,91.78571428571428
+paper split,12,stranger -> closest radio,1 CFO (cyclic prefix),0.0
+paper split,12,stranger -> closest radio,2 + CFO (pilots),0.0
+paper split,12,stranger -> closest radio,3 + LO leakage,8.333333333333332
+paper split,12,stranger -> closest radio,4 + IQ imbalance,28.333333333333332
+paper split,12,look-alike -> new radio,1 CFO (cyclic prefix),0.0
+paper split,12,look-alike -> new radio,2 + CFO (pilots),0.0
+paper split,12,look-alike -> new radio,3 + LO leakage,38.33333333333333
+paper split,12,look-alike -> new radio,4 + IQ imbalance,53.50574712643677
+paper split,13,GAR known radios,1 CFO (cyclic prefix),0.0
+paper split,13,GAR known radios,2 + CFO (pilots),0.0
+paper split,13,GAR known radios,3 + LO leakage,0.0
+paper split,13,GAR known radios,4 + IQ imbalance,0.3333333333333333
+paper split,13,GAR new radios,1 CFO (cyclic prefix),0.0
+paper split,13,GAR new radios,2 + CFO (pilots),0.0
+paper split,13,GAR new radios,3 + LO leakage,0.0
+paper split,13,GAR new radios,4 + IQ imbalance,4.195402298850574
+paper split,13,stranger -> any radio,1 CFO (cyclic prefix),16.25615763546798
+paper split,13,stranger -> any radio,2 + CFO (pilots),17.118226600985217
+paper split,13,stranger -> any radio,3 + LO leakage,72.6847290640394
+paper split,13,stranger -> any radio,4 + IQ imbalance,91.30952380952381
+paper split,13,stranger -> closest radio,1 CFO (cyclic prefix),1.7241379310344827
+paper split,13,stranger -> closest radio,2 + CFO (pilots),1.7241379310344827
+paper split,13,stranger -> closest radio,3 + LO leakage,48.04597701149425
+paper split,13,stranger -> closest radio,4 + IQ imbalance,58.333333333333336
+paper split,13,look-alike -> new radio,1 CFO (cyclic prefix),0.0
+paper split,13,look-alike -> new radio,2 + CFO (pilots),0.0
+paper split,13,look-alike -> new radio,3 + LO leakage,0.0
+paper split,13,look-alike -> new radio,4 + IQ imbalance,11.781609195402298
+paper split,14,GAR known radios,1 CFO (cyclic prefix),0.0
+paper split,14,GAR known radios,2 + CFO (pilots),0.0
+paper split,14,GAR known radios,3 + LO leakage,1.367816091954023
+paper split,14,GAR known radios,4 + IQ imbalance,6.057471264367816
+paper split,14,GAR new radios,1 CFO (cyclic prefix),0.8620689655172413
+paper split,14,GAR new radios,2 + CFO (pilots),0.8620689655172413
+paper split,14,GAR new radios,3 + LO leakage,2.5574712643678157
+paper split,14,GAR new radios,4 + IQ imbalance,11.89655172413793
+paper split,14,stranger -> any radio,1 CFO (cyclic prefix),56.42857142857143
+paper split,14,stranger -> any radio,2 + CFO (pilots),57.857142857142854
+paper split,14,stranger -> any radio,3 + LO leakage,75.0
+paper split,14,stranger -> any radio,4 + IQ imbalance,96.9047619047619
+paper split,14,stranger -> closest radio,1 CFO (cyclic prefix),50.0
+paper split,14,stranger -> closest radio,2 + CFO (pilots),50.0
+paper split,14,stranger -> closest radio,3 + LO leakage,50.0
+paper split,14,stranger -> closest radio,4 + IQ imbalance,83.33333333333333
+paper split,14,look-alike -> new radio,1 CFO (cyclic prefix),25.0
+paper split,14,look-alike -> new radio,2 + CFO (pilots),25.0
+paper split,14,look-alike -> new radio,3 + LO leakage,44.166666666666664
+paper split,14,look-alike -> new radio,4 + IQ imbalance,66.66666666666667
+paper split,15,GAR known radios,1 CFO (cyclic prefix),0.3448275862068966
+paper split,15,GAR known radios,2 + CFO (pilots),0.3448275862068966
+paper split,15,GAR known radios,3 + LO leakage,1.0229885057471264
+paper split,15,GAR known radios,4 + IQ imbalance,6.1034482758620685
+paper split,15,GAR new radios,1 CFO (cyclic prefix),0.0
+paper split,15,GAR new radios,2 + CFO (pilots),0.0
+paper split,15,GAR new radios,3 + LO leakage,1.6954022988505748
+paper split,15,GAR new radios,4 + IQ imbalance,5.057471264367816
+paper split,15,stranger -> any radio,1 CFO (cyclic prefix),22.168367346938773
+paper split,15,stranger -> any radio,2 + CFO (pilots),38.26530612244898
+paper split,15,stranger -> any radio,3 + LO leakage,79.97448979591837
+paper split,15,stranger -> any radio,4 + IQ imbalance,95.59523809523809
+paper split,15,stranger -> closest radio,1 CFO (cyclic prefix),14.285714285714285
+paper split,15,stranger -> closest radio,2 + CFO (pilots),37.5
+paper split,15,stranger -> closest radio,3 + LO leakage,50.0
+paper split,15,stranger -> closest radio,4 + IQ imbalance,61.66666666666667
+paper split,15,look-alike -> new radio,1 CFO (cyclic prefix),25.862068965517242
+paper split,15,look-alike -> new radio,2 + CFO (pilots),25.862068965517242
+paper split,15,look-alike -> new radio,3 + LO leakage,52.44252873563219
+paper split,15,look-alike -> new radio,4 + IQ imbalance,62.5
+paper split,16,GAR known radios,1 CFO (cyclic prefix),0.3448275862068966
+paper split,16,GAR known radios,2 + CFO (pilots),0.3448275862068966
+paper split,16,GAR known radios,3 + LO leakage,1.7011494252873565
+paper split,16,GAR known radios,4 + IQ imbalance,5.068965517241379
+paper split,16,GAR new radios,1 CFO (cyclic prefix),0.0
+paper split,16,GAR new radios,2 + CFO (pilots),0.0
+paper split,16,GAR new radios,3 + LO leakage,0.0
+paper split,16,GAR new radios,4 + IQ imbalance,8.53448275862069
+paper split,16,stranger -> any radio,1 CFO (cyclic prefix),23.333333333333332
+paper split,16,stranger -> any radio,2 + CFO (pilots),35.95238095238095
+paper split,16,stranger -> any radio,3 + LO leakage,68.45238095238096
+paper split,16,stranger -> any radio,4 + IQ imbalance,98.09523809523809
+paper split,16,stranger -> closest radio,1 CFO (cyclic prefix),10.0
+paper split,16,stranger -> closest radio,2 + CFO (pilots),11.666666666666666
+paper split,16,stranger -> closest radio,3 + LO leakage,31.666666666666664
+paper split,16,stranger -> closest radio,4 + IQ imbalance,73.33333333333334
+paper split,16,look-alike -> new radio,1 CFO (cyclic prefix),28.362068965517246
+paper split,16,look-alike -> new radio,2 + CFO (pilots),33.53448275862069
+paper split,16,look-alike -> new radio,3 + LO leakage,54.9712643678161
+paper split,16,look-alike -> new radio,4 + IQ imbalance,80.0
+paper split,17,GAR known radios,1 CFO (cyclic prefix),0.0
+paper split,17,GAR known radios,2 + CFO (pilots),0.0
+paper split,17,GAR known radios,3 + LO leakage,0.3448275862068966
+paper split,17,GAR known radios,4 + IQ imbalance,4.0344827586206895
+paper split,17,GAR new radios,1 CFO (cyclic prefix),0.0
+paper split,17,GAR new radios,2 + CFO (pilots),0.0
+paper split,17,GAR new radios,3 + LO leakage,0.8333333333333334
+paper split,17,GAR new radios,4 + IQ imbalance,1.6666666666666667
+paper split,17,stranger -> any radio,1 CFO (cyclic prefix),18.103448275862068
+paper split,17,stranger -> any radio,2 + CFO (pilots),24.581280788177338
+paper split,17,stranger -> any radio,3 + LO leakage,72.23727422003284
+paper split,17,stranger -> any radio,4 + IQ imbalance,98.21428571428571
+paper split,17,stranger -> closest radio,1 CFO (cyclic prefix),1.7241379310344827
+paper split,17,stranger -> closest radio,2 + CFO (pilots),1.7241379310344827
+paper split,17,stranger -> closest radio,3 + LO leakage,58.27586206896552
+paper split,17,stranger -> closest radio,4 + IQ imbalance,76.66666666666666
+paper split,17,look-alike -> new radio,1 CFO (cyclic prefix),25.0
+paper split,17,look-alike -> new radio,2 + CFO (pilots),25.0
+paper split,17,look-alike -> new radio,3 + LO leakage,28.333333333333332
+paper split,17,look-alike -> new radio,4 + IQ imbalance,55.00000000000001
+paper split,18,GAR known radios,1 CFO (cyclic prefix),0.0
+paper split,18,GAR known radios,2 + CFO (pilots),0.0
+paper split,18,GAR known radios,3 + LO leakage,0.0
+paper split,18,GAR known radios,4 + IQ imbalance,1.011494252873563
+paper split,18,GAR new radios,1 CFO (cyclic prefix),0.8620689655172413
+paper split,18,GAR new radios,2 + CFO (pilots),0.8620689655172413
+paper split,18,GAR new radios,3 + LO leakage,0.8620689655172413
+paper split,18,GAR new radios,4 + IQ imbalance,8.477011494252872
+paper split,18,stranger -> any radio,1 CFO (cyclic prefix),17.695578231292515
+paper split,18,stranger -> any radio,2 + CFO (pilots),25.467687074829932
+paper split,18,stranger -> any radio,3 + LO leakage,67.32142857142858
+paper split,18,stranger -> any radio,4 + IQ imbalance,93.57142857142857
+paper split,18,stranger -> closest radio,1 CFO (cyclic prefix),5.357142857142857
+paper split,18,stranger -> closest radio,2 + CFO (pilots),7.142857142857142
+paper split,18,stranger -> closest radio,3 + LO leakage,55.00000000000001
+paper split,18,stranger -> closest radio,4 + IQ imbalance,70.0
+paper split,18,look-alike -> new radio,1 CFO (cyclic prefix),0.0
+paper split,18,look-alike -> new radio,2 + CFO (pilots),0.0
+paper split,18,look-alike -> new radio,3 + LO leakage,24.166666666666668
+paper split,18,look-alike -> new radio,4 + IQ imbalance,30.89080459770115
+paper split,19,GAR known radios,1 CFO (cyclic prefix),0.3448275862068966
+paper split,19,GAR known radios,2 + CFO (pilots),0.3448275862068966
+paper split,19,GAR known radios,3 + LO leakage,2.712643678160919
+paper split,19,GAR known radios,4 + IQ imbalance,9.770114942528737
+paper split,19,GAR new radios,1 CFO (cyclic prefix),0.0
+paper split,19,GAR new radios,2 + CFO (pilots),0.0
+paper split,19,GAR new radios,3 + LO leakage,0.0
+paper split,19,GAR new radios,4 + IQ imbalance,12.738095238095237
+paper split,19,stranger -> any radio,1 CFO (cyclic prefix),83.0952380952381
+paper split,19,stranger -> any radio,2 + CFO (pilots),92.38095238095238
+paper split,19,stranger -> any radio,3 + LO leakage,99.16666666666666
+paper split,19,stranger -> any radio,4 + IQ imbalance,100.0
+paper split,19,stranger -> closest radio,1 CFO (cyclic prefix),58.333333333333336
+paper split,19,stranger -> closest radio,2 + CFO (pilots),70.0
+paper split,19,stranger -> closest radio,3 + LO leakage,100.0
+paper split,19,stranger -> closest radio,4 + IQ imbalance,100.0
+paper split,19,look-alike -> new radio,1 CFO (cyclic prefix),0.0
+paper split,19,look-alike -> new radio,2 + CFO (pilots),0.0
+paper split,19,look-alike -> new radio,3 + LO leakage,44.195402298850574
+paper split,19,look-alike -> new radio,4 + IQ imbalance,74.05172413793103
+confirmation split,0,GAR known radios,1 CFO (cyclic prefix),0.0
+confirmation split,0,GAR known radios,2 + CFO (pilots),0.0
+confirmation split,0,GAR known radios,3 + LO leakage,2.011494252873563
+confirmation split,0,GAR known radios,4 + IQ imbalance,8.367816091954023
+confirmation split,0,GAR new radios,1 CFO (cyclic prefix),0.8620689655172413
+confirmation split,0,GAR new radios,2 + CFO (pilots),0.8620689655172413
+confirmation split,0,GAR new radios,3 + LO leakage,1.7241379310344827
+confirmation split,0,GAR new radios,4 + IQ imbalance,7.822249589490969
+confirmation split,0,stranger -> any radio,1 CFO (cyclic prefix),61.69950738916257
+confirmation split,0,stranger -> any radio,2 + CFO (pilots),69.33497536945814
+confirmation split,0,stranger -> any radio,3 + LO leakage,85.7142857142857
+confirmation split,0,stranger -> any radio,4 + IQ imbalance,96.55172413793103
+confirmation split,0,stranger -> closest radio,1 CFO (cyclic prefix),50.0
+confirmation split,0,stranger -> closest radio,2 + CFO (pilots),50.0
+confirmation split,0,stranger -> closest radio,3 + LO leakage,50.0
+confirmation split,0,stranger -> closest radio,4 + IQ imbalance,65.51724137931035
+confirmation split,0,look-alike -> new radio,1 CFO (cyclic prefix),0.0
+confirmation split,0,look-alike -> new radio,2 + CFO (pilots),0.0
+confirmation split,0,look-alike -> new radio,3 + LO leakage,65.0
+confirmation split,0,look-alike -> new radio,4 + IQ imbalance,95.83333333333334
+confirmation split,1,GAR known radios,1 CFO (cyclic prefix),0.3448275862068966
+confirmation split,1,GAR known radios,2 + CFO (pilots),0.3448275862068966
+confirmation split,1,GAR known radios,3 + LO leakage,2.3678160919540234
+confirmation split,1,GAR known radios,4 + IQ imbalance,8.091954022988505
+confirmation split,1,GAR new radios,1 CFO (cyclic prefix),0.0
+confirmation split,1,GAR new radios,2 + CFO (pilots),0.0
+confirmation split,1,GAR new radios,3 + LO leakage,0.0
+confirmation split,1,GAR new radios,4 + IQ imbalance,9.339080459770114
+confirmation split,1,stranger -> any radio,1 CFO (cyclic prefix),27.142857142857146
+confirmation split,1,stranger -> any radio,2 + CFO (pilots),52.85714285714286
+confirmation split,1,stranger -> any radio,3 + LO leakage,79.52380952380952
+confirmation split,1,stranger -> any radio,4 + IQ imbalance,96.07142857142857
+confirmation split,1,stranger -> closest radio,1 CFO (cyclic prefix),0.0
+confirmation split,1,stranger -> closest radio,2 + CFO (pilots),0.0
+confirmation split,1,stranger -> closest radio,3 + LO leakage,50.0
+confirmation split,1,stranger -> closest radio,4 + IQ imbalance,56.666666666666664
+confirmation split,1,look-alike -> new radio,1 CFO (cyclic prefix),25.862068965517242
+confirmation split,1,look-alike -> new radio,2 + CFO (pilots),34.48275862068966
+confirmation split,1,look-alike -> new radio,3 + LO leakage,55.833333333333336
+confirmation split,1,look-alike -> new radio,4 + IQ imbalance,62.5
+confirmation split,2,GAR known radios,1 CFO (cyclic prefix),0.3448275862068966
+confirmation split,2,GAR known radios,2 + CFO (pilots),0.3448275862068966
+confirmation split,2,GAR known radios,3 + LO leakage,1.7011494252873565
+confirmation split,2,GAR known radios,4 + IQ imbalance,4.413793103448276
+confirmation split,2,GAR new radios,1 CFO (cyclic prefix),0.0
+confirmation split,2,GAR new radios,2 + CFO (pilots),0.0
+confirmation split,2,GAR new radios,3 + LO leakage,0.0
+confirmation split,2,GAR new radios,4 + IQ imbalance,2.5
+confirmation split,2,stranger -> any radio,1 CFO (cyclic prefix),15.36945812807882
+confirmation split,2,stranger -> any radio,2 + CFO (pilots),18.468801313628898
+confirmation split,2,stranger -> any radio,3 + LO leakage,57.57389162561576
+confirmation split,2,stranger -> any radio,4 + IQ imbalance,93.74794745484401
+confirmation split,2,stranger -> closest radio,1 CFO (cyclic prefix),0.0
+confirmation split,2,stranger -> closest radio,2 + CFO (pilots),0.0
+confirmation split,2,stranger -> closest radio,3 + LO leakage,16.724137931034484
+confirmation split,2,stranger -> closest radio,4 + IQ imbalance,46.03448275862069
+confirmation split,2,look-alike -> new radio,1 CFO (cyclic prefix),0.0
+confirmation split,2,look-alike -> new radio,2 + CFO (pilots),0.0
+confirmation split,2,look-alike -> new radio,3 + LO leakage,4.166666666666666
+confirmation split,2,look-alike -> new radio,4 + IQ imbalance,57.49999999999999
+confirmation split,3,GAR known radios,1 CFO (cyclic prefix),0.3448275862068966
+confirmation split,3,GAR known radios,2 + CFO (pilots),0.3448275862068966
+confirmation split,3,GAR known radios,3 + LO leakage,4.045977011494252
+confirmation split,3,GAR known radios,4 + IQ imbalance,10.137931034482758
+confirmation split,3,GAR new radios,1 CFO (cyclic prefix),0.8333333333333334
+confirmation split,3,GAR new radios,2 + CFO (pilots),0.8333333333333334
+confirmation split,3,GAR new radios,3 + LO leakage,6.724137931034482
+confirmation split,3,GAR new radios,4 + IQ imbalance,19.310344827586206
+confirmation split,3,stranger -> any radio,1 CFO (cyclic prefix),33.095238095238095
+confirmation split,3,stranger -> any radio,2 + CFO (pilots),44.438775510204074
+confirmation split,3,stranger -> any radio,3 + LO leakage,80.35714285714286
+confirmation split,3,stranger -> any radio,4 + IQ imbalance,99.8809523809524
+confirmation split,3,stranger -> closest radio,1 CFO (cyclic prefix),48.214285714285715
+confirmation split,3,stranger -> closest radio,2 + CFO (pilots),50.0
+confirmation split,3,stranger -> closest radio,3 + LO leakage,88.33333333333333
+confirmation split,3,stranger -> closest radio,4 + IQ imbalance,98.33333333333334
+confirmation split,3,look-alike -> new radio,1 CFO (cyclic prefix),25.0
+confirmation split,3,look-alike -> new radio,2 + CFO (pilots),25.0
+confirmation split,3,look-alike -> new radio,3 + LO leakage,65.05747126436782
+confirmation split,3,look-alike -> new radio,4 + IQ imbalance,82.816091954023
+confirmation split,4,GAR known radios,1 CFO (cyclic prefix),0.0
+confirmation split,4,GAR known radios,2 + CFO (pilots),0.0
+confirmation split,4,GAR known radios,3 + LO leakage,1.011494252873563
+confirmation split,4,GAR known radios,4 + IQ imbalance,6.724137931034482
+confirmation split,4,GAR new radios,1 CFO (cyclic prefix),0.8620689655172413
+confirmation split,4,GAR new radios,2 + CFO (pilots),0.8620689655172413
+confirmation split,4,GAR new radios,3 + LO leakage,1.7241379310344827
+confirmation split,4,GAR new radios,4 + IQ imbalance,12.88177339901478
+confirmation split,4,stranger -> any radio,1 CFO (cyclic prefix),34.88095238095238
+confirmation split,4,stranger -> any radio,2 + CFO (pilots),49.76190476190476
+confirmation split,4,stranger -> any radio,3 + LO leakage,73.80952380952381
+confirmation split,4,stranger -> any radio,4 + IQ imbalance,100.0
+confirmation split,4,stranger -> closest radio,1 CFO (cyclic prefix),0.0
+confirmation split,4,stranger -> closest radio,2 + CFO (pilots),0.0
+confirmation split,4,stranger -> closest radio,3 + LO leakage,88.33333333333333
+confirmation split,4,stranger -> closest radio,4 + IQ imbalance,100.0
+confirmation split,4,look-alike -> new radio,1 CFO (cyclic prefix),0.0
+confirmation split,4,look-alike -> new radio,2 + CFO (pilots),0.0
+confirmation split,4,look-alike -> new radio,3 + LO leakage,50.86206896551724
+confirmation split,4,look-alike -> new radio,4 + IQ imbalance,95.6896551724138
+confirmation split,5,GAR known radios,1 CFO (cyclic prefix),1.3448275862068964
+confirmation split,5,GAR known radios,2 + CFO (pilots),1.3448275862068964
+confirmation split,5,GAR known radios,3 + LO leakage,3.057471264367816
+confirmation split,5,GAR known radios,4 + IQ imbalance,5.7816091954023
+confirmation split,5,GAR new radios,1 CFO (cyclic prefix),0.0
+confirmation split,5,GAR new radios,2 + CFO (pilots),0.0
+confirmation split,5,GAR new radios,3 + LO leakage,4.166666666666666
+confirmation split,5,GAR new radios,4 + IQ imbalance,10.0
+confirmation split,5,stranger -> any radio,1 CFO (cyclic prefix),66.90476190476191
+confirmation split,5,stranger -> any radio,2 + CFO (pilots),75.0
+confirmation split,5,stranger -> any radio,3 + LO leakage,90.11904761904762
+confirmation split,5,stranger -> any radio,4 + IQ imbalance,97.14285714285714
+confirmation split,5,stranger -> closest radio,1 CFO (cyclic prefix),50.0
+confirmation split,5,stranger -> closest radio,2 + CFO (pilots),50.0
+confirmation split,5,stranger -> closest radio,3 + LO leakage,53.333333333333336
+confirmation split,5,stranger -> closest radio,4 + IQ imbalance,60.0
+confirmation split,5,look-alike -> new radio,1 CFO (cyclic prefix),0.8620689655172413
+confirmation split,5,look-alike -> new radio,2 + CFO (pilots),11.206896551724139
+confirmation split,5,look-alike -> new radio,3 + LO leakage,40.43103448275862
+confirmation split,5,look-alike -> new radio,4 + IQ imbalance,80.83333333333333
+confirmation split,6,GAR known radios,1 CFO (cyclic prefix),2.6896551724137927
+confirmation split,6,GAR known radios,2 + CFO (pilots),3.3793103448275867
+confirmation split,6,GAR known radios,3 + LO leakage,6.1165845648604265
+confirmation split,6,GAR known radios,4 + IQ imbalance,14.865353037766829
+confirmation split,6,GAR new radios,1 CFO (cyclic prefix),0.0
+confirmation split,6,GAR new radios,2 + CFO (pilots),0.8620689655172413
+confirmation split,6,GAR new radios,3 + LO leakage,7.643678160919539
+confirmation split,6,GAR new radios,4 + IQ imbalance,14.454022988505747
+confirmation split,6,stranger -> any radio,1 CFO (cyclic prefix),61.78571428571429
+confirmation split,6,stranger -> any radio,2 + CFO (pilots),71.42857142857143
+confirmation split,6,stranger -> any radio,3 + LO leakage,88.33333333333334
+confirmation split,6,stranger -> any radio,4 + IQ imbalance,99.8809523809524
+confirmation split,6,stranger -> closest radio,1 CFO (cyclic prefix),50.0
+confirmation split,6,stranger -> closest radio,2 + CFO (pilots),50.0
+confirmation split,6,stranger -> closest radio,3 + LO leakage,83.33333333333333
+confirmation split,6,stranger -> closest radio,4 + IQ imbalance,100.0
+confirmation split,6,look-alike -> new radio,1 CFO (cyclic prefix),25.0
+confirmation split,6,look-alike -> new radio,2 + CFO (pilots),25.0
+confirmation split,6,look-alike -> new radio,3 + LO leakage,31.810344827586206
+confirmation split,6,look-alike -> new radio,4 + IQ imbalance,88.79310344827586
+confirmation split,7,GAR known radios,1 CFO (cyclic prefix),0.0
+confirmation split,7,GAR known radios,2 + CFO (pilots),0.0
+confirmation split,7,GAR known radios,3 + LO leakage,3.022988505747126
+confirmation split,7,GAR known radios,4 + IQ imbalance,13.091954022988507
+confirmation split,7,GAR new radios,1 CFO (cyclic prefix),0.8333333333333334
+confirmation split,7,GAR new radios,2 + CFO (pilots),0.8333333333333334
+confirmation split,7,GAR new radios,3 + LO leakage,5.862068965517242
+confirmation split,7,GAR new radios,4 + IQ imbalance,15.948275862068966
+confirmation split,7,stranger -> any radio,1 CFO (cyclic prefix),44.24261083743842
+confirmation split,7,stranger -> any radio,2 + CFO (pilots),63.019000703729766
+confirmation split,7,stranger -> any radio,3 + LO leakage,100.0
+confirmation split,7,stranger -> any radio,4 + IQ imbalance,100.0
+confirmation split,7,stranger -> closest radio,1 CFO (cyclic prefix),8.866995073891626
+confirmation split,7,stranger -> closest radio,2 + CFO (pilots),8.866995073891626
+confirmation split,7,stranger -> closest radio,3 + LO leakage,100.0
+confirmation split,7,stranger -> closest radio,4 + IQ imbalance,100.0
+confirmation split,7,look-alike -> new radio,1 CFO (cyclic prefix),26.666666666666668
+confirmation split,7,look-alike -> new radio,2 + CFO (pilots),26.666666666666668
+confirmation split,7,look-alike -> new radio,3 + LO leakage,65.0
+confirmation split,7,look-alike -> new radio,4 + IQ imbalance,90.83333333333333
+confirmation split,8,GAR known radios,1 CFO (cyclic prefix),0.3448275862068966
+confirmation split,8,GAR known radios,2 + CFO (pilots),0.3448275862068966
+confirmation split,8,GAR known radios,3 + LO leakage,1.0229885057471264
+confirmation split,8,GAR known radios,4 + IQ imbalance,2.7471264367816097
+confirmation split,8,GAR new radios,1 CFO (cyclic prefix),0.0
+confirmation split,8,GAR new radios,2 + CFO (pilots),0.0
+confirmation split,8,GAR new radios,3 + LO leakage,0.0
+confirmation split,8,GAR new radios,4 + IQ imbalance,9.166666666666668
+confirmation split,8,stranger -> any radio,1 CFO (cyclic prefix),21.354679802955665
+confirmation split,8,stranger -> any radio,2 + CFO (pilots),30.940065681444995
+confirmation split,8,stranger -> any radio,3 + LO leakage,63.185550082101805
+confirmation split,8,stranger -> any radio,4 + IQ imbalance,89.07224958949097
+confirmation split,8,stranger -> closest radio,1 CFO (cyclic prefix),0.0
+confirmation split,8,stranger -> closest radio,2 + CFO (pilots),0.0
+confirmation split,8,stranger -> closest radio,3 + LO leakage,0.0
+confirmation split,8,stranger -> closest radio,4 + IQ imbalance,13.563218390804598
+confirmation split,8,look-alike -> new radio,1 CFO (cyclic prefix),0.0
+confirmation split,8,look-alike -> new radio,2 + CFO (pilots),3.3333333333333335
+confirmation split,8,look-alike -> new radio,3 + LO leakage,13.333333333333334
+confirmation split,8,look-alike -> new radio,4 + IQ imbalance,40.0
+confirmation split,9,GAR known radios,1 CFO (cyclic prefix),0.0
+confirmation split,9,GAR known radios,2 + CFO (pilots),0.0
+confirmation split,9,GAR known radios,3 + LO leakage,0.6666666666666666
+confirmation split,9,GAR known radios,4 + IQ imbalance,5.0344827586206895
+confirmation split,9,GAR new radios,1 CFO (cyclic prefix),0.0
+confirmation split,9,GAR new radios,2 + CFO (pilots),0.0
+confirmation split,9,GAR new radios,3 + LO leakage,0.0
+confirmation split,9,GAR new radios,4 + IQ imbalance,5.890804597701149
+confirmation split,9,stranger -> any radio,1 CFO (cyclic prefix),21.10016420361248
+confirmation split,9,stranger -> any radio,2 + CFO (pilots),36.231527093596064
+confirmation split,9,stranger -> any radio,3 + LO leakage,81.28899835796388
+confirmation split,9,stranger -> any radio,4 + IQ imbalance,99.64285714285714
+confirmation split,9,stranger -> closest radio,1 CFO (cyclic prefix),1.7241379310344827
+confirmation split,9,stranger -> closest radio,2 + CFO (pilots),1.7241379310344827
+confirmation split,9,stranger -> closest radio,3 + LO leakage,51.66666666666667
+confirmation split,9,stranger -> closest radio,4 + IQ imbalance,100.0
+confirmation split,9,look-alike -> new radio,1 CFO (cyclic prefix),19.166666666666668
+confirmation split,9,look-alike -> new radio,2 + CFO (pilots),25.0
+confirmation split,9,look-alike -> new radio,3 + LO leakage,30.0
+confirmation split,9,look-alike -> new radio,4 + IQ imbalance,65.0
+confirmation split,10,GAR known radios,1 CFO (cyclic prefix),0.0
+confirmation split,10,GAR known radios,2 + CFO (pilots),0.3333333333333333
+confirmation split,10,GAR known radios,3 + LO leakage,2.6896551724137927
+confirmation split,10,GAR known radios,4 + IQ imbalance,8.724137931034482
+confirmation split,10,GAR new radios,1 CFO (cyclic prefix),0.8620689655172413
+confirmation split,10,GAR new radios,2 + CFO (pilots),0.8620689655172413
+confirmation split,10,GAR new radios,3 + LO leakage,1.7241379310344827
+confirmation split,10,GAR new radios,4 + IQ imbalance,9.57512315270936
+confirmation split,10,stranger -> any radio,1 CFO (cyclic prefix),23.809523809523807
+confirmation split,10,stranger -> any radio,2 + CFO (pilots),33.80952380952381
+confirmation split,10,stranger -> any radio,3 + LO leakage,56.785714285714285
+confirmation split,10,stranger -> any radio,4 + IQ imbalance,97.73809523809524
+confirmation split,10,stranger -> closest radio,1 CFO (cyclic prefix),0.0
+confirmation split,10,stranger -> closest radio,2 + CFO (pilots),0.0
+confirmation split,10,stranger -> closest radio,3 + LO leakage,28.333333333333332
+confirmation split,10,stranger -> closest radio,4 + IQ imbalance,86.66666666666667
+confirmation split,10,look-alike -> new radio,1 CFO (cyclic prefix),25.0
+confirmation split,10,look-alike -> new radio,2 + CFO (pilots),25.0
+confirmation split,10,look-alike -> new radio,3 + LO leakage,85.7183908045977
+confirmation split,10,look-alike -> new radio,4 + IQ imbalance,96.66666666666667
+confirmation split,11,GAR known radios,1 CFO (cyclic prefix),0.3448275862068966
+confirmation split,11,GAR known radios,2 + CFO (pilots),0.3448275862068966
+confirmation split,11,GAR known radios,3 + LO leakage,3.0935960591133007
+confirmation split,11,GAR known radios,4 + IQ imbalance,11.542692939244663
+confirmation split,11,GAR new radios,1 CFO (cyclic prefix),0.0
+confirmation split,11,GAR new radios,2 + CFO (pilots),0.0
+confirmation split,11,GAR new radios,3 + LO leakage,5.057471264367816
+confirmation split,11,GAR new radios,4 + IQ imbalance,13.477011494252874
+confirmation split,11,stranger -> any radio,1 CFO (cyclic prefix),26.547619047619047
+confirmation split,11,stranger -> any radio,2 + CFO (pilots),39.166666666666664
+confirmation split,11,stranger -> any radio,3 + LO leakage,67.85714285714285
+confirmation split,11,stranger -> any radio,4 + IQ imbalance,99.64285714285714
+confirmation split,11,stranger -> closest radio,1 CFO (cyclic prefix),26.666666666666668
+confirmation split,11,stranger -> closest radio,2 + CFO (pilots),40.0
+confirmation split,11,stranger -> closest radio,3 + LO leakage,51.66666666666667
+confirmation split,11,stranger -> closest radio,4 + IQ imbalance,96.66666666666667
+confirmation split,11,look-alike -> new radio,1 CFO (cyclic prefix),25.0
+confirmation split,11,look-alike -> new radio,2 + CFO (pilots),25.0
+confirmation split,11,look-alike -> new radio,3 + LO leakage,65.43103448275862
+confirmation split,11,look-alike -> new radio,4 + IQ imbalance,100.0
+confirmation split,12,GAR known radios,1 CFO (cyclic prefix),0.3448275862068966
+confirmation split,12,GAR known radios,2 + CFO (pilots),0.3448275862068966
+confirmation split,12,GAR known radios,3 + LO leakage,1.6896551724137934
+confirmation split,12,GAR known radios,4 + IQ imbalance,5.091954022988506
+confirmation split,12,GAR new radios,1 CFO (cyclic prefix),0.0
+confirmation split,12,GAR new radios,2 + CFO (pilots),0.0
+confirmation split,12,GAR new radios,3 + LO leakage,0.0
+confirmation split,12,GAR new radios,4 + IQ imbalance,6.011904761904761
+confirmation split,12,stranger -> any radio,1 CFO (cyclic prefix),22.61904761904762
+confirmation split,12,stranger -> any radio,2 + CFO (pilots),35.714285714285715
+confirmation split,12,stranger -> any radio,3 + LO leakage,62.38095238095237
+confirmation split,12,stranger -> any radio,4 + IQ imbalance,94.52380952380952
+confirmation split,12,stranger -> closest radio,1 CFO (cyclic prefix),0.0
+confirmation split,12,stranger -> closest radio,2 + CFO (pilots),0.0
+confirmation split,12,stranger -> closest radio,3 + LO leakage,8.333333333333332
+confirmation split,12,stranger -> closest radio,4 + IQ imbalance,43.33333333333333
+confirmation split,12,look-alike -> new radio,1 CFO (cyclic prefix),0.0
+confirmation split,12,look-alike -> new radio,2 + CFO (pilots),0.0
+confirmation split,12,look-alike -> new radio,3 + LO leakage,37.38505747126437
+confirmation split,12,look-alike -> new radio,4 + IQ imbalance,57.67241379310345
+confirmation split,13,GAR known radios,1 CFO (cyclic prefix),0.0
+confirmation split,13,GAR known radios,2 + CFO (pilots),0.0
+confirmation split,13,GAR known radios,3 + LO leakage,1.011494252873563
+confirmation split,13,GAR known radios,4 + IQ imbalance,1.6896551724137934
+confirmation split,13,GAR new radios,1 CFO (cyclic prefix),0.0
+confirmation split,13,GAR new radios,2 + CFO (pilots),0.0
+confirmation split,13,GAR new radios,3 + LO leakage,0.0
+confirmation split,13,GAR new radios,4 + IQ imbalance,9.281609195402298
+confirmation split,13,stranger -> any radio,1 CFO (cyclic prefix),17.241379310344826
+confirmation split,13,stranger -> any radio,2 + CFO (pilots),23.854679802955665
+confirmation split,13,stranger -> any radio,3 + LO leakage,81.66666666666667
+confirmation split,13,stranger -> any radio,4 + IQ imbalance,96.07142857142857
+confirmation split,13,stranger -> closest radio,1 CFO (cyclic prefix),1.7241379310344827
+confirmation split,13,stranger -> closest radio,2 + CFO (pilots),1.7241379310344827
+confirmation split,13,stranger -> closest radio,3 + LO leakage,63.33333333333333
+confirmation split,13,stranger -> closest radio,4 + IQ imbalance,65.0
+confirmation split,13,look-alike -> new radio,1 CFO (cyclic prefix),0.0
+confirmation split,13,look-alike -> new radio,2 + CFO (pilots),0.0
+confirmation split,13,look-alike -> new radio,3 + LO leakage,3.362068965517241
+confirmation split,13,look-alike -> new radio,4 + IQ imbalance,33.73563218390805
+confirmation split,14,GAR known radios,1 CFO (cyclic prefix),2.0
+confirmation split,14,GAR known radios,2 + CFO (pilots),2.3333333333333335
+confirmation split,14,GAR known radios,3 + LO leakage,5.379310344827585
+confirmation split,14,GAR known radios,4 + IQ imbalance,11.842364532019706
+confirmation split,14,GAR new radios,1 CFO (cyclic prefix),4.195402298850574
+confirmation split,14,GAR new radios,2 + CFO (pilots),6.724137931034484
+confirmation split,14,GAR new radios,3 + LO leakage,8.448275862068966
+confirmation split,14,GAR new radios,4 + IQ imbalance,16.120689655172416
+confirmation split,14,stranger -> any radio,1 CFO (cyclic prefix),61.07142857142858
+confirmation split,14,stranger -> any radio,2 + CFO (pilots),66.19047619047619
+confirmation split,14,stranger -> any radio,3 + LO leakage,86.19047619047619
+confirmation split,14,stranger -> any radio,4 + IQ imbalance,100.0
+confirmation split,14,stranger -> closest radio,1 CFO (cyclic prefix),50.0
+confirmation split,14,stranger -> closest radio,2 + CFO (pilots),50.0
+confirmation split,14,stranger -> closest radio,3 + LO leakage,58.333333333333336
+confirmation split,14,stranger -> closest radio,4 + IQ imbalance,100.0
+confirmation split,14,look-alike -> new radio,1 CFO (cyclic prefix),25.0
+confirmation split,14,look-alike -> new radio,2 + CFO (pilots),25.0
+confirmation split,14,look-alike -> new radio,3 + LO leakage,80.83333333333333
+confirmation split,14,look-alike -> new radio,4 + IQ imbalance,90.83333333333333
+confirmation split,15,GAR known radios,1 CFO (cyclic prefix),0.3448275862068966
+confirmation split,15,GAR known radios,2 + CFO (pilots),0.3448275862068966
+confirmation split,15,GAR known radios,3 + LO leakage,4.068965517241379
+confirmation split,15,GAR known radios,4 + IQ imbalance,13.149425287356326
+confirmation split,15,GAR new radios,1 CFO (cyclic prefix),0.8333333333333334
+confirmation split,15,GAR new radios,2 + CFO (pilots),0.8333333333333334
+confirmation split,15,GAR new radios,3 + LO leakage,4.195402298850574
+confirmation split,15,GAR new radios,4 + IQ imbalance,11.75287356321839
+confirmation split,15,stranger -> any radio,1 CFO (cyclic prefix),33.835034013605444
+confirmation split,15,stranger -> any radio,2 + CFO (pilots),51.74319727891156
+confirmation split,15,stranger -> any radio,3 + LO leakage,87.3809523809524
+confirmation split,15,stranger -> any radio,4 + IQ imbalance,99.52380952380952
+confirmation split,15,stranger -> closest radio,1 CFO (cyclic prefix),0.0
+confirmation split,15,stranger -> closest radio,2 + CFO (pilots),0.0
+confirmation split,15,stranger -> closest radio,3 + LO leakage,78.33333333333333
+confirmation split,15,stranger -> closest radio,4 + IQ imbalance,93.33333333333333
+confirmation split,15,look-alike -> new radio,1 CFO (cyclic prefix),25.862068965517242
+confirmation split,15,look-alike -> new radio,2 + CFO (pilots),38.362068965517246
+confirmation split,15,look-alike -> new radio,3 + LO leakage,75.0
+confirmation split,15,look-alike -> new radio,4 + IQ imbalance,94.16666666666667
+confirmation split,16,GAR known radios,1 CFO (cyclic prefix),1.3448275862068964
+confirmation split,16,GAR known radios,2 + CFO (pilots),1.3448275862068964
+confirmation split,16,GAR known radios,3 + LO leakage,2.712643678160919
+confirmation split,16,GAR known radios,4 + IQ imbalance,10.472906403940888
+confirmation split,16,GAR new radios,1 CFO (cyclic prefix),0.0
+confirmation split,16,GAR new radios,2 + CFO (pilots),0.0
+confirmation split,16,GAR new radios,3 + LO leakage,2.5574712643678157
+confirmation split,16,GAR new radios,4 + IQ imbalance,12.78735632183908
+confirmation split,16,stranger -> any radio,1 CFO (cyclic prefix),27.500000000000004
+confirmation split,16,stranger -> any radio,2 + CFO (pilots),49.404761904761905
+confirmation split,16,stranger -> any radio,3 + LO leakage,76.78571428571429
+confirmation split,16,stranger -> any radio,4 + IQ imbalance,99.76190476190476
+confirmation split,16,stranger -> closest radio,1 CFO (cyclic prefix),10.0
+confirmation split,16,stranger -> closest radio,2 + CFO (pilots),10.0
+confirmation split,16,stranger -> closest radio,3 + LO leakage,53.333333333333336
+confirmation split,16,stranger -> closest radio,4 + IQ imbalance,96.66666666666667
+confirmation split,16,look-alike -> new radio,1 CFO (cyclic prefix),30.862068965517242
+confirmation split,16,look-alike -> new radio,2 + CFO (pilots),45.51724137931034
+confirmation split,16,look-alike -> new radio,3 + LO leakage,58.33333333333333
+confirmation split,16,look-alike -> new radio,4 + IQ imbalance,83.33333333333334
+confirmation split,17,GAR known radios,1 CFO (cyclic prefix),0.0
+confirmation split,17,GAR known radios,2 + CFO (pilots),0.0
+confirmation split,17,GAR known radios,3 + LO leakage,2.3678160919540234
+confirmation split,17,GAR known radios,4 + IQ imbalance,12.221674876847292
+confirmation split,17,GAR new radios,1 CFO (cyclic prefix),0.8333333333333334
+confirmation split,17,GAR new radios,2 + CFO (pilots),0.8333333333333334
+confirmation split,17,GAR new radios,3 + LO leakage,5.0
+confirmation split,17,GAR new radios,4 + IQ imbalance,15.833333333333332
+confirmation split,17,stranger -> any radio,1 CFO (cyclic prefix),32.68062397372743
+confirmation split,17,stranger -> any radio,2 + CFO (pilots),43.11165845648604
+confirmation split,17,stranger -> any radio,3 + LO leakage,86.78571428571428
+confirmation split,17,stranger -> any radio,4 + IQ imbalance,100.0
+confirmation split,17,stranger -> closest radio,1 CFO (cyclic prefix),1.7241379310344827
+confirmation split,17,stranger -> closest radio,2 + CFO (pilots),1.7241379310344827
+confirmation split,17,stranger -> closest radio,3 + LO leakage,100.0
+confirmation split,17,stranger -> closest radio,4 + IQ imbalance,100.0
+confirmation split,17,look-alike -> new radio,1 CFO (cyclic prefix),30.0
+confirmation split,17,look-alike -> new radio,2 + CFO (pilots),30.0
+confirmation split,17,look-alike -> new radio,3 + LO leakage,47.5
+confirmation split,17,look-alike -> new radio,4 + IQ imbalance,85.83333333333333
+confirmation split,18,GAR known radios,1 CFO (cyclic prefix),0.0
+confirmation split,18,GAR known radios,2 + CFO (pilots),0.0
+confirmation split,18,GAR known radios,3 + LO leakage,0.3333333333333333
+confirmation split,18,GAR known radios,4 + IQ imbalance,2.3448275862068964
+confirmation split,18,GAR new radios,1 CFO (cyclic prefix),0.8620689655172413
+confirmation split,18,GAR new radios,2 + CFO (pilots),0.8620689655172413
+confirmation split,18,GAR new radios,3 + LO leakage,1.7241379310344827
+confirmation split,18,GAR new radios,4 + IQ imbalance,11.867816091954023
+confirmation split,18,stranger -> any radio,1 CFO (cyclic prefix),22.908163265306122
+confirmation split,18,stranger -> any radio,2 + CFO (pilots),35.00850340136054
+confirmation split,18,stranger -> any radio,3 + LO leakage,77.41496598639458
+confirmation split,18,stranger -> any radio,4 + IQ imbalance,98.33333333333333
+confirmation split,18,stranger -> closest radio,1 CFO (cyclic prefix),7.142857142857142
+confirmation split,18,stranger -> closest radio,2 + CFO (pilots),25.0
+confirmation split,18,stranger -> closest radio,3 + LO leakage,60.0
+confirmation split,18,stranger -> closest radio,4 + IQ imbalance,95.0
+confirmation split,18,look-alike -> new radio,1 CFO (cyclic prefix),0.0
+confirmation split,18,look-alike -> new radio,2 + CFO (pilots),0.0
+confirmation split,18,look-alike -> new radio,3 + LO leakage,30.833333333333336
+confirmation split,18,look-alike -> new radio,4 + IQ imbalance,55.172413793103445
+confirmation split,19,GAR known radios,1 CFO (cyclic prefix),0.67816091954023
+confirmation split,19,GAR known radios,2 + CFO (pilots),0.67816091954023
+confirmation split,19,GAR known radios,3 + LO leakage,3.724137931034482
+confirmation split,19,GAR known radios,4 + IQ imbalance,9.7816091954023
+confirmation split,19,GAR new radios,1 CFO (cyclic prefix),0.0
+confirmation split,19,GAR new radios,2 + CFO (pilots),0.0
+confirmation split,19,GAR new radios,3 + LO leakage,0.8333333333333334
+confirmation split,19,GAR new radios,4 + IQ imbalance,13.571428571428573
+confirmation split,19,stranger -> any radio,1 CFO (cyclic prefix),86.30952380952381
+confirmation split,19,stranger -> any radio,2 + CFO (pilots),94.64285714285715
+confirmation split,19,stranger -> any radio,3 + LO leakage,99.8809523809524
+confirmation split,19,stranger -> any radio,4 + IQ imbalance,100.0
+confirmation split,19,stranger -> closest radio,1 CFO (cyclic prefix),60.0
+confirmation split,19,stranger -> closest radio,2 + CFO (pilots),76.66666666666666
+confirmation split,19,stranger -> closest radio,3 + LO leakage,100.0
+confirmation split,19,stranger -> closest radio,4 + IQ imbalance,100.0
+confirmation split,19,look-alike -> new radio,1 CFO (cyclic prefix),0.0
+confirmation split,19,look-alike -> new radio,2 + CFO (pilots),0.0
+confirmation split,19,look-alike -> new radio,3 + LO leakage,50.05747126436781
+confirmation split,19,look-alike -> new radio,4 + IQ imbalance,79.16666666666666

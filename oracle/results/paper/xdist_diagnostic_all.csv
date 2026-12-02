@@ -1,0 +1,61 @@
+space,enrolled_at,probe,top1,top3,mean_rank,ratio_own_vs_others,probes
+standardized traits (Euclidean),2 ft only,38 ft (validation),59.375,78.125,2.1875,0.6010877020028749,32
+standardized traits (Euclidean),2 ft only,8-56 ft (test),78.125,88.125,1.96875,0.4364582849811073,160
+standardized traits (Euclidean),2 ft only,62 ft,25.0,40.625,5.84375,0.965733249054467,32
+standardized traits (Euclidean),14 ft only,38 ft (validation),71.875,93.75,1.53125,0.5638648227455169,32
+standardized traits (Euclidean),14 ft only,8-56 ft (test),78.75,90.625,1.6375,0.38949520498205153,160
+standardized traits (Euclidean),14 ft only,62 ft,21.875,46.875,4.625,0.9719133171228637,32
+standardized traits (Euclidean),26 ft only,38 ft (validation),90.625,100.0,1.125,0.4848733726189193,32
+standardized traits (Euclidean),26 ft only,8-56 ft (test),86.875,93.75,1.48125,0.33766924149443617,160
+standardized traits (Euclidean),26 ft only,62 ft,31.25,56.25,4.96875,0.944489311081329,32
+standardized traits (Euclidean),50 ft only,38 ft (validation),75.0,90.625,1.46875,0.43412073830451003,32
+standardized traits (Euclidean),50 ft only,8-56 ft (test),75.0,90.625,1.675,0.4983086011211578,160
+standardized traits (Euclidean),50 ft only,62 ft,28.125,53.125,3.96875,0.940566938974237,32
+standardized traits (Euclidean),all of 2+14+26+50 ft,38 ft (validation),81.25,93.75,1.34375,0.49030508802326644,32
+standardized traits (Euclidean),all of 2+14+26+50 ft,8-56 ft (test),86.25,93.125,1.5,0.33911621170588635,160
+standardized traits (Euclidean),all of 2+14+26+50 ft,62 ft,21.875,50.0,5.0,0.9445956707039932,32
+"LDA metric (within-radio Mahalanobis, from 2-50 ft)",2 ft only,38 ft (validation),59.375,84.375,2.0,0.5865092817285948,32
+"LDA metric (within-radio Mahalanobis, from 2-50 ft)",2 ft only,8-56 ft (test),78.125,89.375,1.9,0.41811215427920856,160
+"LDA metric (within-radio Mahalanobis, from 2-50 ft)",2 ft only,62 ft,31.25,43.75,5.5,0.9575721854520844,32
+"LDA metric (within-radio Mahalanobis, from 2-50 ft)",14 ft only,38 ft (validation),71.875,93.75,1.5,0.5385986426281308,32
+"LDA metric (within-radio Mahalanobis, from 2-50 ft)",14 ft only,8-56 ft (test),82.5,92.5,1.575,0.3656247868915732,160
+"LDA metric (within-radio Mahalanobis, from 2-50 ft)",14 ft only,62 ft,18.75,43.75,4.6875,0.9583641355105814,32
+"LDA metric (within-radio Mahalanobis, from 2-50 ft)",26 ft only,38 ft (validation),90.625,100.0,1.125,0.4539577969313674,32
+"LDA metric (within-radio Mahalanobis, from 2-50 ft)",26 ft only,8-56 ft (test),87.5,94.375,1.43125,0.32095052944237,160
+"LDA metric (within-radio Mahalanobis, from 2-50 ft)",26 ft only,62 ft,37.5,59.375,4.59375,0.9431175188104357,32
+"LDA metric (within-radio Mahalanobis, from 2-50 ft)",50 ft only,38 ft (validation),75.0,96.875,1.40625,0.3939289891334748,32
+"LDA metric (within-radio Mahalanobis, from 2-50 ft)",50 ft only,8-56 ft (test),83.75,91.875,1.475,0.4702817205277259,160
+"LDA metric (within-radio Mahalanobis, from 2-50 ft)",50 ft only,62 ft,31.25,56.25,3.84375,0.9357167175500882,32
+"LDA metric (within-radio Mahalanobis, from 2-50 ft)",all of 2+14+26+50 ft,38 ft (validation),81.25,96.875,1.3125,0.4628091791413331,32
+"LDA metric (within-radio Mahalanobis, from 2-50 ft)",all of 2+14+26+50 ft,8-56 ft (test),87.5,93.75,1.45625,0.31992036742922225,160
+"LDA metric (within-radio Mahalanobis, from 2-50 ft)",all of 2+14+26+50 ft,62 ft,28.125,53.125,4.59375,0.9382264081448883,32
+"X1 embedding, seed 0",2 ft only,38 ft (validation),100.0,100.0,1.0,0.12419059100362685,32
+"X1 embedding, seed 0",2 ft only,8-56 ft (test),93.125,96.25,1.3125,0.11387225873827628,160
+"X1 embedding, seed 0",2 ft only,62 ft,28.125,37.5,5.40625,0.8361757341511695,32
+"X1 embedding, seed 0",14 ft only,38 ft (validation),96.875,100.0,1.03125,0.1119106431177063,32
+"X1 embedding, seed 0",14 ft only,8-56 ft (test),93.125,96.25,1.29375,0.1103598324275058,160
+"X1 embedding, seed 0",14 ft only,62 ft,28.125,43.75,5.46875,0.8645819100082763,32
+"X1 embedding, seed 0",26 ft only,38 ft (validation),100.0,100.0,1.0,0.09751382732083361,32
+"X1 embedding, seed 0",26 ft only,8-56 ft (test),93.125,96.25,1.28125,0.10150424853102774,160
+"X1 embedding, seed 0",26 ft only,62 ft,25.0,37.5,5.5,0.8326089441477807,32
+"X1 embedding, seed 0",50 ft only,38 ft (validation),100.0,100.0,1.0,0.10714043565709377,32
+"X1 embedding, seed 0",50 ft only,8-56 ft (test),93.125,96.25,1.29375,0.11100800291281082,160
+"X1 embedding, seed 0",50 ft only,62 ft,25.0,37.5,5.34375,0.8286501164681397,32
+"X1 embedding, seed 0",all of 2+14+26+50 ft,38 ft (validation),100.0,100.0,1.0,0.10620062423762153,32
+"X1 embedding, seed 0",all of 2+14+26+50 ft,8-56 ft (test),93.125,96.25,1.29375,0.0966341311925343,160
+"X1 embedding, seed 0",all of 2+14+26+50 ft,62 ft,25.0,37.5,5.40625,0.8366411269638454,32
+"X2 embedding, seed 0",2 ft only,38 ft (validation),100.0,100.0,1.0,0.11321380549846943,32
+"X2 embedding, seed 0",2 ft only,8-56 ft (test),96.875,99.375,1.075,0.0936314202529733,160
+"X2 embedding, seed 0",2 ft only,62 ft,50.0,78.125,2.65625,0.36936968171263557,32
+"X2 embedding, seed 0",14 ft only,38 ft (validation),100.0,100.0,1.0,0.09029766849265664,32
+"X2 embedding, seed 0",14 ft only,8-56 ft (test),96.875,99.375,1.06875,0.07379994271588367,160
+"X2 embedding, seed 0",14 ft only,62 ft,53.125,81.25,2.71875,0.36099541413866154,32
+"X2 embedding, seed 0",26 ft only,38 ft (validation),100.0,100.0,1.0,0.07541240097493226,32
+"X2 embedding, seed 0",26 ft only,8-56 ft (test),96.875,99.375,1.0625,0.07994517114332769,160
+"X2 embedding, seed 0",26 ft only,62 ft,53.125,78.125,2.71875,0.3568726656182992,32
+"X2 embedding, seed 0",50 ft only,38 ft (validation),100.0,100.0,1.0,0.08911827780592457,32
+"X2 embedding, seed 0",50 ft only,8-56 ft (test),96.25,99.375,1.075,0.09185652658970117,160
+"X2 embedding, seed 0",50 ft only,62 ft,59.375,78.125,2.625,0.3224876116608516,32
+"X2 embedding, seed 0",all of 2+14+26+50 ft,38 ft (validation),100.0,100.0,1.0,0.08316390284386632,32
+"X2 embedding, seed 0",all of 2+14+26+50 ft,8-56 ft (test),96.875,99.375,1.06875,0.06894283773031373,160
+"X2 embedding, seed 0",all of 2+14+26+50 ft,62 ft,53.125,78.125,2.71875,0.36199168510736224,32

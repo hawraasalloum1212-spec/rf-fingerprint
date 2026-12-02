@@ -943,6 +943,141 @@
    ]
   },
   {
+   "id": "N0",
+   "file": "experiments/10_new_experiments/083_N0_new_experiment_helpers.py",
+   "title": "N0. Helpers for the new experiments (final system as one class, folds, one-recording enrollment)",
+   "outputs": [],
+   "enabled": true,
+   "notebook_cells": [
+    "new"
+   ],
+   "requires": []
+  },
+  {
+   "id": "E25",
+   "file": "experiments/10_new_experiments/084_E25_margin_stepup_strangers.py",
+   "title": "E25. Competitor margin and step-up against STRANGERS on the final open-set system",
+   "outputs": [
+    "E25_margin_stepup_strangers.csv",
+    "E25_same_gar_sweep.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "new"
+   ],
+   "requires": [
+    "N0"
+   ]
+  },
+  {
+   "id": "E26",
+   "file": "experiments/10_new_experiments/085_E26_anchor_relative_fingerprint.py",
+   "title": "E26. Anchor-relative fingerprint (project everything against one device), alone and with drift transfer",
+   "outputs": [
+    "E26_anchor_relative.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "new"
+   ],
+   "requires": [
+    "N0"
+   ]
+  },
+  {
+   "id": "E27",
+   "file": "experiments/10_new_experiments/086_E27_drift_subspace_charting.py",
+   "title": "E27. One decomposition, two tasks: distance (charting) from the drift subspace removed for authentication",
+   "outputs": [
+    "E27_drift_subspace_charting.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "new"
+   ],
+   "requires": [
+    "N0"
+   ]
+  },
+  {
+   "id": "E28",
+   "file": "experiments/10_new_experiments/087_E28_security_constrained_shrinking.py",
+   "title": "E28. Security-constrained fingerprint shrinking: traits chosen by accuracy vs by the worst pair",
+   "outputs": [
+    "E28_security_constrained_shrinking.csv",
+    "E28_selected_traits.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "new"
+   ],
+   "requires": [
+    "N0"
+   ]
+  },
+  {
+   "id": "E29",
+   "file": "experiments/10_new_experiments/088_E29_competitor_elimination.py",
+   "title": "E29. Competitor elimination: each radio's smallest trait set that rules out every other radio",
+   "outputs": [
+    "E29_trait_covers.csv",
+    "E29_competitor_elimination.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "new"
+   ],
+   "requires": [
+    "N0"
+   ]
+  },
+  {
+   "id": "E30",
+   "file": "experiments/10_new_experiments/089_E30_certified_progressive_traits.py",
+   "title": "E30. Certified progressive authentication: early rejection from the cheap traits, no decision changed",
+   "outputs": [
+    "E30_certified_progressive.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "new"
+   ],
+   "requires": [
+    "N0"
+   ]
+  },
+  {
+   "id": "E31",
+   "file": "experiments/10_new_experiments/090_E31_cross_network_linkage.py",
+   "title": "E31. Privacy: linking the same radio across two networks' protected databases, and DPGO",
+   "outputs": [
+    "E31_cross_network_linkage.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "new"
+   ],
+   "requires": [
+    "N0"
+   ]
+  },
+  {
+   "id": "E32",
+   "file": "experiments/10_new_experiments/091_E32_spoofing_stages_and_group_gates.py",
+   "title": "E32. Spoofing: at which trait stage each copy is caught, and per-group gates vs one full gate",
+   "outputs": [
+    "E32_spoof_stages.csv",
+    "E32_group_gates_sweep.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "new"
+   ],
+   "requires": [
+    "N0"
+   ]
+  },
+  {
    "id": "verify",
    "file": "experiments/06_final_untouched_test/080_verify_reproduction_check.py",
    "title": "Reproduction check: every recomputed table against the one in the report",

@@ -1,0 +1,120 @@
+=== A3. REGISTERED / STRANGER / IMPOSTOR — mean ± std over 8 folds (%) ===
+test                                           S2 new recording, 8-56 ft  S3 never enrolled, 8 ft  S3 never enrolled, 20 ft  S3 never enrolled, 32 ft  S3 never enrolled, 44 ft  S3 never enrolled, 56 ft  S3 never enrolled, 8-56 ft pooled  S3b never enrolled, 62 ft
+registered_full_access                   mean                      88.37                    92.88                     95.66                     90.80                     89.58                     37.60                              81.89                       7.40
+                                         std                       12.08                    19.04                     12.28                     25.47                     25.20                     24.35                              19.90                       5.09
+registered_sent_to_guest                 mean                      10.02                     7.12                      4.34                      9.20                     10.42                     56.93                              17.05                      92.42
+                                         std                       12.47                    19.04                     12.28                     25.47                     25.20                     31.09                              20.61                       5.42
+impostor_full_access_random              mean                       0.14                     0.00                      0.00                      0.00                      0.00                      1.09                               0.11                       0.00
+                                         std                        0.13                     0.00                      0.00                      0.00                      0.00                      1.69                               0.21                       0.00
+impostor_full_access_twin                mean                       0.30                     0.00                      0.00                      0.00                      0.00                      0.55                               0.11                       0.00
+                                         std                        0.28                     0.00                      0.00                      0.00                      0.00                      0.76                               0.15                       0.00
+stranger_guest                           mean                      78.08                    75.00                     72.92                     78.12                     75.00                     93.56                              78.71                     100.00
+                                         std                       15.35                    37.80                     36.66                     28.50                     37.80                      8.90                              29.41                       0.00
+stranger_impostor_full_access            mean                       1.57                     2.08                      3.12                      3.12                      1.04                      0.00                               1.68                       0.00
+                                         std                        1.37                     3.86                      4.31                      4.31                      2.95                      0.00                               2.70                       0.00
+impostor_full_access_worst_pair          mean                       6.05                     0.00                      0.00                      0.00                      0.00                     21.67                               4.20                       2.08
+                                         std                        1.52                     0.00                      0.00                      0.00                      0.00                     21.23                               4.27                       5.89
+stranger_impostor_full_access_worst_pair mean                      20.89                    33.33                     41.67                     33.33                     35.42                      8.75                              29.87                       0.00
+                                         std                       14.77                    47.14                     49.60                     44.54                     49.15                     12.96                              37.94                       0.00
+auroc_registered_vs_stranger             mean                      95.87                    99.68                    100.00                     99.93                     98.90                     85.23                              94.43                      51.56
+                                         std                        2.36                     0.90                      0.00                      0.16                      2.26                     14.01                               3.83                      17.01
+
+=== A3 WORST ATTACKER PER TEST DISTANCE (searched separately at each distance, same fold = same registered set) ===
+
+fold 0:
+                          worst_registered_pair  impostor_full_access_worst_pair worst_stranger_pair  stranger_impostor_full_access_worst_pair
+test                                                                                                                                          
+S3 never enrolled, 8 ft           none accepted                              0.0       none accepted                                       0.0
+S3 never enrolled, 20 ft          none accepted                              0.0       none accepted                                       0.0
+S3 never enrolled, 32 ft          none accepted                              0.0       none accepted                                       0.0
+S3 never enrolled, 44 ft          none accepted                              0.0       none accepted                                       0.0
+S3 never enrolled, 56 ft     3123D58 as 3123D79                             20.0       none accepted                                       0.0
+S3b never enrolled, 62 ft         none accepted                              0.0       none accepted                                       0.0
+  different worst registered attackers across distances in this fold: 2 of 6
+
+fold 1:
+                          worst_registered_pair  impostor_full_access_worst_pair worst_stranger_pair  stranger_impostor_full_access_worst_pair
+test                                                                                                                                          
+S3 never enrolled, 8 ft           none accepted                              0.0       none accepted                                       0.0
+S3 never enrolled, 20 ft          none accepted                              0.0  3123D7D as 3123D89                                      33.3
+S3 never enrolled, 32 ft          none accepted                              0.0  3123D7D as 3123D89                                      16.7
+S3 never enrolled, 44 ft          none accepted                              0.0       none accepted                                       0.0
+S3 never enrolled, 56 ft     3123D58 as 3123D79                             20.0  3123D7D as 3123D76                                      16.7
+S3b never enrolled, 62 ft         none accepted                              0.0       none accepted                                       0.0
+  different worst registered attackers across distances in this fold: 2 of 6
+
+fold 2:
+                          worst_registered_pair  impostor_full_access_worst_pair worst_stranger_pair  stranger_impostor_full_access_worst_pair
+test                                                                                                                                          
+S3 never enrolled, 8 ft           none accepted                              0.0       none accepted                                       0.0
+S3 never enrolled, 20 ft          none accepted                              0.0       none accepted                                       0.0
+S3 never enrolled, 32 ft          none accepted                              0.0       none accepted                                       0.0
+S3 never enrolled, 44 ft          none accepted                              0.0       none accepted                                       0.0
+S3 never enrolled, 56 ft          none accepted                              0.0       none accepted                                       0.0
+S3b never enrolled, 62 ft         none accepted                              0.0       none accepted                                       0.0
+  different worst registered attackers across distances in this fold: 1 of 6
+
+fold 3:
+                          worst_registered_pair  impostor_full_access_worst_pair worst_stranger_pair  stranger_impostor_full_access_worst_pair
+test                                                                                                                                          
+S3 never enrolled, 8 ft           none accepted                              0.0  3123D79 as 3123D58                                     100.0
+S3 never enrolled, 20 ft          none accepted                              0.0  3123D79 as 3123D58                                     100.0
+S3 never enrolled, 32 ft          none accepted                              0.0  3123D79 as 3123D58                                     100.0
+S3 never enrolled, 44 ft          none accepted                              0.0  3123D79 as 3123D58                                      83.3
+S3 never enrolled, 56 ft     3123D7D as 3123D89                             33.3       none accepted                                       0.0
+S3b never enrolled, 62 ft         none accepted                              0.0       none accepted                                       0.0
+  different worst registered attackers across distances in this fold: 2 of 6
+
+fold 4:
+                          worst_registered_pair  impostor_full_access_worst_pair worst_stranger_pair  stranger_impostor_full_access_worst_pair
+test                                                                                                                                          
+S3 never enrolled, 8 ft           none accepted                              0.0       none accepted                                       0.0
+S3 never enrolled, 20 ft          none accepted                              0.0       none accepted                                       0.0
+S3 never enrolled, 32 ft          none accepted                              0.0       none accepted                                       0.0
+S3 never enrolled, 44 ft          none accepted                              0.0       none accepted                                       0.0
+S3 never enrolled, 56 ft          none accepted                              0.0       none accepted                                       0.0
+S3b never enrolled, 62 ft         none accepted                              0.0       none accepted                                       0.0
+  different worst registered attackers across distances in this fold: 1 of 6
+
+fold 5:
+                          worst_registered_pair  impostor_full_access_worst_pair worst_stranger_pair  stranger_impostor_full_access_worst_pair
+test                                                                                                                                          
+S3 never enrolled, 8 ft           none accepted                              0.0  3123D89 as 3123D7D                                     100.0
+S3 never enrolled, 20 ft          none accepted                              0.0  3123D58 as 3123D79                                     100.0
+S3 never enrolled, 32 ft          none accepted                              0.0  3123D58 as 3123D79                                      50.0
+S3 never enrolled, 44 ft          none accepted                              0.0  3123D89 as 3123D7D                                     100.0
+S3 never enrolled, 56 ft          none accepted                              0.0  3123D58 as 3123D79                                      20.0
+S3b never enrolled, 62 ft         none accepted                              0.0       none accepted                                       0.0
+  different worst registered attackers across distances in this fold: 1 of 6
+
+fold 6:
+                          worst_registered_pair  impostor_full_access_worst_pair worst_stranger_pair  stranger_impostor_full_access_worst_pair
+test                                                                                                                                          
+S3 never enrolled, 8 ft           none accepted                              0.0  3123D76 as 3123D52                                      66.7
+S3 never enrolled, 20 ft          none accepted                              0.0  3123D76 as 3123D52                                     100.0
+S3 never enrolled, 32 ft          none accepted                              0.0  3123D76 as 3123D52                                     100.0
+S3 never enrolled, 44 ft          none accepted                              0.0  3123D76 as 3123D52                                     100.0
+S3 never enrolled, 56 ft     3123D7D as 3123D89                             50.0  3123D76 as 3123D52                                      33.3
+S3b never enrolled, 62 ft    3123D7B as 3123D65                             16.7       none accepted                                       0.0
+  different worst registered attackers across distances in this fold: 3 of 6
+
+fold 7:
+                          worst_registered_pair  impostor_full_access_worst_pair worst_stranger_pair  stranger_impostor_full_access_worst_pair
+test                                                                                                                                          
+S3 never enrolled, 8 ft           none accepted                              0.0       none accepted                                       0.0
+S3 never enrolled, 20 ft          none accepted                              0.0       none accepted                                       0.0
+S3 never enrolled, 32 ft          none accepted                              0.0       none accepted                                       0.0
+S3 never enrolled, 44 ft          none accepted                              0.0       none accepted                                       0.0
+S3 never enrolled, 56 ft     3123D7D as 3123D89                             50.0       none accepted                                       0.0
+S3b never enrolled, 62 ft         none accepted                              0.0       none accepted                                       0.0
+  different worst registered attackers across distances in this fold: 2 of 6
+
+targets: registered_full_access ≥ 90, stranger_guest ≥ 90, auroc ≥ 90; impostor and stranger-impostor full access ≤ 10
+S2 new recording, 8-56 ft: 3/5 targets met | twin impostor 0.30 % | WORST registered pair at this distance 6.1 % | WORST stranger pair 20.9 % (mean over folds)
+S3 never enrolled, 8 ft: 4/5 targets met | twin impostor 0.00 % | WORST registered pair at this distance 0.0 % | WORST stranger pair 33.3 % (mean over folds)
+S3 never enrolled, 20 ft: 4/5 targets met | twin impostor 0.00 % | WORST registered pair at this distance 0.0 % | WORST stranger pair 41.7 % (mean over folds)
+S3 never enrolled, 32 ft: 4/5 targets met | twin impostor 0.00 % | WORST registered pair at this distance 0.0 % | WORST stranger pair 33.3 % (mean over folds)
+S3 never enrolled, 44 ft: 3/5 targets met | twin impostor 0.00 % | WORST registered pair at this distance 0.0 % | WORST stranger pair 35.4 % (mean over folds)
+S3 never enrolled, 56 ft: 3/5 targets met | twin impostor 0.55 % | WORST registered pair at this distance 21.7 % | WORST stranger pair 8.8 % (mean over folds)
+S3 never enrolled, 8-56 ft pooled: 3/5 targets met | twin impostor 0.11 % | WORST registered pair at this distance 4.2 % | WORST stranger pair 29.9 % (mean over folds)
+S3b never enrolled, 62 ft: 3/5 targets met | twin impostor 0.00 % | WORST registered pair at this distance 2.1 % | WORST stranger pair 0.0 % (mean over folds)

@@ -1,0 +1,8 @@
+frame period used by the robust finder: 9600 samples
+loaded 352 recordings from /content/drive/MyDrive/ORACLE_Final/frame_features_final_8000000_100.npz
+recordings to (re)process: 0  (new, skipped or with < 60 % of the expected 833 frames)
+detected modulation: {'QPSK': 352} | detector: {'standard': 331, 'robust (period-summed matched filter)': 21}
+median frames per recording by distance:
+dist       2      8      14     20     26     32     38     44     50     56     62
+frames  832.0  832.0  832.0  832.0  832.5  832.0  832.5  832.0  832.0  832.0  831.5
+recordings skipped: [] | clean frames per recording: median 832 min 203

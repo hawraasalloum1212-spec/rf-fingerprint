@@ -1,0 +1,29 @@
+=== F5. SPRT — blocks of 64 packets, max 512; target FAR α = 0.1 %, Wald a = 6.90, b = 4.60; averaged over 16 unknown attackers (%) ===
+                                                            known_GAR  insider_FAR  unknown_FAR  lookalike_closest1  twin  packets_genuine  packets_attacker  val_insider_FAR_with_Wald  a_threshold
+split              system                                                                                                                                                                           
+paper split        fixed 512 (both together)                    87.29         0.05         0.33                5.00  40.0           512.00            512.00                        NaN          NaN
+                   SPRT independent, Wald thresholds            88.25         0.05         1.04               10.62  45.0           253.31            163.23                        0.0          NaN
+                   SPRT independent, calibrated a               93.58         0.22         2.21               20.00  60.0           165.07            158.85                        NaN         4.28
+                   SPRT AR(1) correlation, Wald thresholds      86.50         0.04         0.96               10.00  40.0           276.53            170.11                        0.0          NaN
+                   SPRT AR(1) correlation, calibrated a         92.92         0.16         1.75               17.50  55.0           174.67            166.53                        NaN         4.34
+confirmation split fixed 512 (both together)                    82.46         0.17         0.25                3.75  30.0           512.00            512.00                        NaN          NaN
+                   SPRT independent, Wald thresholds            85.75         0.04         0.67                7.50  40.0           252.16            160.40                        0.0          NaN
+                   SPRT independent, calibrated a               94.71         0.38         2.25               22.50  70.0           130.56            153.52                        NaN         3.31
+                   SPRT AR(1) correlation, Wald thresholds      83.25         0.04         0.54                6.25  40.0           279.39            167.92                        0.0          NaN
+                   SPRT AR(1) correlation, calibrated a         94.29         0.38         2.00               20.00  55.0           138.05            161.63                        NaN         3.33
+
+estimated lag-1 correlation ρ between consecutive 64-packet blocks, per trait after the distance projection (mean over rounds; 0 = independent):
+cfo_fine_khz       0.59
+cfo_cp_khz         0.23
+clock_drift        0.05
+lo_leak_re         0.03
+lo_leak_im         0.16
+iq_ratio_re        0.31
+iq_ratio_im        0.03
+iq_ratio_abs       0.11
+amp_compression    0.00
+phase_noise        0.22
+pilot_amp_drift    0.04
+
+-> 'val_insider_FAR_with_Wald' vs the 0.1 % target shows whether the textbook (independent) formula is calibrated; the AR(1) model should be closer.
+-> SPRT is useful if its FARs are close to 'fixed 512' while packets_genuine / packets_attacker are clearly below 512.

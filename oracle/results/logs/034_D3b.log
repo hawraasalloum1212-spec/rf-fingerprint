@@ -1,0 +1,4 @@
+recordings used: 351 (failed capture excluded)
+distance direction explains 46.7 % of within-radio change across gallery distances; correlation with distance (gallery) = 0.64
+trait weights of the distance direction: iq_ratio_abs +0.63, phase_noise +0.62, iq_ratio_im -0.29, clock_drift -0.22, pilot_amp_drift -0.20, iq_ratio_re -0.16
+62 ft recordings move along the distance direction by 3.9x the spread of the radios along that same direction

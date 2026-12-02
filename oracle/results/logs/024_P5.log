@@ -1,0 +1,77 @@
+  triplet seed 0, gallery [2, 14, 26, 50, 62]: best validation AUC 86.118
+  triplet seed 0, gallery [2, 14, 26, 50, 62]: best validation AUC 99.965
+  triplet seed 0, gallery [2, 14, 26, 50]: best validation AUC 99.497
+  triplet seed 1, gallery [2, 14, 26, 50, 62]: best validation AUC 86.200
+  triplet seed 1, gallery [2, 14, 26, 50, 62]: best validation AUC 99.949
+  triplet seed 1, gallery [2, 14, 26, 50]: best validation AUC 99.468
+  triplet seed 2, gallery [2, 14, 26, 50, 62]: best validation AUC 82.173
+  triplet seed 2, gallery [2, 14, 26, 50, 62]: best validation AUC 99.967
+  triplet seed 2, gallery [2, 14, 26, 50]: best validation AUC 99.318
+  triplet_adv seed 0, gallery [2, 14, 26, 50, 62]: best validation AUC 87.351
+  triplet_adv seed 0, gallery [2, 14, 26, 50, 62]: best validation AUC 99.987
+  triplet_adv seed 0, gallery [2, 14, 26, 50]: best validation AUC 99.484
+  triplet_adv seed 1, gallery [2, 14, 26, 50, 62]: best validation AUC 92.268
+  triplet_adv seed 1, gallery [2, 14, 26, 50, 62]: best validation AUC 99.967
+  triplet_adv seed 1, gallery [2, 14, 26, 50]: best validation AUC 99.605
+  triplet_adv seed 2, gallery [2, 14, 26, 50, 62]: best validation AUC 87.343
+  triplet_adv seed 2, gallery [2, 14, 26, 50, 62]: best validation AUC 99.979
+  triplet_adv seed 2, gallery [2, 14, 26, 50]: best validation AUC 99.410
+  simclr seed 0, gallery [2, 14, 26, 50, 62]: best validation AUC 73.634
+  simclr seed 0, gallery [2, 14, 26, 50, 62]: best validation AUC 99.784
+  simclr seed 0, gallery [2, 14, 26, 50]: best validation AUC 96.448
+  simclr seed 1, gallery [2, 14, 26, 50, 62]: best validation AUC 79.994
+  simclr seed 1, gallery [2, 14, 26, 50, 62]: best validation AUC 99.632
+  simclr seed 1, gallery [2, 14, 26, 50]: best validation AUC 98.513
+  simclr seed 2, gallery [2, 14, 26, 50, 62]: best validation AUC 79.656
+  simclr seed 2, gallery [2, 14, 26, 50, 62]: best validation AUC 99.747
+  simclr seed 2, gallery [2, 14, 26, 50]: best validation AUC 96.744
+
+=== P5 — TEST (%), mean of 3 seeds (every seed is kept in ALLP and judged in P10) ===
+                                                                                                acc     AUC     GAR     FAR  worst_pair_FAR  pairs_accepted
+family                                         scenario                  operating_point                                                                   
+P5a triplet (mean of 3 seeds)                  S1 same recording         1 % val FAR         98.772  99.900  99.649   0.201          16.667          11.000
+                                                                         0.1 % val FAR       98.772  99.900  96.842   0.026           2.299           3.333
+                                                                         baseline's val GAR  98.772  99.900  99.719   1.081          19.444          37.333
+                                               S2 new recording          1 % val FAR         96.561  99.890  99.789   3.740          22.335         115.333
+                                                                         0.1 % val FAR       96.561  99.890  89.263   0.035           2.289           4.667
+                                                                         baseline's val GAR  96.561  99.890  99.825   5.780          29.661         145.333
+                                               S3 never-enrolled 8-56 ft 1 % val FAR         95.710  99.643  98.101   1.271          26.130          35.000
+                                                                         0.1 % val FAR       95.710  99.643  90.858   0.150           9.122           6.667
+                                                                         baseline's val GAR  95.710  99.643  98.031   1.467          30.575          37.667
+                                               S3b 62 ft (exploratory)   1 % val FAR         22.963  65.132  22.593   5.136         100.000          28.667
+                                                                         0.1 % val FAR       22.963  65.132   0.000   0.000           0.000           0.000
+                                                                         baseline's val GAR  22.963  65.132  28.889   7.951         100.000          39.333
+P5b triplet + adversarial (mean of 3 seeds)    S1 same recording         1 % val FAR         98.421  99.922  99.684   0.437          18.333          23.333
+                                                                         0.1 % val FAR       98.421  99.922  95.263   0.026           2.299           3.000
+                                                                         baseline's val GAR  98.421  99.922  99.789   1.172          21.667          44.667
+                                               S2 new recording          1 % val FAR         96.561  99.885  99.614   3.396          23.333         109.000
+                                                                         0.1 % val FAR       96.561  99.885  90.632   0.047           3.409           5.667
+                                                                         baseline's val GAR  96.561  99.885  99.860   5.242          26.262         139.667
+                                               S3 never-enrolled 8-56 ft 1 % val FAR         95.640  99.709  97.820   1.181          21.571          35.667
+                                                                         0.1 % val FAR       95.640  99.709  94.937   0.206          10.345           8.000
+                                                                         baseline's val GAR  95.640  99.709  97.117   0.619          16.092          21.333
+                                               S3b 62 ft (exploratory)   1 % val FAR         25.556  67.169  24.815   4.741         100.000          26.333
+                                                                         0.1 % val FAR       25.556  67.169   0.000   0.000           0.000           0.000
+                                                                         baseline's val GAR  25.556  67.169  31.111   6.790         100.000          35.667
+P5c unsupervised contrastive (mean of 3 seeds) S1 same recording         1 % val FAR         99.368  99.949  99.860   0.718          18.684          23.667
+                                                                         0.1 % val FAR       99.368  99.949  99.509   0.089           9.483           5.333
+                                                                         baseline's val GAR  99.368  99.949  99.263   0.529          11.540          17.667
+                                               S2 new recording          1 % val FAR         96.000  99.916  99.544   3.717          23.503         124.667
+                                                                         0.1 % val FAR       96.000  99.916  89.088   0.101           5.153           9.333
+                                                                         baseline's val GAR  96.000  99.916  99.719   5.191          26.632         131.000
+                                               S3 never-enrolled 8-56 ft 1 % val FAR         92.686  99.377  93.179   0.614          16.667          24.667
+                                                                         0.1 % val FAR       92.686  99.377  84.459   0.159           7.854           7.333
+                                                                         baseline's val GAR  92.686  99.377  96.976   4.998          70.383          79.333
+                                               S3b 62 ft (exploratory)   1 % val FAR         16.296  59.146  14.815   5.284          88.889          30.000
+                                                                         0.1 % val FAR       16.296  59.146   9.630   4.321          88.889          24.667
+                                                                         baseline's val GAR  16.296  59.146  28.148  14.444         100.000          66.000
+
+=== P5 vs BASELINE at the SAME validation GAR ===
+                                              GAR                                                                                                                                              FAR                                                                                                                                   worst_pair_FAR                                                                                                                                   pairs_accepted                                                                                                                                              acc                                                                                                                                              AUC                                                                                                                         
+method                    B0 baseline LDA (A1/A2) P5a triplet (mean of 3 seeds) P5b triplet + adversarial (mean of 3 seeds) P5c unsupervised contrastive (mean of 3 seeds) B0 baseline LDA (A1/A2) P5a triplet (mean of 3 seeds) P5b triplet + adversarial (mean of 3 seeds) P5c unsupervised contrastive (mean of 3 seeds) B0 baseline LDA (A1/A2) P5a triplet (mean of 3 seeds) P5b triplet + adversarial (mean of 3 seeds) P5c unsupervised contrastive (mean of 3 seeds) B0 baseline LDA (A1/A2) P5a triplet (mean of 3 seeds) P5b triplet + adversarial (mean of 3 seeds) P5c unsupervised contrastive (mean of 3 seeds) B0 baseline LDA (A1/A2) P5a triplet (mean of 3 seeds) P5b triplet + adversarial (mean of 3 seeds) P5c unsupervised contrastive (mean of 3 seeds) B0 baseline LDA (A1/A2) P5a triplet (mean of 3 seeds) P5b triplet + adversarial (mean of 3 seeds) P5c unsupervised contrastive (mean of 3 seeds)
+scenario                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       
+S1 same recording                          99.789                        99.719                                      99.789                                         99.263                   0.014                         1.081                                       1.172                                          0.529                   3.448                        19.444                                      21.667                                         11.540                     1.0                        37.333                                      44.667                                         17.667                  99.789                        98.772                                      98.421                                         99.368                  99.874                        99.900                                      99.922                                         99.949
+S2 new recording                           95.579                        99.825                                      99.860                                         99.719                   0.021                         5.780                                       5.242                                          5.191                   1.724                        29.661                                      26.262                                         26.632                     3.0                       145.333                                     139.667                                        131.000                  98.421                        96.561                                      96.561                                         96.000                  99.909                        99.890                                      99.885                                         99.916
+S3 never-enrolled 8-56 ft                  97.890                        98.031                                      97.117                                         96.976                   0.506                         1.467                                       0.619                                          4.998                  24.138                        30.575                                      16.092                                         70.383                    17.0                        37.667                                      21.333                                         79.333                  97.257                        95.710                                      95.640                                         92.686                  99.770                        99.643                                      99.709                                         99.377
+S3b 62 ft (exploratory)                    54.444                        28.889                                      31.111                                         28.148                   2.593                         7.951                                       6.790                                         14.444                 100.000                       100.000                                     100.000                                        100.000                    17.0                        39.333                                      35.667                                         66.000                  55.556                        22.963                                      25.556                                         16.296                  85.156                        65.132                                      67.169                                         59.146
+note: cross-distance SUPERVISED contrastive learning (X1/X2) and physics-inspired noise / multipath augmentation (L2/L6/L7) were already run in the paper notebook under the same protocol and are not repeated here.

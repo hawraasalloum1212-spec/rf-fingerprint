@@ -1,0 +1,53 @@
+E29 paper split done
+E29 confirmation split done
+
+=== E29 (a). Each radio's smallest trait set that eliminates every competitor (KAPPA = 3 sd at every enrollment distance) ===
+                 split                                                                   radio  n_traits                                                        traits not_eliminated_by_any_single_trait
+0          paper split                                                                 3123D52    3.0000                          cfo_cp_khz, iq_ratio_re, iq_ratio_im                                   
+1          paper split                                                                 3123D54    4.0000             cfo_cp_khz, lo_leak_im, iq_ratio_re, iq_ratio_abs                                   
+2          paper split                                                                 3123D58    4.0000               cfo_cp_khz, lo_leak_re, lo_leak_im, iq_ratio_im                            3123D79
+3          paper split                                                                 3123D64    2.0000                                      cfo_fine_khz, lo_leak_im                                   
+4          paper split                                                                 3123D65    5.0000  cfo_cp_khz, lo_leak_re, lo_leak_im, iq_ratio_re, iq_ratio_im                                   
+5          paper split                                                                 3123D70    1.0000                                                  cfo_fine_khz                                   
+6          paper split                                                                 3123D76    3.0000                          cfo_cp_khz, iq_ratio_re, iq_ratio_im                                   
+7          paper split                                                                 3123D78    2.0000                                       cfo_cp_khz, iq_ratio_re                                   
+8          paper split                                                                 3123D79    4.0000            cfo_fine_khz, cfo_cp_khz, iq_ratio_re, iq_ratio_im                   3123D58, 3123D80
+9          paper split                                                                 3123D7B    3.0000                         lo_leak_im, iq_ratio_re, iq_ratio_abs                                   
+10         paper split                                                                 3123D7D    4.0000              cfo_cp_khz, lo_leak_im, iq_ratio_re, iq_ratio_im                                   
+11         paper split                                                                 3123D7E    1.0000                                                  cfo_fine_khz                                   
+12         paper split                                                                 3123D80    3.0000                       cfo_fine_khz, iq_ratio_re, iq_ratio_abs                            3123D79
+13         paper split                                                                 3123D89    4.0000              lo_leak_re, lo_leak_im, iq_ratio_re, iq_ratio_im                                   
+14         paper split                                                                 3123EFE    3.0000                          cfo_cp_khz, iq_ratio_re, iq_ratio_im                                   
+15         paper split                                                                 3124E4A    1.0000                                                    lo_leak_im                                   
+16         paper split                          MEAN (per-radio sets (competitor elimination))    2.9375                                                                                                 
+17         paper split  MEAN (per-radio sets, all traits where a competitor is not eliminated)    4.1250                                                                                                 
+18  confirmation split                                                                 3123D52    2.0000                                      iq_ratio_re, iq_ratio_im                            3123D76
+19  confirmation split                                                                 3123D54    3.0000                           cfo_cp_khz, lo_leak_im, iq_ratio_re                            3123D7B
+20  confirmation split                                                                 3123D58    4.0000               cfo_cp_khz, lo_leak_re, lo_leak_im, iq_ratio_im                   3123D78, 3123D79
+21  confirmation split                                                                 3123D64    2.0000                                        cfo_cp_khz, lo_leak_im                                   
+22  confirmation split                                                                 3123D65    4.0000              cfo_cp_khz, lo_leak_re, iq_ratio_re, iq_ratio_im                            3123D7B
+23  confirmation split                                                                 3123D70    1.0000                                                  cfo_fine_khz                                   
+24  confirmation split                                                                 3123D76    2.0000                                      iq_ratio_re, iq_ratio_im                            3123D52
+25  confirmation split                                                                 3123D78    2.0000                                       cfo_cp_khz, iq_ratio_re                            3123D58
+26  confirmation split                                                                 3123D79    4.0000            cfo_fine_khz, cfo_cp_khz, iq_ratio_re, iq_ratio_im                   3123D58, 3123D80
+27  confirmation split                                                                 3123D7B    2.0000                                       cfo_cp_khz, iq_ratio_re                   3123D54, 3123D65
+28  confirmation split                                                                 3123D7D    3.0000                          cfo_cp_khz, iq_ratio_re, iq_ratio_im                            3123D89
+29  confirmation split                                                                 3123D7E    1.0000                                                  cfo_fine_khz                                   
+30  confirmation split                                                                 3123D80    4.0000            cfo_fine_khz, lo_leak_im, iq_ratio_re, iq_ratio_im                            3123D79
+31  confirmation split                                                                 3123D89    3.0000                          lo_leak_re, iq_ratio_re, iq_ratio_im                            3123D7D
+32  confirmation split                                                                 3123EFE    3.0000                          cfo_cp_khz, iq_ratio_re, iq_ratio_im                                   
+33  confirmation split                                                                 3124E4A    1.0000                                                    lo_leak_im                                   
+34  confirmation split                          MEAN (per-radio sets (competitor elimination))    2.5625                                                                                                 
+35  confirmation split  MEAN (per-radio sets, all traits where a competitor is not eliminated)    7.3750                                                                                                 
+
+=== E29 (b). Authentication at the never-enrolled distances, 16 registered radios (insiders), 256 frames (%) ===
+                split                                                          variant    GAR  insider_FAR  worst_pair
+0         paper split                               all traits (k = 0, same estimator)  90.30         0.06        3.45
+1         paper split                                 final system (all traits, k = 3)  88.61         0.06        3.45
+2         paper split                          per-radio sets (competitor elimination)  77.43         0.38       17.24
+3         paper split  per-radio sets, all traits where a competitor is not eliminated  77.64         0.32       17.24
+4  confirmation split                               all traits (k = 0, same estimator)  85.02         0.21       20.69
+5  confirmation split                                 final system (all traits, k = 3)  85.86         0.21       17.24
+6  confirmation split                          per-radio sets (competitor elimination)  67.09         0.44       50.00
+7  confirmation split  per-radio sets, all traits where a competitor is not eliminated  72.78         0.04       10.00
+PASS (fewer traits per radio with a worst pair no worse than all traits, both splits): False

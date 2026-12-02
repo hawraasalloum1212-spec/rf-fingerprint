@@ -1,0 +1,24 @@
+E27 paper split done
+E27 confirmation split done
+
+=== E27. Distance error (ft) of radios never trained on, never-enrolled distances, development data (mean over folds) ===
+                                                                MAE_ft  baseline_MAE_ft
+split              tested     features                                                 
+paper split        new radios SNR only                            4.56            14.54
+                              drift coordinates                  11.29            14.54
+                              drift coordinates + SNR             4.69            14.54
+                              relative drift coordinates         10.57            14.54
+                              relative drift coordinates + SNR    4.61            14.54
+                   strangers  SNR only                            4.66            14.51
+                              drift coordinates                  11.22            14.51
+                              drift coordinates + SNR             4.74            14.51
+confirmation split new radios SNR only                            6.81            15.01
+                              drift coordinates                  13.22            15.01
+                              drift coordinates + SNR             7.05            15.01
+                              relative drift coordinates         12.52            15.01
+                              relative drift coordinates + SNR    6.81            15.01
+                   strangers  SNR only                            6.81            15.00
+                              drift coordinates                  13.08            15.00
+                              drift coordinates + SNR             6.94            15.00
+baseline_MAE_ft = always guessing the average training distance
+PASS (drift coordinates add distance information beyond SNR for new radios, both splits): False

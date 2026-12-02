@@ -1,0 +1,20 @@
+E30 paper split done
+E30 confirmation split done
+
+=== E30. Share of claims already REJECTED (with certainty) after each stage, cumulative (%), mean over folds ===
+stage                                         1 CFO (cyclic prefix)  2 + CFO (pilots)  3 + LO leakage  4 + IQ imbalance
+split              group                                                                                               
+paper split        GAR known radios                             0.2               0.2             1.1               4.6
+                   GAR new radios                               0.2               0.2             0.9               7.2
+                   stranger -> any radio                       31.1              39.0            71.5              95.3
+                   stranger -> closest radio                   17.1              20.6            45.5              64.7
+                   look-alike -> new radio                     12.9              15.1            35.1              58.0
+confirmation split GAR known radios                             0.5               0.6             2.6               8.3
+                   GAR new radios                               0.5               0.7             2.9              11.4
+                   stranger -> any radio                       37.1              49.2            79.2              97.9
+                   stranger -> closest radio                   18.3              20.8            59.2              80.8
+                   look-alike -> new radio                     14.2              17.0            47.8              76.8
+decisions changed by early rejection (must be 0): 0
+PASS (no decision changed, most stranger claims rejected before the IQ-imbalance stage, both splits): True
+security note: if the stage of rejection is observable (timing), an attacker learns which trait failed first;
+a deployment should answer only after a fixed time, as in the face-recognition stopping-point results.

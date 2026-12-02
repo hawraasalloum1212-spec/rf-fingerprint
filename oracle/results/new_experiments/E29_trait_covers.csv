@@ -1,0 +1,37 @@
+split,radio,n_traits,traits,not_eliminated_by_any_single_trait
+paper split,3123D52,3.0,"cfo_cp_khz, iq_ratio_re, iq_ratio_im",
+paper split,3123D54,4.0,"cfo_cp_khz, lo_leak_im, iq_ratio_re, iq_ratio_abs",
+paper split,3123D58,4.0,"cfo_cp_khz, lo_leak_re, lo_leak_im, iq_ratio_im",3123D79
+paper split,3123D64,2.0,"cfo_fine_khz, lo_leak_im",
+paper split,3123D65,5.0,"cfo_cp_khz, lo_leak_re, lo_leak_im, iq_ratio_re, iq_ratio_im",
+paper split,3123D70,1.0,cfo_fine_khz,
+paper split,3123D76,3.0,"cfo_cp_khz, iq_ratio_re, iq_ratio_im",
+paper split,3123D78,2.0,"cfo_cp_khz, iq_ratio_re",
+paper split,3123D79,4.0,"cfo_fine_khz, cfo_cp_khz, iq_ratio_re, iq_ratio_im","3123D58, 3123D80"
+paper split,3123D7B,3.0,"lo_leak_im, iq_ratio_re, iq_ratio_abs",
+paper split,3123D7D,4.0,"cfo_cp_khz, lo_leak_im, iq_ratio_re, iq_ratio_im",
+paper split,3123D7E,1.0,cfo_fine_khz,
+paper split,3123D80,3.0,"cfo_fine_khz, iq_ratio_re, iq_ratio_abs",3123D79
+paper split,3123D89,4.0,"lo_leak_re, lo_leak_im, iq_ratio_re, iq_ratio_im",
+paper split,3123EFE,3.0,"cfo_cp_khz, iq_ratio_re, iq_ratio_im",
+paper split,3124E4A,1.0,lo_leak_im,
+paper split,MEAN (per-radio sets (competitor elimination)),2.9375,,
+paper split,"MEAN (per-radio sets, all traits where a competitor is not eliminated)",4.125,,
+confirmation split,3123D52,2.0,"iq_ratio_re, iq_ratio_im",3123D76
+confirmation split,3123D54,3.0,"cfo_cp_khz, lo_leak_im, iq_ratio_re",3123D7B
+confirmation split,3123D58,4.0,"cfo_cp_khz, lo_leak_re, lo_leak_im, iq_ratio_im","3123D78, 3123D79"
+confirmation split,3123D64,2.0,"cfo_cp_khz, lo_leak_im",
+confirmation split,3123D65,4.0,"cfo_cp_khz, lo_leak_re, iq_ratio_re, iq_ratio_im",3123D7B
+confirmation split,3123D70,1.0,cfo_fine_khz,
+confirmation split,3123D76,2.0,"iq_ratio_re, iq_ratio_im",3123D52
+confirmation split,3123D78,2.0,"cfo_cp_khz, iq_ratio_re",3123D58
+confirmation split,3123D79,4.0,"cfo_fine_khz, cfo_cp_khz, iq_ratio_re, iq_ratio_im","3123D58, 3123D80"
+confirmation split,3123D7B,2.0,"cfo_cp_khz, iq_ratio_re","3123D54, 3123D65"
+confirmation split,3123D7D,3.0,"cfo_cp_khz, iq_ratio_re, iq_ratio_im",3123D89
+confirmation split,3123D7E,1.0,cfo_fine_khz,
+confirmation split,3123D80,4.0,"cfo_fine_khz, lo_leak_im, iq_ratio_re, iq_ratio_im",3123D79
+confirmation split,3123D89,3.0,"lo_leak_re, iq_ratio_re, iq_ratio_im",3123D7D
+confirmation split,3123EFE,3.0,"cfo_cp_khz, iq_ratio_re, iq_ratio_im",
+confirmation split,3124E4A,1.0,lo_leak_im,
+confirmation split,MEAN (per-radio sets (competitor elimination)),2.5625,,
+confirmation split,"MEAN (per-radio sets, all traits where a competitor is not eliminated)",7.375,,

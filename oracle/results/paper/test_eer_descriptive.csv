@@ -1,0 +1,5 @@
+scenario,test_EER_descriptive,decisions_per_pair
+S1 same recording (paper's setting),0.11228070175438032,60
+"S2 new recording, enrolled place",0.5192982456140305,60
+S3 never-enrolled distance,1.082981715893111,30
+"S3b 62 ft, never enrolled",22.77777777777778,6

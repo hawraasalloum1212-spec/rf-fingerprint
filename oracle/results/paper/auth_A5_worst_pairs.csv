@@ -1,0 +1,641 @@
+test,fold,rule,attacker,rate,attempts,pair
+"S2 new recording, 8-56 ft",0,A3 original,registered attacker,3.3333333333333335,60,3123D79 as 3123D58
+"S2 new recording, 8-56 ft",0,A3 original,stranger attacker,33.33333333333333,60,3123D80 as 3123D79
+"S2 new recording, 8-56 ft",0,A3c,registered attacker,15.0,60,3123D79 as 3123D58
+"S2 new recording, 8-56 ft",0,A3c,stranger attacker,10.0,60,3123D54 as 3123EFE
+"S2 new recording, 8-56 ft",0,A3c-BM,registered attacker,1.7241379310344827,58,3124E4A as 3123D89
+"S2 new recording, 8-56 ft",0,A3c-BM,stranger attacker,10.0,60,3123D54 as 3123EFE
+"S2 new recording, 8-56 ft",0,J1 joint,registered attacker,6.666666666666667,60,3123D52 as 3123D76
+"S2 new recording, 8-56 ft",0,J1 joint,stranger attacker,10.0,60,3123D54 as 3123EFE
+"S2 new recording, 8-56 ft",0,J2 joint + best match,registered attacker,1.7241379310344827,58,3124E4A as 3123D89
+"S2 new recording, 8-56 ft",0,J2 joint + best match,stranger attacker,10.0,60,3123D54 as 3123EFE
+"S2 new recording, 8-56 ft",1,A3 original,registered attacker,8.333333333333332,60,3123D54 as 3123D80
+"S2 new recording, 8-56 ft",1,A3 original,stranger attacker,25.0,60,3123D7D as 3123D89
+"S2 new recording, 8-56 ft",1,A3c,registered attacker,16.666666666666664,60,3123D79 as 3123D58
+"S2 new recording, 8-56 ft",1,A3c,stranger attacker,26.666666666666668,60,3123D7D as 3123D76
+"S2 new recording, 8-56 ft",1,A3c-BM,registered attacker,8.333333333333332,60,3123D54 as 3123D80
+"S2 new recording, 8-56 ft",1,A3c-BM,stranger attacker,21.666666666666668,60,3123D7D as 3123D76
+"S2 new recording, 8-56 ft",1,J1 joint,registered attacker,10.0,60,3123D54 as 3123D80
+"S2 new recording, 8-56 ft",1,J1 joint,stranger attacker,23.333333333333332,60,3123D7D as 3123D76
+"S2 new recording, 8-56 ft",1,J2 joint + best match,registered attacker,8.333333333333332,60,3123D54 as 3123D80
+"S2 new recording, 8-56 ft",1,J2 joint + best match,stranger attacker,21.666666666666668,60,3123D7D as 3123D76
+"S2 new recording, 8-56 ft",2,A3 original,registered attacker,6.666666666666667,60,3123D54 as 3123D80
+"S2 new recording, 8-56 ft",2,A3 original,stranger attacker,0.0,58,none accepted
+"S2 new recording, 8-56 ft",2,A3c,registered attacker,13.333333333333334,60,3123D76 as 3123D7D
+"S2 new recording, 8-56 ft",2,A3c,stranger attacker,1.7241379310344827,58,3123D65 as 3123D52
+"S2 new recording, 8-56 ft",2,A3c-BM,registered attacker,8.333333333333332,60,3123D54 as 3123D80
+"S2 new recording, 8-56 ft",2,A3c-BM,stranger attacker,1.7241379310344827,58,3123D65 as 3123D89
+"S2 new recording, 8-56 ft",2,J1 joint,registered attacker,10.0,60,3123D52 as 3123D76
+"S2 new recording, 8-56 ft",2,J1 joint,stranger attacker,1.7241379310344827,58,3123D65 as 3123D7D
+"S2 new recording, 8-56 ft",2,J2 joint + best match,registered attacker,8.333333333333332,60,3123D54 as 3123D80
+"S2 new recording, 8-56 ft",2,J2 joint + best match,stranger attacker,1.7241379310344827,58,3123D65 as 3123D89
+"S2 new recording, 8-56 ft",3,A3 original,registered attacker,5.0,60,3123D54 as 3123D80
+"S2 new recording, 8-56 ft",3,A3 original,stranger attacker,35.0,60,3123D79 as 3123D58
+"S2 new recording, 8-56 ft",3,A3c,registered attacker,16.666666666666664,60,3123D76 as 3123D7D
+"S2 new recording, 8-56 ft",3,A3c,stranger attacker,60.0,60,3123D79 as 3123D58
+"S2 new recording, 8-56 ft",3,A3c-BM,registered attacker,6.666666666666667,60,3123D54 as 3123D80
+"S2 new recording, 8-56 ft",3,A3c-BM,stranger attacker,46.666666666666664,60,3123D79 as 3123D58
+"S2 new recording, 8-56 ft",3,J1 joint,registered attacker,10.0,60,3123D54 as 3123D80
+"S2 new recording, 8-56 ft",3,J1 joint,stranger attacker,51.66666666666667,60,3123D79 as 3123D58
+"S2 new recording, 8-56 ft",3,J2 joint + best match,registered attacker,6.666666666666667,60,3123D54 as 3123D80
+"S2 new recording, 8-56 ft",3,J2 joint + best match,stranger attacker,46.666666666666664,60,3123D79 as 3123D58
+"S2 new recording, 8-56 ft",4,A3 original,registered attacker,6.666666666666667,60,3123D54 as 3123D80
+"S2 new recording, 8-56 ft",4,A3 original,stranger attacker,6.666666666666667,60,3123D52 as 3123D76
+"S2 new recording, 8-56 ft",4,A3c,registered attacker,28.333333333333332,60,3123D7D as 3123D76
+"S2 new recording, 8-56 ft",4,A3c,stranger attacker,10.0,60,3123D52 as 3123D64
+"S2 new recording, 8-56 ft",4,A3c-BM,registered attacker,8.333333333333332,60,3123D54 as 3123D80
+"S2 new recording, 8-56 ft",4,A3c-BM,stranger attacker,8.333333333333332,60,3123D52 as 3123D76
+"S2 new recording, 8-56 ft",4,J1 joint,registered attacker,0.0,60,none accepted
+"S2 new recording, 8-56 ft",4,J1 joint,stranger attacker,0.0,60,none accepted
+"S2 new recording, 8-56 ft",4,J2 joint + best match,registered attacker,0.0,60,none accepted
+"S2 new recording, 8-56 ft",4,J2 joint + best match,stranger attacker,0.0,60,none accepted
+"S2 new recording, 8-56 ft",5,A3 original,registered attacker,6.666666666666667,60,3123D54 as 3123D80
+"S2 new recording, 8-56 ft",5,A3 original,stranger attacker,40.0,60,3123D89 as 3123D7D
+"S2 new recording, 8-56 ft",5,A3c,registered attacker,21.666666666666668,60,3123D80 as 3123D78
+"S2 new recording, 8-56 ft",5,A3c,stranger attacker,35.59322033898305,59,3123D58 as 3123D79
+"S2 new recording, 8-56 ft",5,A3c-BM,registered attacker,8.333333333333332,60,3123D54 as 3123D80
+"S2 new recording, 8-56 ft",5,A3c-BM,stranger attacker,23.728813559322035,59,3123D58 as 3123D79
+"S2 new recording, 8-56 ft",5,J1 joint,registered attacker,0.0,60,none accepted
+"S2 new recording, 8-56 ft",5,J1 joint,stranger attacker,11.864406779661017,59,3123D58 as 3123D79
+"S2 new recording, 8-56 ft",5,J2 joint + best match,registered attacker,0.0,60,none accepted
+"S2 new recording, 8-56 ft",5,J2 joint + best match,stranger attacker,11.864406779661017,59,3123D58 as 3123D79
+"S2 new recording, 8-56 ft",6,A3 original,registered attacker,6.666666666666667,60,3123D54 as 3123D7B
+"S2 new recording, 8-56 ft",6,A3 original,stranger attacker,18.333333333333332,60,3123D76 as 3123D52
+"S2 new recording, 8-56 ft",6,A3c,registered attacker,11.864406779661017,59,3123D58 as 3123D79
+"S2 new recording, 8-56 ft",6,A3c,stranger attacker,31.666666666666664,60,3123D76 as 3123D89
+"S2 new recording, 8-56 ft",6,A3c-BM,registered attacker,1.694915254237288,59,3123D58 as 3123D79
+"S2 new recording, 8-56 ft",6,A3c-BM,stranger attacker,28.333333333333332,60,3123D76 as 3123D89
+"S2 new recording, 8-56 ft",6,J1 joint,registered attacker,6.779661016949152,59,3123D58 as 3123D79
+"S2 new recording, 8-56 ft",6,J1 joint,stranger attacker,31.666666666666664,60,3123D76 as 3123D89
+"S2 new recording, 8-56 ft",6,J2 joint + best match,registered attacker,1.694915254237288,59,3123D58 as 3123D79
+"S2 new recording, 8-56 ft",6,J2 joint + best match,stranger attacker,28.333333333333332,60,3123D76 as 3123D89
+"S2 new recording, 8-56 ft",7,A3 original,registered attacker,5.084745762711865,59,3123D58 as 3123D79
+"S2 new recording, 8-56 ft",7,A3 original,stranger attacker,8.771929824561402,57,3123D64 as 3123D89
+"S2 new recording, 8-56 ft",7,A3c,registered attacker,13.333333333333334,60,3123D76 as 3123D89
+"S2 new recording, 8-56 ft",7,A3c,stranger attacker,17.24137931034483,58,3124E4A as 3123D7B
+"S2 new recording, 8-56 ft",7,A3c-BM,registered attacker,3.389830508474576,59,3123D58 as 3123D79
+"S2 new recording, 8-56 ft",7,A3c-BM,stranger attacker,17.24137931034483,58,3124E4A as 3123D7B
+"S2 new recording, 8-56 ft",7,J1 joint,registered attacker,5.084745762711865,59,3123D58 as 3123D79
+"S2 new recording, 8-56 ft",7,J1 joint,stranger attacker,12.068965517241379,58,3124E4A as 3123D7B
+"S2 new recording, 8-56 ft",7,J2 joint + best match,registered attacker,3.389830508474576,59,3123D58 as 3123D79
+"S2 new recording, 8-56 ft",7,J2 joint + best match,stranger attacker,12.068965517241379,58,3124E4A as 3123D7B
+"S3 never enrolled, 8 ft",0,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",0,A3 original,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",0,A3c,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",0,A3c,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",0,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",0,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",0,J1 joint,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",0,J1 joint,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",0,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",0,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",1,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",1,A3 original,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",1,A3c,registered attacker,16.666666666666664,6,3123D79 as 3123D58
+"S3 never enrolled, 8 ft",1,A3c,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",1,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",1,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",1,J1 joint,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",1,J1 joint,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",1,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",1,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",2,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",2,A3 original,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",2,A3c,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",2,A3c,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",2,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",2,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",2,J1 joint,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",2,J1 joint,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",2,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",2,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",3,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",3,A3 original,stranger attacker,100.0,6,3123D79 as 3123D58
+"S3 never enrolled, 8 ft",3,A3c,registered attacker,16.666666666666664,6,3123D89 as 3123D7D
+"S3 never enrolled, 8 ft",3,A3c,stranger attacker,100.0,6,3123D79 as 3123D58
+"S3 never enrolled, 8 ft",3,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",3,A3c-BM,stranger attacker,100.0,6,3123D79 as 3123D58
+"S3 never enrolled, 8 ft",3,J1 joint,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",3,J1 joint,stranger attacker,100.0,6,3123D79 as 3123D58
+"S3 never enrolled, 8 ft",3,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",3,J2 joint + best match,stranger attacker,100.0,6,3123D79 as 3123D58
+"S3 never enrolled, 8 ft",4,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",4,A3 original,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",4,A3c,registered attacker,66.66666666666666,6,3123D78 as 3123EFE
+"S3 never enrolled, 8 ft",4,A3c,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",4,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",4,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",4,J1 joint,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",4,J1 joint,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",4,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",4,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",5,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",5,A3 original,stranger attacker,100.0,6,3123D89 as 3123D7D
+"S3 never enrolled, 8 ft",5,A3c,registered attacker,83.33333333333334,6,3123D78 as 3123EFE
+"S3 never enrolled, 8 ft",5,A3c,stranger attacker,100.0,6,3123D58 as 3123D79
+"S3 never enrolled, 8 ft",5,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",5,A3c-BM,stranger attacker,100.0,6,3123D89 as 3123D7D
+"S3 never enrolled, 8 ft",5,J1 joint,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",5,J1 joint,stranger attacker,100.0,6,3123D89 as 3123D7D
+"S3 never enrolled, 8 ft",5,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",5,J2 joint + best match,stranger attacker,100.0,6,3123D89 as 3123D7D
+"S3 never enrolled, 8 ft",6,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",6,A3 original,stranger attacker,66.66666666666666,6,3123D76 as 3123D52
+"S3 never enrolled, 8 ft",6,A3c,registered attacker,16.666666666666664,6,3123D79 as 3123D58
+"S3 never enrolled, 8 ft",6,A3c,stranger attacker,100.0,6,3123D76 as 3123D7D
+"S3 never enrolled, 8 ft",6,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",6,A3c-BM,stranger attacker,100.0,6,3123D76 as 3123D7D
+"S3 never enrolled, 8 ft",6,J1 joint,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",6,J1 joint,stranger attacker,100.0,6,3123D76 as 3123D7D
+"S3 never enrolled, 8 ft",6,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",6,J2 joint + best match,stranger attacker,100.0,6,3123D76 as 3123D7D
+"S3 never enrolled, 8 ft",7,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",7,A3 original,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",7,A3c,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",7,A3c,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",7,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",7,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",7,J1 joint,registered attacker,16.666666666666664,6,3123D89 as 3123D7D
+"S3 never enrolled, 8 ft",7,J1 joint,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",7,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 8 ft",7,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",0,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",0,A3 original,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",0,A3c,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",0,A3c,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",0,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",0,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",0,J1 joint,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",0,J1 joint,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",0,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",0,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",1,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",1,A3 original,stranger attacker,33.33333333333333,6,3123D7D as 3123D89
+"S3 never enrolled, 20 ft",1,A3c,registered attacker,33.33333333333333,6,3123D58 as 3123D79
+"S3 never enrolled, 20 ft",1,A3c,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",1,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",1,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",1,J1 joint,registered attacker,33.33333333333333,6,3123D58 as 3123D79
+"S3 never enrolled, 20 ft",1,J1 joint,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",1,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",1,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",2,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",2,A3 original,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",2,A3c,registered attacker,16.666666666666664,6,3123D7D as 3123D89
+"S3 never enrolled, 20 ft",2,A3c,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",2,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",2,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",2,J1 joint,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",2,J1 joint,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",2,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",2,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",3,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",3,A3 original,stranger attacker,100.0,6,3123D79 as 3123D58
+"S3 never enrolled, 20 ft",3,A3c,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",3,A3c,stranger attacker,100.0,6,3123D79 as 3123D58
+"S3 never enrolled, 20 ft",3,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",3,A3c-BM,stranger attacker,100.0,6,3123D79 as 3123D58
+"S3 never enrolled, 20 ft",3,J1 joint,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",3,J1 joint,stranger attacker,100.0,6,3123D79 as 3123D58
+"S3 never enrolled, 20 ft",3,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",3,J2 joint + best match,stranger attacker,100.0,6,3123D79 as 3123D58
+"S3 never enrolled, 20 ft",4,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",4,A3 original,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",4,A3c,registered attacker,16.666666666666664,6,3123EFE as 3123D78
+"S3 never enrolled, 20 ft",4,A3c,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",4,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",4,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",4,J1 joint,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",4,J1 joint,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",4,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",4,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",5,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",5,A3 original,stranger attacker,100.0,6,3123D58 as 3123D79
+"S3 never enrolled, 20 ft",5,A3c,registered attacker,33.33333333333333,6,3123D78 as 3123EFE
+"S3 never enrolled, 20 ft",5,A3c,stranger attacker,100.0,6,3123D58 as 3123D79
+"S3 never enrolled, 20 ft",5,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",5,A3c-BM,stranger attacker,100.0,6,3123D58 as 3123D79
+"S3 never enrolled, 20 ft",5,J1 joint,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",5,J1 joint,stranger attacker,100.0,6,3123D89 as 3123D7D
+"S3 never enrolled, 20 ft",5,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",5,J2 joint + best match,stranger attacker,100.0,6,3123D89 as 3123D7D
+"S3 never enrolled, 20 ft",6,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",6,A3 original,stranger attacker,100.0,6,3123D76 as 3123D52
+"S3 never enrolled, 20 ft",6,A3c,registered attacker,16.666666666666664,6,3123D58 as 3123D79
+"S3 never enrolled, 20 ft",6,A3c,stranger attacker,100.0,6,3123D76 as 3123D7D
+"S3 never enrolled, 20 ft",6,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",6,A3c-BM,stranger attacker,83.33333333333334,6,3123D76 as 3123D7D
+"S3 never enrolled, 20 ft",6,J1 joint,registered attacker,16.666666666666664,6,3123D58 as 3123D79
+"S3 never enrolled, 20 ft",6,J1 joint,stranger attacker,100.0,6,3123D76 as 3123D7D
+"S3 never enrolled, 20 ft",6,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",6,J2 joint + best match,stranger attacker,83.33333333333334,6,3123D76 as 3123D7D
+"S3 never enrolled, 20 ft",7,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",7,A3 original,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",7,A3c,registered attacker,16.666666666666664,6,3123D58 as 3123D79
+"S3 never enrolled, 20 ft",7,A3c,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",7,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",7,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",7,J1 joint,registered attacker,16.666666666666664,6,3123D58 as 3123D79
+"S3 never enrolled, 20 ft",7,J1 joint,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",7,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 20 ft",7,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",0,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",0,A3 original,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",0,A3c,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",0,A3c,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",0,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",0,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",0,J1 joint,registered attacker,16.666666666666664,6,3123EFE as 3123D58
+"S3 never enrolled, 32 ft",0,J1 joint,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",0,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",0,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",1,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",1,A3 original,stranger attacker,16.666666666666664,6,3123D7D as 3123D89
+"S3 never enrolled, 32 ft",1,A3c,registered attacker,16.666666666666664,6,3123D58 as 3123D79
+"S3 never enrolled, 32 ft",1,A3c,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",1,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",1,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",1,J1 joint,registered attacker,16.666666666666664,6,3123D58 as 3123D79
+"S3 never enrolled, 32 ft",1,J1 joint,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",1,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",1,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",2,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",2,A3 original,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",2,A3c,registered attacker,16.666666666666664,6,3123D89 as 3123D7D
+"S3 never enrolled, 32 ft",2,A3c,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",2,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",2,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",2,J1 joint,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",2,J1 joint,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",2,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",2,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",3,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",3,A3 original,stranger attacker,100.0,6,3123D79 as 3123D58
+"S3 never enrolled, 32 ft",3,A3c,registered attacker,50.0,6,3123D58 as 3123EFE
+"S3 never enrolled, 32 ft",3,A3c,stranger attacker,100.0,6,3123D79 as 3123D58
+"S3 never enrolled, 32 ft",3,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",3,A3c-BM,stranger attacker,100.0,6,3123D79 as 3123D58
+"S3 never enrolled, 32 ft",3,J1 joint,registered attacker,16.666666666666664,6,3123D58 as 3123EFE
+"S3 never enrolled, 32 ft",3,J1 joint,stranger attacker,100.0,6,3123D79 as 3123D58
+"S3 never enrolled, 32 ft",3,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",3,J2 joint + best match,stranger attacker,100.0,6,3123D79 as 3123D58
+"S3 never enrolled, 32 ft",4,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",4,A3 original,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",4,A3c,registered attacker,33.33333333333333,6,3123D65 as 3123D7D
+"S3 never enrolled, 32 ft",4,A3c,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",4,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",4,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",4,J1 joint,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",4,J1 joint,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",4,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",4,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",5,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",5,A3 original,stranger attacker,50.0,6,3123D58 as 3123D79
+"S3 never enrolled, 32 ft",5,A3c,registered attacker,50.0,6,3123D65 as 3123D7D
+"S3 never enrolled, 32 ft",5,A3c,stranger attacker,100.0,6,3123D58 as 3123D79
+"S3 never enrolled, 32 ft",5,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",5,A3c-BM,stranger attacker,50.0,6,3123D58 as 3123D79
+"S3 never enrolled, 32 ft",5,J1 joint,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",5,J1 joint,stranger attacker,66.66666666666666,6,3123D89 as 3123D7D
+"S3 never enrolled, 32 ft",5,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",5,J2 joint + best match,stranger attacker,66.66666666666666,6,3123D89 as 3123D7D
+"S3 never enrolled, 32 ft",6,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",6,A3 original,stranger attacker,100.0,6,3123D76 as 3123D52
+"S3 never enrolled, 32 ft",6,A3c,registered attacker,50.0,6,3123D58 as 3123EFE
+"S3 never enrolled, 32 ft",6,A3c,stranger attacker,100.0,6,3123D76 as 3123D52
+"S3 never enrolled, 32 ft",6,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",6,A3c-BM,stranger attacker,100.0,6,3123D76 as 3123D52
+"S3 never enrolled, 32 ft",6,J1 joint,registered attacker,33.33333333333333,6,3123D58 as 3123EFE
+"S3 never enrolled, 32 ft",6,J1 joint,stranger attacker,83.33333333333334,6,3123D76 as 3123D52
+"S3 never enrolled, 32 ft",6,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",6,J2 joint + best match,stranger attacker,83.33333333333334,6,3123D76 as 3123D52
+"S3 never enrolled, 32 ft",7,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",7,A3 original,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",7,A3c,registered attacker,50.0,6,3123D58 as 3123EFE
+"S3 never enrolled, 32 ft",7,A3c,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",7,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",7,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",7,J1 joint,registered attacker,50.0,6,3123D58 as 3123EFE
+"S3 never enrolled, 32 ft",7,J1 joint,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",7,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 32 ft",7,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",0,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",0,A3 original,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",0,A3c,registered attacker,16.666666666666664,6,3123D58 as 3123D79
+"S3 never enrolled, 44 ft",0,A3c,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",0,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",0,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",0,J1 joint,registered attacker,16.666666666666664,6,3123D58 as 3123D79
+"S3 never enrolled, 44 ft",0,J1 joint,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",0,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",0,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",1,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",1,A3 original,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",1,A3c,registered attacker,33.33333333333333,6,3123D58 as 3123D79
+"S3 never enrolled, 44 ft",1,A3c,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",1,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",1,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",1,J1 joint,registered attacker,16.666666666666664,6,3123D58 as 3123D79
+"S3 never enrolled, 44 ft",1,J1 joint,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",1,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",1,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",2,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",2,A3 original,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",2,A3c,registered attacker,16.666666666666664,6,3123D89 as 3123D7D
+"S3 never enrolled, 44 ft",2,A3c,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",2,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",2,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",2,J1 joint,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",2,J1 joint,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",2,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",2,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",3,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",3,A3 original,stranger attacker,83.33333333333334,6,3123D79 as 3123D58
+"S3 never enrolled, 44 ft",3,A3c,registered attacker,16.666666666666664,6,3123D89 as 3123D7D
+"S3 never enrolled, 44 ft",3,A3c,stranger attacker,100.0,6,3123D79 as 3123D58
+"S3 never enrolled, 44 ft",3,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",3,A3c-BM,stranger attacker,100.0,6,3123D79 as 3123D58
+"S3 never enrolled, 44 ft",3,J1 joint,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",3,J1 joint,stranger attacker,100.0,6,3123D79 as 3123D58
+"S3 never enrolled, 44 ft",3,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",3,J2 joint + best match,stranger attacker,100.0,6,3123D79 as 3123D58
+"S3 never enrolled, 44 ft",4,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",4,A3 original,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",4,A3c,registered attacker,33.33333333333333,6,3123D7D as 3123D76
+"S3 never enrolled, 44 ft",4,A3c,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",4,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",4,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",4,J1 joint,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",4,J1 joint,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",4,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",4,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",5,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",5,A3 original,stranger attacker,100.0,6,3123D89 as 3123D7D
+"S3 never enrolled, 44 ft",5,A3c,registered attacker,66.66666666666666,6,3123EFE as 3123D78
+"S3 never enrolled, 44 ft",5,A3c,stranger attacker,100.0,6,3123D58 as 3123D79
+"S3 never enrolled, 44 ft",5,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",5,A3c-BM,stranger attacker,100.0,6,3123D58 as 3123D79
+"S3 never enrolled, 44 ft",5,J1 joint,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",5,J1 joint,stranger attacker,100.0,6,3123D89 as 3123D7D
+"S3 never enrolled, 44 ft",5,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",5,J2 joint + best match,stranger attacker,100.0,6,3123D89 as 3123D7D
+"S3 never enrolled, 44 ft",6,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",6,A3 original,stranger attacker,100.0,6,3123D76 as 3123D52
+"S3 never enrolled, 44 ft",6,A3c,registered attacker,33.33333333333333,6,3123D79 as 3123D58
+"S3 never enrolled, 44 ft",6,A3c,stranger attacker,100.0,6,3123D76 as 3123D52
+"S3 never enrolled, 44 ft",6,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",6,A3c-BM,stranger attacker,100.0,6,3123D76 as 3123D52
+"S3 never enrolled, 44 ft",6,J1 joint,registered attacker,16.666666666666664,6,3123D58 as 3123D79
+"S3 never enrolled, 44 ft",6,J1 joint,stranger attacker,66.66666666666666,6,3123D76 as 3123D52
+"S3 never enrolled, 44 ft",6,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",6,J2 joint + best match,stranger attacker,66.66666666666666,6,3123D76 as 3123D52
+"S3 never enrolled, 44 ft",7,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",7,A3 original,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",7,A3c,registered attacker,16.666666666666664,6,3123D58 as 3123D79
+"S3 never enrolled, 44 ft",7,A3c,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",7,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",7,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",7,J1 joint,registered attacker,16.666666666666664,6,3123D58 as 3123D79
+"S3 never enrolled, 44 ft",7,J1 joint,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",7,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 44 ft",7,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 56 ft",0,A3 original,registered attacker,20.0,5,3123D58 as 3123D79
+"S3 never enrolled, 56 ft",0,A3 original,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 56 ft",0,A3c,registered attacker,20.0,5,3123D58 as 3123D79
+"S3 never enrolled, 56 ft",0,A3c,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 56 ft",0,A3c-BM,registered attacker,20.0,5,3123D58 as 3123D79
+"S3 never enrolled, 56 ft",0,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 56 ft",0,J1 joint,registered attacker,20.0,5,3123D58 as 3123D79
+"S3 never enrolled, 56 ft",0,J1 joint,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 56 ft",0,J2 joint + best match,registered attacker,20.0,5,3123D58 as 3123D79
+"S3 never enrolled, 56 ft",0,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 56 ft",1,A3 original,registered attacker,20.0,5,3123D58 as 3123D79
+"S3 never enrolled, 56 ft",1,A3 original,stranger attacker,16.666666666666664,6,3123D7D as 3123D76
+"S3 never enrolled, 56 ft",1,A3c,registered attacker,20.0,5,3123D58 as 3123D79
+"S3 never enrolled, 56 ft",1,A3c,stranger attacker,16.666666666666664,6,3123D7D as 3123D89
+"S3 never enrolled, 56 ft",1,A3c-BM,registered attacker,20.0,5,3123D58 as 3123D79
+"S3 never enrolled, 56 ft",1,A3c-BM,stranger attacker,16.666666666666664,6,3123D7D as 3123D89
+"S3 never enrolled, 56 ft",1,J1 joint,registered attacker,20.0,5,3123D58 as 3123D79
+"S3 never enrolled, 56 ft",1,J1 joint,stranger attacker,16.666666666666664,6,3123D7D as 3123D89
+"S3 never enrolled, 56 ft",1,J2 joint + best match,registered attacker,20.0,5,3123D58 as 3123D79
+"S3 never enrolled, 56 ft",1,J2 joint + best match,stranger attacker,16.666666666666664,6,3123D7D as 3123D89
+"S3 never enrolled, 56 ft",2,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 56 ft",2,A3 original,stranger attacker,0.0,5,none accepted
+"S3 never enrolled, 56 ft",2,A3c,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 56 ft",2,A3c,stranger attacker,0.0,5,none accepted
+"S3 never enrolled, 56 ft",2,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 56 ft",2,A3c-BM,stranger attacker,0.0,5,none accepted
+"S3 never enrolled, 56 ft",2,J1 joint,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 56 ft",2,J1 joint,stranger attacker,0.0,5,none accepted
+"S3 never enrolled, 56 ft",2,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 56 ft",2,J2 joint + best match,stranger attacker,0.0,5,none accepted
+"S3 never enrolled, 56 ft",3,A3 original,registered attacker,33.33333333333333,6,3123D7D as 3123D89
+"S3 never enrolled, 56 ft",3,A3 original,stranger attacker,0.0,5,none accepted
+"S3 never enrolled, 56 ft",3,A3c,registered attacker,100.0,6,3123D7D as 3123D89
+"S3 never enrolled, 56 ft",3,A3c,stranger attacker,0.0,5,none accepted
+"S3 never enrolled, 56 ft",3,A3c-BM,registered attacker,50.0,6,3123D7D as 3123D89
+"S3 never enrolled, 56 ft",3,A3c-BM,stranger attacker,0.0,5,none accepted
+"S3 never enrolled, 56 ft",3,J1 joint,registered attacker,50.0,6,3123D7D as 3123D89
+"S3 never enrolled, 56 ft",3,J1 joint,stranger attacker,0.0,5,none accepted
+"S3 never enrolled, 56 ft",3,J2 joint + best match,registered attacker,50.0,6,3123D7D as 3123D89
+"S3 never enrolled, 56 ft",3,J2 joint + best match,stranger attacker,0.0,5,none accepted
+"S3 never enrolled, 56 ft",4,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 56 ft",4,A3 original,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 56 ft",4,A3c,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 56 ft",4,A3c,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 56 ft",4,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 56 ft",4,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 56 ft",4,J1 joint,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 56 ft",4,J1 joint,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 56 ft",4,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 56 ft",4,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3 never enrolled, 56 ft",5,A3 original,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 56 ft",5,A3 original,stranger attacker,20.0,5,3123D58 as 3123D79
+"S3 never enrolled, 56 ft",5,A3c,registered attacker,16.666666666666664,6,3123D7B as 3123D52
+"S3 never enrolled, 56 ft",5,A3c,stranger attacker,60.0,5,3123D58 as 3123D79
+"S3 never enrolled, 56 ft",5,A3c-BM,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 56 ft",5,A3c-BM,stranger attacker,60.0,5,3123D58 as 3123D79
+"S3 never enrolled, 56 ft",5,J1 joint,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 56 ft",5,J1 joint,stranger attacker,60.0,5,3123D58 as 3123D79
+"S3 never enrolled, 56 ft",5,J2 joint + best match,registered attacker,0.0,6,none accepted
+"S3 never enrolled, 56 ft",5,J2 joint + best match,stranger attacker,60.0,5,3123D58 as 3123D79
+"S3 never enrolled, 56 ft",6,A3 original,registered attacker,50.0,6,3123D7D as 3123D89
+"S3 never enrolled, 56 ft",6,A3 original,stranger attacker,33.33333333333333,6,3123D76 as 3123D52
+"S3 never enrolled, 56 ft",6,A3c,registered attacker,100.0,6,3123D7D as 3123D89
+"S3 never enrolled, 56 ft",6,A3c,stranger attacker,66.66666666666666,6,3123D76 as 3123D52
+"S3 never enrolled, 56 ft",6,A3c-BM,registered attacker,66.66666666666666,6,3123D7D as 3123D89
+"S3 never enrolled, 56 ft",6,A3c-BM,stranger attacker,66.66666666666666,6,3123D76 as 3123D52
+"S3 never enrolled, 56 ft",6,J1 joint,registered attacker,100.0,6,3123D7D as 3123D89
+"S3 never enrolled, 56 ft",6,J1 joint,stranger attacker,16.666666666666664,6,3123D76 as 3123D52
+"S3 never enrolled, 56 ft",6,J2 joint + best match,registered attacker,66.66666666666666,6,3123D7D as 3123D89
+"S3 never enrolled, 56 ft",6,J2 joint + best match,stranger attacker,16.666666666666664,6,3123D76 as 3123D52
+"S3 never enrolled, 56 ft",7,A3 original,registered attacker,50.0,6,3123D7D as 3123D89
+"S3 never enrolled, 56 ft",7,A3 original,stranger attacker,0.0,4,none accepted
+"S3 never enrolled, 56 ft",7,A3c,registered attacker,66.66666666666666,6,3123D7D as 3123D89
+"S3 never enrolled, 56 ft",7,A3c,stranger attacker,0.0,4,none accepted
+"S3 never enrolled, 56 ft",7,A3c-BM,registered attacker,50.0,6,3123D7D as 3123D89
+"S3 never enrolled, 56 ft",7,A3c-BM,stranger attacker,0.0,4,none accepted
+"S3 never enrolled, 56 ft",7,J1 joint,registered attacker,66.66666666666666,6,3123D7D as 3123D89
+"S3 never enrolled, 56 ft",7,J1 joint,stranger attacker,0.0,4,none accepted
+"S3 never enrolled, 56 ft",7,J2 joint + best match,registered attacker,33.33333333333333,6,3123D7D as 3123D89
+"S3 never enrolled, 56 ft",7,J2 joint + best match,stranger attacker,0.0,4,none accepted
+"S3 never enrolled, 8-56 ft pooled",0,A3 original,registered attacker,3.4482758620689653,29,3123D58 as 3123D79
+"S3 never enrolled, 8-56 ft pooled",0,A3 original,stranger attacker,0.0,30,none accepted
+"S3 never enrolled, 8-56 ft pooled",0,A3c,registered attacker,6.896551724137931,29,3123D58 as 3123D79
+"S3 never enrolled, 8-56 ft pooled",0,A3c,stranger attacker,0.0,30,none accepted
+"S3 never enrolled, 8-56 ft pooled",0,A3c-BM,registered attacker,3.4482758620689653,29,3123D58 as 3123D79
+"S3 never enrolled, 8-56 ft pooled",0,A3c-BM,stranger attacker,0.0,30,none accepted
+"S3 never enrolled, 8-56 ft pooled",0,J1 joint,registered attacker,6.896551724137931,29,3123D58 as 3123D79
+"S3 never enrolled, 8-56 ft pooled",0,J1 joint,stranger attacker,0.0,30,none accepted
+"S3 never enrolled, 8-56 ft pooled",0,J2 joint + best match,registered attacker,3.4482758620689653,29,3123D58 as 3123D79
+"S3 never enrolled, 8-56 ft pooled",0,J2 joint + best match,stranger attacker,0.0,30,none accepted
+"S3 never enrolled, 8-56 ft pooled",1,A3 original,registered attacker,3.4482758620689653,29,3123D58 as 3123D79
+"S3 never enrolled, 8-56 ft pooled",1,A3 original,stranger attacker,13.333333333333334,30,3123D7D as 3123D89
+"S3 never enrolled, 8-56 ft pooled",1,A3c,registered attacker,20.689655172413794,29,3123D58 as 3123D79
+"S3 never enrolled, 8-56 ft pooled",1,A3c,stranger attacker,3.3333333333333335,30,3123D7D as 3123D89
+"S3 never enrolled, 8-56 ft pooled",1,A3c-BM,registered attacker,3.4482758620689653,29,3123D58 as 3123D79
+"S3 never enrolled, 8-56 ft pooled",1,A3c-BM,stranger attacker,3.3333333333333335,30,3123D7D as 3123D89
+"S3 never enrolled, 8-56 ft pooled",1,J1 joint,registered attacker,17.24137931034483,29,3123D58 as 3123D79
+"S3 never enrolled, 8-56 ft pooled",1,J1 joint,stranger attacker,3.3333333333333335,30,3123D7D as 3123D89
+"S3 never enrolled, 8-56 ft pooled",1,J2 joint + best match,registered attacker,3.4482758620689653,29,3123D58 as 3123D79
+"S3 never enrolled, 8-56 ft pooled",1,J2 joint + best match,stranger attacker,3.3333333333333335,30,3123D7D as 3123D89
+"S3 never enrolled, 8-56 ft pooled",2,A3 original,registered attacker,0.0,30,none accepted
+"S3 never enrolled, 8-56 ft pooled",2,A3 original,stranger attacker,0.0,29,none accepted
+"S3 never enrolled, 8-56 ft pooled",2,A3c,registered attacker,6.666666666666667,30,3123D89 as 3123D7D
+"S3 never enrolled, 8-56 ft pooled",2,A3c,stranger attacker,0.0,29,none accepted
+"S3 never enrolled, 8-56 ft pooled",2,A3c-BM,registered attacker,0.0,30,none accepted
+"S3 never enrolled, 8-56 ft pooled",2,A3c-BM,stranger attacker,0.0,29,none accepted
+"S3 never enrolled, 8-56 ft pooled",2,J1 joint,registered attacker,0.0,30,none accepted
+"S3 never enrolled, 8-56 ft pooled",2,J1 joint,stranger attacker,0.0,29,none accepted
+"S3 never enrolled, 8-56 ft pooled",2,J2 joint + best match,registered attacker,0.0,30,none accepted
+"S3 never enrolled, 8-56 ft pooled",2,J2 joint + best match,stranger attacker,0.0,29,none accepted
+"S3 never enrolled, 8-56 ft pooled",3,A3 original,registered attacker,6.666666666666667,30,3123D7D as 3123D89
+"S3 never enrolled, 8-56 ft pooled",3,A3 original,stranger attacker,76.66666666666667,30,3123D79 as 3123D58
+"S3 never enrolled, 8-56 ft pooled",3,A3c,registered attacker,20.0,30,3123D7D as 3123D89
+"S3 never enrolled, 8-56 ft pooled",3,A3c,stranger attacker,80.0,30,3123D79 as 3123D58
+"S3 never enrolled, 8-56 ft pooled",3,A3c-BM,registered attacker,10.0,30,3123D7D as 3123D89
+"S3 never enrolled, 8-56 ft pooled",3,A3c-BM,stranger attacker,80.0,30,3123D79 as 3123D58
+"S3 never enrolled, 8-56 ft pooled",3,J1 joint,registered attacker,10.0,30,3123D7D as 3123D89
+"S3 never enrolled, 8-56 ft pooled",3,J1 joint,stranger attacker,80.0,30,3123D79 as 3123D58
+"S3 never enrolled, 8-56 ft pooled",3,J2 joint + best match,registered attacker,10.0,30,3123D7D as 3123D89
+"S3 never enrolled, 8-56 ft pooled",3,J2 joint + best match,stranger attacker,80.0,30,3123D79 as 3123D58
+"S3 never enrolled, 8-56 ft pooled",4,A3 original,registered attacker,0.0,30,none accepted
+"S3 never enrolled, 8-56 ft pooled",4,A3 original,stranger attacker,0.0,30,none accepted
+"S3 never enrolled, 8-56 ft pooled",4,A3c,registered attacker,13.333333333333334,30,3123D78 as 3123EFE
+"S3 never enrolled, 8-56 ft pooled",4,A3c,stranger attacker,0.0,30,none accepted
+"S3 never enrolled, 8-56 ft pooled",4,A3c-BM,registered attacker,0.0,30,none accepted
+"S3 never enrolled, 8-56 ft pooled",4,A3c-BM,stranger attacker,0.0,30,none accepted
+"S3 never enrolled, 8-56 ft pooled",4,J1 joint,registered attacker,0.0,30,none accepted
+"S3 never enrolled, 8-56 ft pooled",4,J1 joint,stranger attacker,0.0,30,none accepted
+"S3 never enrolled, 8-56 ft pooled",4,J2 joint + best match,registered attacker,0.0,30,none accepted
+"S3 never enrolled, 8-56 ft pooled",4,J2 joint + best match,stranger attacker,0.0,30,none accepted
+"S3 never enrolled, 8-56 ft pooled",5,A3 original,registered attacker,0.0,30,none accepted
+"S3 never enrolled, 8-56 ft pooled",5,A3 original,stranger attacker,68.96551724137932,29,3123D58 as 3123D79
+"S3 never enrolled, 8-56 ft pooled",5,A3c,registered attacker,23.333333333333332,30,3123D78 as 3123EFE
+"S3 never enrolled, 8-56 ft pooled",5,A3c,stranger attacker,93.10344827586206,29,3123D58 as 3123D79
+"S3 never enrolled, 8-56 ft pooled",5,A3c-BM,registered attacker,0.0,30,none accepted
+"S3 never enrolled, 8-56 ft pooled",5,A3c-BM,stranger attacker,79.3103448275862,29,3123D58 as 3123D79
+"S3 never enrolled, 8-56 ft pooled",5,J1 joint,registered attacker,0.0,30,none accepted
+"S3 never enrolled, 8-56 ft pooled",5,J1 joint,stranger attacker,73.33333333333333,30,3123D89 as 3123D7D
+"S3 never enrolled, 8-56 ft pooled",5,J2 joint + best match,registered attacker,0.0,30,none accepted
+"S3 never enrolled, 8-56 ft pooled",5,J2 joint + best match,stranger attacker,73.33333333333333,30,3123D89 as 3123D7D
+"S3 never enrolled, 8-56 ft pooled",6,A3 original,registered attacker,10.0,30,3123D7D as 3123D89
+"S3 never enrolled, 8-56 ft pooled",6,A3 original,stranger attacker,80.0,30,3123D76 as 3123D52
+"S3 never enrolled, 8-56 ft pooled",6,A3c,registered attacker,20.0,30,3123D79 as 3123D58
+"S3 never enrolled, 8-56 ft pooled",6,A3c,stranger attacker,73.33333333333333,30,3123D76 as 3123D52
+"S3 never enrolled, 8-56 ft pooled",6,A3c-BM,registered attacker,13.333333333333334,30,3123D7D as 3123D89
+"S3 never enrolled, 8-56 ft pooled",6,A3c-BM,stranger attacker,56.666666666666664,30,3123D76 as 3123D52
+"S3 never enrolled, 8-56 ft pooled",6,J1 joint,registered attacker,20.0,30,3123D7D as 3123D89
+"S3 never enrolled, 8-56 ft pooled",6,J1 joint,stranger attacker,50.0,30,3123D76 as 3123D52
+"S3 never enrolled, 8-56 ft pooled",6,J2 joint + best match,registered attacker,13.333333333333334,30,3123D7D as 3123D89
+"S3 never enrolled, 8-56 ft pooled",6,J2 joint + best match,stranger attacker,36.666666666666664,30,3123D76 as 3123D52
+"S3 never enrolled, 8-56 ft pooled",7,A3 original,registered attacker,10.0,30,3123D7D as 3123D89
+"S3 never enrolled, 8-56 ft pooled",7,A3 original,stranger attacker,0.0,28,none accepted
+"S3 never enrolled, 8-56 ft pooled",7,A3c,registered attacker,17.24137931034483,29,3123D58 as 3123EFE
+"S3 never enrolled, 8-56 ft pooled",7,A3c,stranger attacker,0.0,28,none accepted
+"S3 never enrolled, 8-56 ft pooled",7,A3c-BM,registered attacker,10.0,30,3123D7D as 3123D89
+"S3 never enrolled, 8-56 ft pooled",7,A3c-BM,stranger attacker,0.0,28,none accepted
+"S3 never enrolled, 8-56 ft pooled",7,J1 joint,registered attacker,13.333333333333334,30,3123D7D as 3123D89
+"S3 never enrolled, 8-56 ft pooled",7,J1 joint,stranger attacker,0.0,28,none accepted
+"S3 never enrolled, 8-56 ft pooled",7,J2 joint + best match,registered attacker,6.666666666666667,30,3123D7D as 3123D89
+"S3 never enrolled, 8-56 ft pooled",7,J2 joint + best match,stranger attacker,0.0,28,none accepted
+"S3b never enrolled, 62 ft",0,A3 original,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",0,A3 original,stranger attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",0,A3c,registered attacker,16.666666666666664,6,3123EFE as 3123D58
+"S3b never enrolled, 62 ft",0,A3c,stranger attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",0,A3c-BM,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",0,A3c-BM,stranger attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",0,J1 joint,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",0,J1 joint,stranger attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",0,J2 joint + best match,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",0,J2 joint + best match,stranger attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",1,A3 original,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",1,A3 original,stranger attacker,0.0,6,none accepted
+"S3b never enrolled, 62 ft",1,A3c,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",1,A3c,stranger attacker,0.0,6,none accepted
+"S3b never enrolled, 62 ft",1,A3c-BM,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",1,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3b never enrolled, 62 ft",1,J1 joint,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",1,J1 joint,stranger attacker,0.0,6,none accepted
+"S3b never enrolled, 62 ft",1,J2 joint + best match,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",1,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3b never enrolled, 62 ft",2,A3 original,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",2,A3 original,stranger attacker,0.0,6,none accepted
+"S3b never enrolled, 62 ft",2,A3c,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",2,A3c,stranger attacker,0.0,6,none accepted
+"S3b never enrolled, 62 ft",2,A3c-BM,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",2,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3b never enrolled, 62 ft",2,J1 joint,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",2,J1 joint,stranger attacker,0.0,6,none accepted
+"S3b never enrolled, 62 ft",2,J2 joint + best match,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",2,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3b never enrolled, 62 ft",3,A3 original,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",3,A3 original,stranger attacker,0.0,6,none accepted
+"S3b never enrolled, 62 ft",3,A3c,registered attacker,16.666666666666664,6,3123EFE as 3123D78
+"S3b never enrolled, 62 ft",3,A3c,stranger attacker,0.0,6,none accepted
+"S3b never enrolled, 62 ft",3,A3c-BM,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",3,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3b never enrolled, 62 ft",3,J1 joint,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",3,J1 joint,stranger attacker,0.0,6,none accepted
+"S3b never enrolled, 62 ft",3,J2 joint + best match,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",3,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3b never enrolled, 62 ft",4,A3 original,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",4,A3 original,stranger attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",4,A3c,registered attacker,33.33333333333333,6,3123EFE as 3123D78
+"S3b never enrolled, 62 ft",4,A3c,stranger attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",4,A3c-BM,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",4,A3c-BM,stranger attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",4,J1 joint,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",4,J1 joint,stranger attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",4,J2 joint + best match,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",4,J2 joint + best match,stranger attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",5,A3 original,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",5,A3 original,stranger attacker,0.0,6,none accepted
+"S3b never enrolled, 62 ft",5,A3c,registered attacker,33.33333333333333,6,3123EFE as 3123D78
+"S3b never enrolled, 62 ft",5,A3c,stranger attacker,0.0,6,none accepted
+"S3b never enrolled, 62 ft",5,A3c-BM,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",5,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3b never enrolled, 62 ft",5,J1 joint,registered attacker,66.66666666666666,6,3123EFE as 3123D78
+"S3b never enrolled, 62 ft",5,J1 joint,stranger attacker,0.0,6,none accepted
+"S3b never enrolled, 62 ft",5,J2 joint + best match,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",5,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3b never enrolled, 62 ft",6,A3 original,registered attacker,16.666666666666664,6,3123D7B as 3123D65
+"S3b never enrolled, 62 ft",6,A3 original,stranger attacker,0.0,6,none accepted
+"S3b never enrolled, 62 ft",6,A3c,registered attacker,16.666666666666664,6,3123D7B as 3123D65
+"S3b never enrolled, 62 ft",6,A3c,stranger attacker,0.0,6,none accepted
+"S3b never enrolled, 62 ft",6,A3c-BM,registered attacker,16.666666666666664,6,3123D7B as 3123D65
+"S3b never enrolled, 62 ft",6,A3c-BM,stranger attacker,0.0,6,none accepted
+"S3b never enrolled, 62 ft",6,J1 joint,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",6,J1 joint,stranger attacker,0.0,6,none accepted
+"S3b never enrolled, 62 ft",6,J2 joint + best match,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",6,J2 joint + best match,stranger attacker,0.0,6,none accepted
+"S3b never enrolled, 62 ft",7,A3 original,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",7,A3 original,stranger attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",7,A3c,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",7,A3c,stranger attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",7,A3c-BM,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",7,A3c-BM,stranger attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",7,J1 joint,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",7,J1 joint,stranger attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",7,J2 joint + best match,registered attacker,0.0,5,none accepted
+"S3b never enrolled, 62 ft",7,J2 joint + best match,stranger attacker,0.0,5,none accepted

@@ -1,0 +1,19 @@
+unregistered_radio  FAR_per_claim  FAR_per_claim_with_gate easiest_target  accepted_as_easiest_target  accepted_as_easiest_target_with_gate
+           3123D52           1.78                     0.00        3123D76                       23.33                                  0.00
+           3123D54           6.22                     0.00        3124E4A                       83.33                                  0.00
+           3123D58          10.34                     9.66        3123D79                       93.10                                 89.66
+           3123D64           2.62                     0.00        3123D7B                       35.71                                  0.00
+           3123D65           1.61                     0.46        3123D7D                       10.34                                  3.45
+           3123D70           6.67                     0.00        3123D7E                      100.00                                  0.00
+           3123D76           3.78                     0.89        3123D7D                       33.33                                 13.33
+           3123D78           5.33                     2.67        3123EFE                       73.33                                 40.00
+           3123D79           6.22                     5.33        3123D58                       86.67                                 80.00
+           3123D7B           2.89                     1.11        3123D65                       36.67                                 16.67
+           3123D7D           3.78                     3.56        3123D89                       53.33                                 50.00
+           3123D7E           5.33                     0.00        3123D70                       40.00                                  0.00
+           3123D80           6.44                     0.00        3123D79                       86.67                                  0.00
+           3123D89           5.11                     4.00        3123D7D                       60.00                                 56.67
+           3123EFE           4.22                     2.89        3123D58                       53.33                                 40.00
+           3124E4A           6.44                     0.00        3123D7B                       82.76                                  0.00
+
+average per-claim FAR of an unregistered radio: 4.92 % (prob only) | 1.91 % (with gate)   vs registered impostor FAR at 0.1 % target: ~0.11 %

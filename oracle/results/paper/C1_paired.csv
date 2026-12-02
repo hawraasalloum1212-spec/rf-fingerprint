@@ -1,0 +1,11 @@
+,system,test,dGAR,dFAR,FAR_lower_significant
+0,M1 conditioned refs (noise),unseen,+75.52 (+70.59 to +80.09),+0.329 (+0.192 to +0.483),False
+1,M1 conditioned refs (noise),d62,+24.74 (+10.98 to +40.00),+3.188 (+2.161 to +4.199),False
+2,M1c conditioned refs (multipath + noise),unseen,+49.34 (+43.59 to +55.04),+0.052 (+0.009 to +0.118),False
+3,M1c conditioned refs (multipath + noise),d62,+13.84 (+3.33 to +26.78),+0.218 (+0.000 to +0.616),False
+4,M2 natural + best match,unseen,+76.10 (+71.25 to +80.76),+1.149 (+0.881 to +1.435),False
+5,M2 natural + best match,d62,+32.94 (+18.64 to +48.13),+4.397 (+3.388 to +5.341),False
+6,M3 conditioned (noise) + best match,unseen,+75.52 (+70.59 to +80.09),+0.329 (+0.192 to +0.483),False
+7,M3 conditioned (noise) + best match,d62,+24.74 (+10.98 to +40.00),+3.188 (+2.161 to +4.199),False
+8,M3c conditioned (multipath + noise) + best match,unseen,+49.34 (+43.59 to +55.04),+0.052 (+0.009 to +0.118),False
+9,M3c conditioned (multipath + noise) + best match,d62,+13.84 (+3.33 to +26.78),+0.218 (+0.000 to +0.616),False

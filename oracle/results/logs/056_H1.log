@@ -1,0 +1,17 @@
+H1 finished: 160 rows saved, 0 rounds failed
+
+=== H1. COMBINED PIPELINE + ABLATION — 512-packet windows, averaged over 16 unknown attackers (%; packets = average listened) ===
+                                                               direct_GAR  GAR_with_stepup  insider_FAR  unknown_FAR  lookalike_closest1  twin  packets_genuine  packets_attacker
+split              system                                                                                                                                                        
+paper split        S1 only (current system)                         87.29            87.67         0.05         0.33                5.00  40.0           512.00            512.00
+                   S1 + S2 graph verifier                           86.62            87.67         0.03         0.21                3.12  25.0           512.00            512.00
+                   S1 + S2 + adaptive packets (full pipeline)       86.29            88.29         0.04         0.21                3.12  25.0           284.69            258.99
+                   S1 + adaptive packets (no S2)                    86.62            88.38         0.10         0.38                5.62  40.0           281.07            258.67
+                   S1 + multi-agent vote (2 of 3)                   86.88            87.67         0.02         0.33                5.00  40.0           512.00            512.00
+confirmation split S1 only (current system)                         82.46            83.42         0.17         0.25                3.75  30.0           512.00            512.00
+                   S1 + S2 graph verifier                           76.08            83.42         0.08         0.08                1.25  10.0           512.00            512.00
+                   S1 + S2 + adaptive packets (full pipeline)       73.50            83.96         0.08         0.08                1.25  10.0           295.79            256.53
+                   S1 + adaptive packets (no S2)                    79.21            85.83         0.17         0.25                3.75  30.0           264.43            256.21
+                   S1 + multi-agent vote (2 of 3)                   80.25            83.42         0.09         0.08                1.25  10.0           512.00            512.00
+-> each row adds or removes ONE component, so the difference between rows is that component's contribution.
+-> 'GAR_with_stepup' = genuine devices that get in directly OR are asked for a second factor (not rejected).

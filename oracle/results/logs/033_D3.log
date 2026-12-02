@@ -1,0 +1,13 @@
+strongest confusable pairs (mean claim score both ways | accepted attempts at 1 % FAR, a->c + c->a):
+  3123D7D <-> 3123D89: 0.110 | 6+2 of 30+30
+  3123D58 <-> 3123D79: 0.105 | 11+14 of 29+30
+  3123D79 <-> 3123EFE: 0.076 | 3+0 of 30+30
+  3123D54 <-> 3124E4A: 0.061 | 0+2 of 30+29
+  3123D58 <-> 3123EFE: 0.047 | 4+1 of 29+30
+  3123D65 <-> 3123D89: 0.034 | 1+0 of 29+30
+  3123D76 <-> 3123D7D: 0.029 | 0+1 of 30+30
+  3123D52 <-> 3123D65: 0.026 | 0+1 of 30+29
+
+distance direction explains 46.2 % of within-radio change across gallery distances; correlation with distance (gallery) = 0.44
+trait weights of the distance direction: phase_noise +0.60, iq_ratio_abs +0.56, clock_drift -0.40, iq_ratio_im -0.24, pilot_amp_drift -0.24, lo_leak_re +0.18
+62 ft recordings move along the distance direction by 2.7x the spread of the radios along that same direction

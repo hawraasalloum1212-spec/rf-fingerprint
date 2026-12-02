@@ -1,0 +1,38 @@
+AFTER the filter, v2 features:
+                   ICC
+feature               
+cfo_fine_khz     0.997
+cfo_cp_khz       0.950
+iq_ratio_re      0.905
+lo_leak_im       0.903
+iq_ratio_im      0.716
+lo_leak_re       0.708
+clock_drift      0.115
+pilot_amp_drift  0.088
+iq_ratio_abs     0.043
+phase_noise      0.040
+amp_compression  0.000
+
+AFTER the filter, v1 features (previous notebook):
+                    ICC
+feature                
+cfo_khz           0.984
+iq_img_all_re     0.173
+iq_img_k1-6_im    0.081
+iq_img_k22-26_re  0.055
+clock_drift       0.046
+kurtosis          0.044
+phase_drift       0.042
+pilot_amp         0.040
+pilot_amp_drift   0.038
+dc_leak           0.035
+iq_img_k22-26_im  0.030
+iq_img_all_im     0.019
+iq_img_k8-13_re   0.012
+iq_img_k14-20_re  0.011
+iq_img_k1-6_re    0.011
+iq_img_k8-13_im   0.009
+iq_img_k14-20_im  0.005
+
+BEFORE the filter (raw burst features): median ICC 0.074, max 0.958 (lag64_im)
+Channel shape |H(k)| (what the filter removed): median ICC 0.064  (low = it belongs to the place, not the radio)

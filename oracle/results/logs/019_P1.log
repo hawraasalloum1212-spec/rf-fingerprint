@@ -1,0 +1,41 @@
+=== P1. SEPARABILITY vs DISTANCE-STABILITY of every trait (gallery distances only) ===
+                 between  within_dist  within_pkt   Fisher_J  J_robust  ICC_like
+cfo_cp_khz        0.9849       0.0151      0.0003  3399.5016   64.1971    0.9849
+cfo_fine_khz      0.9322       0.0678      0.0004  2471.3072   13.6746    0.9322
+iq_ratio_re       0.8654       0.1346      0.0112    77.2924    5.9364    0.8654
+lo_leak_im        0.8718       0.1282      0.1327     6.5685    3.3406    0.8718
+iq_ratio_im       0.6579       0.3421      0.0840     7.8331    1.5438    0.6579
+lo_leak_re        0.4167       0.5833      0.2001     2.0829    0.5319    0.4167
+pilot_amp_drift   0.1570       0.8430      0.4582     0.3426    0.1206    0.1570
+phase_noise       0.0962       0.9038      0.0051    18.8882    0.1059    0.0962
+iq_ratio_abs      0.0530       0.9470      0.0031    16.9802    0.0558    0.0530
+clock_drift       0.0857       0.9143      1.1390     0.0753    0.0418    0.0857
+amp_compression   0.0000       0.0000      0.0000     0.0000    0.0000       NaN
+
+=== P1. SHIFT FROM THE RADIO'S OWN GALLERY MEAN (median over recordings; 1.0 = typical gap between two radios). Rule fixed in advance: < 0.5 stable, 0.5-1 moderate, > 1 UNSTABLE ===
+                 8 ft  38 ft  56 ft  62 ft 8 ft verdict 38 ft verdict 56 ft verdict 62 ft verdict
+cfo_fine_khz     0.04   0.03   0.05   0.06       stable        stable        stable        stable
+cfo_cp_khz       0.08   0.05   0.22   0.15       stable        stable        stable        stable
+clock_drift      0.53   0.53   0.72   3.03     moderate      moderate      moderate      UNSTABLE
+lo_leak_re       0.37   0.28   0.62   0.77       stable        stable      moderate      moderate
+lo_leak_im       0.10   0.12   0.28   0.33       stable        stable        stable        stable
+iq_ratio_re      0.14   0.22   0.19   0.43       stable        stable        stable        stable
+iq_ratio_im      0.29   0.29   0.45   1.12       stable        stable        stable      UNSTABLE
+iq_ratio_abs     2.44   0.83   3.72   7.11     UNSTABLE      moderate      UNSTABLE      UNSTABLE
+amp_compression  0.00   0.00   0.00   0.00       stable        stable        stable        stable
+phase_noise      0.67   0.33   0.78   1.91     moderate        stable      moderate      UNSTABLE
+pilot_amp_drift  1.01   1.56   2.09   3.40     UNSTABLE      UNSTABLE      UNSTABLE      UNSTABLE
+
+=== P1. SEPARATION OF THE 6 MOST CONFUSABLE PAIRS (chosen on 38 ft validation), per trait: |mean difference| / within-radio spread (> 2 = this trait separates the pair well) ===
+                 3123EFE vs 3123D58  3123D79 vs 3123D58  3123D89 vs 3123D76  3123D58 vs 3123EFE  3123D58 vs 3123D79  3123D7D vs 3123D89
+cfo_fine_khz                   1.40                1.33                0.18                1.40                1.33                0.28
+cfo_cp_khz                     0.10                0.62                0.69                0.10                0.62                0.85
+clock_drift                    0.56                0.46                0.20                0.56                0.46                0.18
+lo_leak_re                     0.42                0.43                0.18                0.42                0.43                0.17
+lo_leak_im                     0.86                0.29                0.43                0.86                0.29                2.32
+iq_ratio_re                    0.01                0.44                0.02                0.01                0.44                0.43
+iq_ratio_im                    2.11                1.11                2.68                2.11                1.11                0.82
+iq_ratio_abs                   0.77                0.49                0.02                0.77                0.49                0.16
+amp_compression                0.00                0.00                0.00                0.00                0.00                0.00
+phase_noise                    0.88                0.81                0.09                0.88                0.81                0.01
+pilot_amp_drift                0.34                0.77                0.14                0.34                0.77                0.07

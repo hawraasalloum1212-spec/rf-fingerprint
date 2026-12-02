@@ -1,0 +1,129 @@
+test,fold,rule,worst_pair,rate,attempts
+"S2 new recording, 8-56 ft",0,original,3123D79 as 3123D58,3.3333333333333335,60
+"S2 new recording, 8-56 ft",0,corrected,3123D79 as 3123D58,15.0,60
+"S2 new recording, 8-56 ft",1,original,3123D54 as 3123D80,8.333333333333332,60
+"S2 new recording, 8-56 ft",1,corrected,3123D79 as 3123D58,16.666666666666664,60
+"S2 new recording, 8-56 ft",2,original,3123D54 as 3123D80,6.666666666666667,60
+"S2 new recording, 8-56 ft",2,corrected,3123D76 as 3123D7D,13.333333333333334,60
+"S2 new recording, 8-56 ft",3,original,3123D54 as 3123D80,5.0,60
+"S2 new recording, 8-56 ft",3,corrected,3123D76 as 3123D7D,16.666666666666664,60
+"S2 new recording, 8-56 ft",4,original,3123D54 as 3123D80,6.666666666666667,60
+"S2 new recording, 8-56 ft",4,corrected,3123D7D as 3123D76,28.333333333333332,60
+"S2 new recording, 8-56 ft",5,original,3123D54 as 3123D80,6.666666666666667,60
+"S2 new recording, 8-56 ft",5,corrected,3123D80 as 3123D78,21.666666666666668,60
+"S2 new recording, 8-56 ft",6,original,3123D54 as 3123D7B,6.666666666666667,60
+"S2 new recording, 8-56 ft",6,corrected,3123D58 as 3123D79,11.864406779661017,59
+"S2 new recording, 8-56 ft",7,original,3123D58 as 3123D79,5.084745762711865,59
+"S2 new recording, 8-56 ft",7,corrected,3123D76 as 3123D89,13.333333333333334,60
+"S3 never enrolled, 8 ft",0,original,none accepted,0.0,6
+"S3 never enrolled, 8 ft",0,corrected,none accepted,0.0,6
+"S3 never enrolled, 8 ft",1,original,none accepted,0.0,6
+"S3 never enrolled, 8 ft",1,corrected,3123D79 as 3123D58,16.666666666666664,6
+"S3 never enrolled, 8 ft",2,original,none accepted,0.0,6
+"S3 never enrolled, 8 ft",2,corrected,none accepted,0.0,6
+"S3 never enrolled, 8 ft",3,original,none accepted,0.0,6
+"S3 never enrolled, 8 ft",3,corrected,3123D89 as 3123D7D,16.666666666666664,6
+"S3 never enrolled, 8 ft",4,original,none accepted,0.0,6
+"S3 never enrolled, 8 ft",4,corrected,3123D78 as 3123EFE,66.66666666666666,6
+"S3 never enrolled, 8 ft",5,original,none accepted,0.0,6
+"S3 never enrolled, 8 ft",5,corrected,3123D78 as 3123EFE,83.33333333333334,6
+"S3 never enrolled, 8 ft",6,original,none accepted,0.0,6
+"S3 never enrolled, 8 ft",6,corrected,3123D79 as 3123D58,16.666666666666664,6
+"S3 never enrolled, 8 ft",7,original,none accepted,0.0,6
+"S3 never enrolled, 8 ft",7,corrected,none accepted,0.0,6
+"S3 never enrolled, 20 ft",0,original,none accepted,0.0,6
+"S3 never enrolled, 20 ft",0,corrected,none accepted,0.0,6
+"S3 never enrolled, 20 ft",1,original,none accepted,0.0,6
+"S3 never enrolled, 20 ft",1,corrected,3123D58 as 3123D79,33.33333333333333,6
+"S3 never enrolled, 20 ft",2,original,none accepted,0.0,6
+"S3 never enrolled, 20 ft",2,corrected,3123D7D as 3123D89,16.666666666666664,6
+"S3 never enrolled, 20 ft",3,original,none accepted,0.0,6
+"S3 never enrolled, 20 ft",3,corrected,none accepted,0.0,6
+"S3 never enrolled, 20 ft",4,original,none accepted,0.0,6
+"S3 never enrolled, 20 ft",4,corrected,3123EFE as 3123D78,16.666666666666664,6
+"S3 never enrolled, 20 ft",5,original,none accepted,0.0,6
+"S3 never enrolled, 20 ft",5,corrected,3123D78 as 3123EFE,33.33333333333333,6
+"S3 never enrolled, 20 ft",6,original,none accepted,0.0,6
+"S3 never enrolled, 20 ft",6,corrected,3123D58 as 3123D79,16.666666666666664,6
+"S3 never enrolled, 20 ft",7,original,none accepted,0.0,6
+"S3 never enrolled, 20 ft",7,corrected,3123D58 as 3123D79,16.666666666666664,6
+"S3 never enrolled, 32 ft",0,original,none accepted,0.0,6
+"S3 never enrolled, 32 ft",0,corrected,none accepted,0.0,6
+"S3 never enrolled, 32 ft",1,original,none accepted,0.0,6
+"S3 never enrolled, 32 ft",1,corrected,3123D58 as 3123D79,16.666666666666664,6
+"S3 never enrolled, 32 ft",2,original,none accepted,0.0,6
+"S3 never enrolled, 32 ft",2,corrected,3123D89 as 3123D7D,16.666666666666664,6
+"S3 never enrolled, 32 ft",3,original,none accepted,0.0,6
+"S3 never enrolled, 32 ft",3,corrected,3123D58 as 3123EFE,50.0,6
+"S3 never enrolled, 32 ft",4,original,none accepted,0.0,6
+"S3 never enrolled, 32 ft",4,corrected,3123D65 as 3123D7D,33.33333333333333,6
+"S3 never enrolled, 32 ft",5,original,none accepted,0.0,6
+"S3 never enrolled, 32 ft",5,corrected,3123D65 as 3123D7D,50.0,6
+"S3 never enrolled, 32 ft",6,original,none accepted,0.0,6
+"S3 never enrolled, 32 ft",6,corrected,3123D58 as 3123EFE,50.0,6
+"S3 never enrolled, 32 ft",7,original,none accepted,0.0,6
+"S3 never enrolled, 32 ft",7,corrected,3123D58 as 3123EFE,50.0,6
+"S3 never enrolled, 44 ft",0,original,none accepted,0.0,6
+"S3 never enrolled, 44 ft",0,corrected,3123D58 as 3123D79,16.666666666666664,6
+"S3 never enrolled, 44 ft",1,original,none accepted,0.0,6
+"S3 never enrolled, 44 ft",1,corrected,3123D58 as 3123D79,33.33333333333333,6
+"S3 never enrolled, 44 ft",2,original,none accepted,0.0,6
+"S3 never enrolled, 44 ft",2,corrected,3123D89 as 3123D7D,16.666666666666664,6
+"S3 never enrolled, 44 ft",3,original,none accepted,0.0,6
+"S3 never enrolled, 44 ft",3,corrected,3123D89 as 3123D7D,16.666666666666664,6
+"S3 never enrolled, 44 ft",4,original,none accepted,0.0,6
+"S3 never enrolled, 44 ft",4,corrected,3123D7D as 3123D76,33.33333333333333,6
+"S3 never enrolled, 44 ft",5,original,none accepted,0.0,6
+"S3 never enrolled, 44 ft",5,corrected,3123EFE as 3123D78,66.66666666666666,6
+"S3 never enrolled, 44 ft",6,original,none accepted,0.0,6
+"S3 never enrolled, 44 ft",6,corrected,3123D79 as 3123D58,33.33333333333333,6
+"S3 never enrolled, 44 ft",7,original,none accepted,0.0,6
+"S3 never enrolled, 44 ft",7,corrected,3123D58 as 3123D79,16.666666666666664,6
+"S3 never enrolled, 56 ft",0,original,3123D58 as 3123D79,20.0,5
+"S3 never enrolled, 56 ft",0,corrected,3123D58 as 3123D79,20.0,5
+"S3 never enrolled, 56 ft",1,original,3123D58 as 3123D79,20.0,5
+"S3 never enrolled, 56 ft",1,corrected,3123D58 as 3123D79,20.0,5
+"S3 never enrolled, 56 ft",2,original,none accepted,0.0,6
+"S3 never enrolled, 56 ft",2,corrected,none accepted,0.0,6
+"S3 never enrolled, 56 ft",3,original,3123D7D as 3123D89,33.33333333333333,6
+"S3 never enrolled, 56 ft",3,corrected,3123D7D as 3123D89,100.0,6
+"S3 never enrolled, 56 ft",4,original,none accepted,0.0,6
+"S3 never enrolled, 56 ft",4,corrected,none accepted,0.0,6
+"S3 never enrolled, 56 ft",5,original,none accepted,0.0,6
+"S3 never enrolled, 56 ft",5,corrected,3123D7B as 3123D52,16.666666666666664,6
+"S3 never enrolled, 56 ft",6,original,3123D7D as 3123D89,50.0,6
+"S3 never enrolled, 56 ft",6,corrected,3123D7D as 3123D89,100.0,6
+"S3 never enrolled, 56 ft",7,original,3123D7D as 3123D89,50.0,6
+"S3 never enrolled, 56 ft",7,corrected,3123D7D as 3123D89,66.66666666666666,6
+"S3 never enrolled, 8-56 ft pooled",0,original,3123D58 as 3123D79,3.4482758620689653,29
+"S3 never enrolled, 8-56 ft pooled",0,corrected,3123D58 as 3123D79,6.896551724137931,29
+"S3 never enrolled, 8-56 ft pooled",1,original,3123D58 as 3123D79,3.4482758620689653,29
+"S3 never enrolled, 8-56 ft pooled",1,corrected,3123D58 as 3123D79,20.689655172413794,29
+"S3 never enrolled, 8-56 ft pooled",2,original,none accepted,0.0,30
+"S3 never enrolled, 8-56 ft pooled",2,corrected,3123D89 as 3123D7D,6.666666666666667,30
+"S3 never enrolled, 8-56 ft pooled",3,original,3123D7D as 3123D89,6.666666666666667,30
+"S3 never enrolled, 8-56 ft pooled",3,corrected,3123D7D as 3123D89,20.0,30
+"S3 never enrolled, 8-56 ft pooled",4,original,none accepted,0.0,30
+"S3 never enrolled, 8-56 ft pooled",4,corrected,3123D78 as 3123EFE,13.333333333333334,30
+"S3 never enrolled, 8-56 ft pooled",5,original,none accepted,0.0,30
+"S3 never enrolled, 8-56 ft pooled",5,corrected,3123D78 as 3123EFE,23.333333333333332,30
+"S3 never enrolled, 8-56 ft pooled",6,original,3123D7D as 3123D89,10.0,30
+"S3 never enrolled, 8-56 ft pooled",6,corrected,3123D79 as 3123D58,20.0,30
+"S3 never enrolled, 8-56 ft pooled",7,original,3123D7D as 3123D89,10.0,30
+"S3 never enrolled, 8-56 ft pooled",7,corrected,3123D58 as 3123EFE,17.24137931034483,29
+"S3b never enrolled, 62 ft",0,original,none accepted,0.0,5
+"S3b never enrolled, 62 ft",0,corrected,3123EFE as 3123D58,16.666666666666664,6
+"S3b never enrolled, 62 ft",1,original,none accepted,0.0,5
+"S3b never enrolled, 62 ft",1,corrected,none accepted,0.0,5
+"S3b never enrolled, 62 ft",2,original,none accepted,0.0,5
+"S3b never enrolled, 62 ft",2,corrected,none accepted,0.0,5
+"S3b never enrolled, 62 ft",3,original,none accepted,0.0,5
+"S3b never enrolled, 62 ft",3,corrected,3123EFE as 3123D78,16.666666666666664,6
+"S3b never enrolled, 62 ft",4,original,none accepted,0.0,5
+"S3b never enrolled, 62 ft",4,corrected,3123EFE as 3123D78,33.33333333333333,6
+"S3b never enrolled, 62 ft",5,original,none accepted,0.0,5
+"S3b never enrolled, 62 ft",5,corrected,3123EFE as 3123D78,33.33333333333333,6
+"S3b never enrolled, 62 ft",6,original,3123D7B as 3123D65,16.666666666666664,6
+"S3b never enrolled, 62 ft",6,corrected,3123D7B as 3123D65,16.666666666666664,6
+"S3b never enrolled, 62 ft",7,original,none accepted,0.0,5
+"S3b never enrolled, 62 ft",7,corrected,none accepted,0.0,5

@@ -1,0 +1,35 @@
+
+[paper split] validation, all traits: GAR 89.8 %, worst pair 23.7 %
+  accuracy rule: 10 traits (GAR 89.8, worst 23.7) -> 9 traits (GAR 96.5, worst 13.2) -> 8 traits (GAR 97.4, worst 13.2) -> 7 traits (GAR 96.7, worst 13.2) -> 6 traits (GAR 96.7, worst 7.9)
+  security rule: 10 traits (GAR 89.8, worst 23.7) -> 9 traits (GAR 96.5, worst 13.2) -> 8 traits (GAR 96.2, worst 7.9) -> 7 traits (GAR 96.9, worst 7.9) -> 6 traits (GAR 97.4, worst 7.9)
+E28 paper split done
+
+[confirmation split] validation, all traits: GAR 98.7 %, worst pair 13.2 %
+  accuracy rule: 10 traits (GAR 98.7, worst 13.2) -> 9 traits (GAR 98.8, worst 15.8) -> 8 traits (GAR 98.8, worst 15.8) -> 7 traits (GAR 98.8, worst 21.1) -> 6 traits (GAR 97.7, worst 13.2)
+  security rule: 10 traits (GAR 98.7, worst 13.2) -> 9 traits (GAR 98.8, worst 7.9) -> 8 traits (GAR 98.8, worst 13.2)
+E28 confirmation split done
+
+selected traits:
+  paper split | all traits: cfo_fine_khz, cfo_cp_khz, clock_drift, lo_leak_re, lo_leak_im, iq_ratio_re, iq_ratio_im, iq_ratio_abs, phase_noise, pilot_amp_drift
+  paper split | accuracy-selected: cfo_fine_khz, lo_leak_im, iq_ratio_re, iq_ratio_im, phase_noise, pilot_amp_drift
+  paper split | security-selected: cfo_fine_khz, lo_leak_re, lo_leak_im, iq_ratio_re, iq_ratio_im, pilot_amp_drift
+  paper split | Fisher top (same size as security): cfo_fine_khz, cfo_cp_khz, iq_ratio_re, lo_leak_im, iq_ratio_im, lo_leak_re
+  confirmation split | all traits: cfo_fine_khz, cfo_cp_khz, clock_drift, lo_leak_re, lo_leak_im, iq_ratio_re, iq_ratio_im, iq_ratio_abs, phase_noise, pilot_amp_drift
+  confirmation split | accuracy-selected: cfo_fine_khz, lo_leak_im, iq_ratio_re, iq_ratio_im, phase_noise, pilot_amp_drift
+  confirmation split | security-selected: cfo_fine_khz, cfo_cp_khz, clock_drift, lo_leak_re, lo_leak_im, iq_ratio_re, iq_ratio_im, phase_noise
+  confirmation split | Fisher top (same size as security): cfo_fine_khz, cfo_cp_khz, iq_ratio_re, lo_leak_im, iq_ratio_im, lo_leak_re, pilot_amp_drift, phase_noise
+
+=== E28. Test, open set, development data, 256 frames, mean over folds (%; worst_pair = most-accepted attacker-target pair) ===
+                                                       traits  GAR known radios  GAR new radios  stranger -> any radio  stranger -> closest radio  look-alike -> new radio  worst_pair
+split              variant                                                                                                                                                            
+paper split        all traits                            10.0             88.98           88.15                   1.73                      19.30                     1.80       37.25
+                   accuracy-selected                      6.0             83.10           81.71                   1.79                      21.06                     2.38       38.26
+                   security-selected                      6.0             88.65           87.03                   1.70                      19.96                     1.43       41.97
+                   Fisher top (same size as security)     6.0             66.31           66.14                   2.10                      25.39                     2.62       44.85
+                   random (same size as security)         6.0             53.45           55.16                   2.12                      24.07                     2.77       42.61
+confirmation split all traits                            10.0             84.21           81.20                   0.63                       6.20                     2.78       24.30
+                   accuracy-selected                      6.0             87.19           85.79                   1.35                      14.72                     6.11       45.86
+                   security-selected                      8.0             81.52           81.67                   0.76                       9.50                     3.80       32.77
+                   Fisher top (same size as security)     8.0             83.95           82.91                   1.26                      15.55                     6.02       45.50
+                   random (same size as security)         8.0             76.61           75.77                   1.70                      16.08                     3.44       34.78
+PASS (security rule gives a lower worst pair than the accuracy rule at a similar GAR, both splits): False

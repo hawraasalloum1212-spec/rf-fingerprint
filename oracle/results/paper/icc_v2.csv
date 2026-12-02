@@ -1,0 +1,12 @@
+feature,ICC
+cfo_fine_khz,0.9973852
+cfo_cp_khz,0.94959843
+iq_ratio_re,0.9050642
+lo_leak_im,0.903247
+iq_ratio_im,0.71557224
+lo_leak_re,0.70842546
+clock_drift,0.115123734
+pilot_amp_drift,0.08766675
+iq_ratio_abs,0.042588457
+phase_noise,0.039977185
+amp_compression,0.0

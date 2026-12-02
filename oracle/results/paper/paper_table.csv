@@ -1,0 +1,5 @@
+scenario,representation,classifier,frames,acc,acc 95% CI,prec,rec,f1,auc,eer,GAR,FAR,FAR_twin,decisions
+S1 same recording (paper's setting),before filter (frame-aligned raw),LDA,64,99.79,99.4-100.0,99.79,99.78,99.78,99.87,0.11,99.79,0.01,0.0,950
+"S2 new recording, enrolled place",channel-free (filter + all traits),LDA,128,98.42,97.0-99.5,98.49,98.43,98.43,99.91,0.52,95.58,0.02,0.0,950
+S3 never-enrolled distance,channel-free (filter + all traits),LDA,256,97.26,94.9-99.2,97.51,97.25,97.27,99.77,1.08,97.89,0.37,0.84,474
+"S3b 62 ft, never enrolled",channel-free (filter + all traits),LDA,256,55.56,39.8-70.8,48.55,56.46,47.8,85.16,22.78,63.33,6.0,13.33,90

@@ -1,0 +1,3 @@
+resuming: 256 recordings already done
+untouched recordings ready: 256 of 256 | median packets per recording: 1249
+sanity: median |SNR(untouched part) - SNR(first 8 M)| = 0.07 dB (small = same radio, same conditions)

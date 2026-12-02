@@ -1,0 +1,24 @@
+E26 paper split done
+E26 confirmation split done
+
+=== E26 (a). Usual operating point (0.1 % val FAR, 99 % gate), development data, 256 frames, mean over folds (%) ===
+                                            GAR known radios  GAR new radios  stranger -> any radio  stranger -> closest radio  look-alike -> new radio
+split              variant                                                                                                                             
+paper split        plain (k = 0)                       87.17           85.25                   0.46                       5.50                     3.54
+                   drift transfer (k = 3)              86.28           83.50                   0.23                       3.75                     4.08
+                   anchor only                         85.11           83.75                   1.50                      15.75                     3.08
+                   anchor + drift transfer             86.39           84.38                   2.17                      21.50                     3.96
+confirmation split plain (k = 0)                       82.61           82.00                   0.29                       3.50                     4.62
+                   drift transfer (k = 3)              80.39           77.50                   0.25                       4.75                     0.79
+                   anchor only                         77.50           77.62                   0.38                       4.00                     3.83
+                   anchor + drift transfer             76.33           75.25                   0.35                       2.50                     2.17
+
+=== E26 (b). SAME GAR: lowest closest-stranger acceptance among settings with new-radio GAR >= 80 % (%) ===
+                                            GAR new radios  stranger -> closest radio  look-alike -> new radio
+split              variant                                                                                    
+paper split        plain (k = 0)                     80.12                       0.25                     0.67
+                   drift transfer (k = 3)            80.75                       1.25                     1.79
+                   anchor only                       81.38                       6.75                     1.79
+                   anchor + drift transfer           81.75                      10.50                     3.21
+confirmation split plain (k = 0)                     80.12                       3.25                     3.46
+PASS (anchor + drift transfer beats drift transfer alone at the same GAR, both splits): False

@@ -1,0 +1,7 @@
+=== D2. STEP-UP AUTHENTICATION — test (%); breach = impostor accepted WITHOUT a second factor ===
+                           genuine_accepted  genuine_asked_password  genuine_rejected  impostor_accepted_BREACH  impostor_asked_password  impostor_rejected  worst_pair_breach  genuine_attempts  impostor_attempts
+scenario                                                                                                                                                                                                           
+S2 new recording                     99.474                   0.000             0.526                     0.688                    0.000             99.312               10.0               950              14250
+S3 never-enrolled 8-56 ft            95.570                   2.321             2.110                     0.113                    0.253             99.634               10.0               474               7110
+S3b 62 ft (exploratory)              48.889                  14.444            36.667                     1.852                    4.148             94.000              100.0                90               1350
+-> 'genuine_asked_password' is the usability cost; real users are locked out only in 'genuine_rejected'.

@@ -1,0 +1,77 @@
+E16 finished: 8192 rows saved, 0 folds failed []
+
+=== E16 [UNTOUCHED | paper split | 256 packets] lowest attack acceptance (%) while keeping GAR >= target (lower = better; nan = GAR not reachable) ===
+                                        stranger -> any radio  stranger -> its closest radio  look-alike insider -> new radio
+GAR >= 90 % M0 current (LDA posterior)                   2.53                          23.26                            13.28
+            A1 cohort likelihood ratio                    NaN                            NaN                              NaN
+            A2 channel-robust LR                          NaN                            NaN                              NaN
+            C worst-pair (CVaR) metric                   5.03                          30.48                            18.68
+GAR >= 85 % M0 current (LDA posterior)                   0.53                           6.62                             1.84
+            A1 cohort likelihood ratio                    NaN                            NaN                              NaN
+            A2 channel-robust LR                          NaN                            NaN                              NaN
+            C worst-pair (CVaR) metric                   1.57                          14.19                             3.28
+GAR >= 80 % M0 current (LDA posterior)                   0.15                           1.88                             0.56
+            A1 cohort likelihood ratio                   0.45                           5.50                             5.19
+            A2 channel-robust LR                         0.45                           5.50                             5.19
+            C worst-pair (CVaR) metric                   0.85                           9.13                             2.16
+GAR >= 75 % M0 current (LDA posterior)                   0.08                           0.94                             0.34
+            A1 cohort likelihood ratio                   0.21                           2.50                             1.41
+            A2 channel-robust LR                         0.21                           2.50                             1.41
+            C worst-pair (CVaR) metric                   0.33                           4.25                             1.69
+
+=== E16 [UNTOUCHED | paper split | 512 packets] lowest attack acceptance (%) while keeping GAR >= target (lower = better; nan = GAR not reachable) ===
+                                        stranger -> any radio  stranger -> its closest radio  look-alike insider -> new radio
+GAR >= 90 % M0 current (LDA posterior)                    NaN                            NaN                              NaN
+            A1 cohort likelihood ratio                    NaN                            NaN                              NaN
+            A2 channel-robust LR                          NaN                            NaN                              NaN
+            C worst-pair (CVaR) metric                    NaN                            NaN                              NaN
+GAR >= 85 % M0 current (LDA posterior)                   0.22                           2.75                             3.31
+            A1 cohort likelihood ratio                    NaN                            NaN                              NaN
+            A2 channel-robust LR                          NaN                            NaN                              NaN
+            C worst-pair (CVaR) metric                   0.38                           4.87                             4.44
+GAR >= 80 % M0 current (LDA posterior)                   0.03                           0.38                             0.81
+            A1 cohort likelihood ratio                   0.03                           0.38                             0.62
+            A2 channel-robust LR                         0.03                           0.38                             0.62
+            C worst-pair (CVaR) metric                   0.12                           1.37                             1.38
+GAR >= 75 % M0 current (LDA posterior)                   0.00                           0.00                             0.19
+            A1 cohort likelihood ratio                   0.00                           0.00                             0.06
+            A2 channel-robust LR                         0.00                           0.00                             0.06
+            C worst-pair (CVaR) metric                   0.04                           0.50                             0.50
+
+=== E16 [UNTOUCHED | confirmation split | 256 packets] lowest attack acceptance (%) while keeping GAR >= target (lower = better; nan = GAR not reachable) ===
+                                        stranger -> any radio  stranger -> its closest radio  look-alike insider -> new radio
+GAR >= 90 % M0 current (LDA posterior)                    NaN                            NaN                              NaN
+            A1 cohort likelihood ratio                    NaN                            NaN                              NaN
+            A2 channel-robust LR                          NaN                            NaN                              NaN
+            C worst-pair (CVaR) metric                    NaN                            NaN                              NaN
+GAR >= 85 % M0 current (LDA posterior)                    NaN                            NaN                              NaN
+            A1 cohort likelihood ratio                    NaN                            NaN                              NaN
+            A2 channel-robust LR                          NaN                            NaN                              NaN
+            C worst-pair (CVaR) metric                    NaN                            NaN                              NaN
+GAR >= 80 % M0 current (LDA posterior)                   0.34                           4.12                             1.59
+            A1 cohort likelihood ratio                    NaN                            NaN                              NaN
+            A2 channel-robust LR                          NaN                            NaN                              NaN
+            C worst-pair (CVaR) metric                   1.16                          10.25                             5.97
+GAR >= 75 % M0 current (LDA posterior)                   0.30                           3.75                             1.25
+            A1 cohort likelihood ratio                    NaN                            NaN                              NaN
+            A2 channel-robust LR                          NaN                            NaN                              NaN
+            C worst-pair (CVaR) metric                   0.70                           6.75                             3.84
+
+=== E16 [UNTOUCHED | confirmation split | 512 packets] lowest attack acceptance (%) while keeping GAR >= target (lower = better; nan = GAR not reachable) ===
+                                        stranger -> any radio  stranger -> its closest radio  look-alike insider -> new radio
+GAR >= 90 % M0 current (LDA posterior)                    NaN                            NaN                              NaN
+            A1 cohort likelihood ratio                    NaN                            NaN                              NaN
+            A2 channel-robust LR                          NaN                            NaN                              NaN
+            C worst-pair (CVaR) metric                    NaN                            NaN                              NaN
+GAR >= 85 % M0 current (LDA posterior)                    NaN                            NaN                              NaN
+            A1 cohort likelihood ratio                    NaN                            NaN                              NaN
+            A2 channel-robust LR                          NaN                            NaN                              NaN
+            C worst-pair (CVaR) metric                    NaN                            NaN                              NaN
+GAR >= 80 % M0 current (LDA posterior)                   0.22                           3.12                             0.62
+            A1 cohort likelihood ratio                    NaN                            NaN                              NaN
+            A2 channel-robust LR                          NaN                            NaN                              NaN
+            C worst-pair (CVaR) metric                   0.31                           4.25                             1.06
+GAR >= 75 % M0 current (LDA posterior)                   0.18                           2.50                             0.50
+            A1 cohort likelihood ratio                   0.19                           2.63                             0.25
+            A2 channel-robust LR                         0.19                           2.63                             0.31
+            C worst-pair (CVaR) metric                   0.15                           2.12                             0.38

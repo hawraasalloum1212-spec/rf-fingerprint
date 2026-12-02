@@ -1,0 +1,163 @@
+E18 finished: 25088 rows saved, 0 folds failed []
+
+=== E18 [UNTOUCHED] (a) USUAL OPERATING POINT (0.1 % val FAR, gate 99 %) — new radios enrolled from ONE recording (%) ===
+what                                                          GAR NEW radios  GAR known radios  stranger -> any radio  stranger -> closest radio  known -> new radio  new -> new radio  look-alike -> new radio
+split              packets variant                                                                                                                                                                             
+paper split        256     P0 plain LDA (paper baseline)               83.36             84.46                   1.82                      20.15                0.08              0.45                     1.75
+                           P1 no transfer (same estimator)             84.43             84.18                   2.03                      21.51                0.09              0.35                     1.69
+                           P2 drift removal only (V)                   86.75             86.35                   1.42                      16.38                0.13              0.36                     1.66
+                           P3 SNR reference only (b)                   86.02             85.39                   2.15                      22.26                0.11              0.34                     1.78
+                           P4 PROPOSED: V + b                          86.78             86.53                   1.28                      14.75                0.17              0.33                     1.81
+                           K1 control: random directions + b           76.89             76.17                   2.48                      24.41                0.17              0.14                     0.84
+                           K2 control: V + b on shuffled SNR           86.47             86.09                   1.40                      16.25                0.13              0.39                     1.72
+                   512     P0 plain LDA (paper baseline)               83.15             84.79                   0.63                       8.50                0.25              0.44                     3.75
+                           P1 no transfer (same estimator)             85.99             87.73                   0.55                       6.87                0.33              0.27                     3.69
+                           P2 drift removal only (V)                   84.07             85.36                   0.27                       3.38                0.40              0.25                     3.94
+                           P3 SNR reference only (b)                   87.69             89.12                   0.77                       9.01                0.45              0.29                     4.75
+                           P4 PROPOSED: V + b                          84.07             85.33                   0.22                       2.75                0.32              0.23                     3.12
+                           K1 control: random directions + b           89.15             89.70                   3.24                      27.71                0.62              0.40                     4.12
+                           K2 control: V + b on shuffled SNR           83.69             84.86                   0.23                       3.00                0.38              0.29                     3.81
+confirmation split 256     P0 plain LDA (paper baseline)               78.81             79.42                   0.49                       6.44                0.24              0.21                     2.63
+                           P1 no transfer (same estimator)             78.97             79.98                   0.43                       5.25                0.28              0.29                     3.03
+                           P2 drift removal only (V)                   78.11             80.14                   0.41                       5.25                0.18              0.12                     1.56
+                           P3 SNR reference only (b)                   80.91             79.42                   0.67                       8.19                0.36              0.52                     4.03
+                           P4 PROPOSED: V + b                          79.27             80.65                   0.42                       5.25                0.19              0.11                     1.56
+                           K1 control: random directions + b           78.38             77.07                   1.14                      11.70                0.34              0.32                     2.12
+                           K2 control: V + b on shuffled SNR           78.89             80.35                   0.42                       5.38                0.17              0.11                     1.59
+                   512     P0 plain LDA (paper baseline)               80.39             81.95                   0.34                       4.62                0.11              0.27                     1.62
+                           P1 no transfer (same estimator)             80.77             82.99                   0.28                       3.76                0.27              0.54                     3.44
+                           P2 drift removal only (V)                   78.79             81.32                   0.23                       3.25                0.09              0.04                     0.62
+                           P3 SNR reference only (b)                   81.97             80.85                   0.38                       4.63                0.33              0.73                     4.26
+                           P4 PROPOSED: V + b                          79.98             82.23                   0.26                       3.63                0.11              0.04                     0.75
+                           K1 control: random directions + b           78.86             76.24                   0.93                       9.40                0.47              0.60                     3.88
+                           K2 control: V + b on shuffled SNR           79.36             81.60                   0.25                       3.50                0.10              0.04                     0.75
+
+=== E18 [development] (a) USUAL OPERATING POINT (0.1 % val FAR, gate 99 %) — new radios enrolled from ONE recording (%) ===
+what                                                          GAR NEW radios  GAR known radios  stranger -> any radio  stranger -> closest radio  known -> new radio  new -> new radio  look-alike -> new radio
+split              packets variant                                                                                                                                                                             
+paper split        256     P0 plain LDA (paper baseline)               84.42             85.55                   1.78                      19.97                0.10              0.49                     2.01
+                           P1 no transfer (same estimator)             85.59             85.38                   2.05                      21.28                0.10              0.38                     1.92
+                           P2 drift removal only (V)                   86.94             87.86                   1.34                      15.59                0.17              0.35                     1.80
+                           P3 SNR reference only (b)                   87.36             86.81                   2.18                      21.95                0.14              0.38                     2.09
+                           P4 PROPOSED: V + b                          87.14             87.99                   1.24                      14.57                0.18              0.33                     1.84
+                           K1 control: random directions + b           77.48             76.58                   2.33                      23.44                0.16              0.11                     0.92
+                           K2 control: V + b on shuffled SNR           86.47             87.46                   1.34                      15.59                0.17              0.39                     1.80
+                   512     P0 plain LDA (paper baseline)               82.62             85.25                   0.70                       9.75                0.34              0.58                     4.50
+                           P1 no transfer (same estimator)             86.25             88.80                   0.61                       7.50                0.36              0.29                     3.88
+                           P2 drift removal only (V)                   83.50             86.90                   0.21                       3.00                0.36              0.21                     3.75
+                           P3 SNR reference only (b)                   89.00             90.40                   0.77                      10.00                0.52              0.33                     5.38
+                           P4 PROPOSED: V + b                          83.62             86.55                   0.21                       3.00                0.31              0.17                     3.25
+                           K1 control: random directions + b           88.88             90.70                   3.36                      30.50                0.61              0.50                     4.12
+                           K2 control: V + b on shuffled SNR           83.25             86.75                   0.14                       2.00                0.35              0.25                     3.75
+confirmation split 256     P0 plain LDA (paper baseline)               80.28             81.13                   0.55                       7.30                0.27              0.28                     3.11
+                           P1 no transfer (same estimator)             79.11             81.37                   0.41                       5.29                0.29              0.19                     3.19
+                           P2 drift removal only (V)                   78.35             81.09                   0.33                       4.35                0.18              0.14                     1.73
+                           P3 SNR reference only (b)                   82.67             80.38                   0.59                       7.14                0.37              0.47                     4.20
+                           P4 PROPOSED: V + b                          79.48             81.73                   0.36                       4.69                0.20              0.13                     1.81
+                           K1 control: random directions + b           80.66             77.24                   1.14                      12.72                0.39              0.34                     2.52
+                           K2 control: V + b on shuffled SNR           78.98             81.23                   0.38                       4.60                0.21              0.14                     1.90
+                   512     P0 plain LDA (paper baseline)               82.12             81.50                   0.38                       4.75                0.22              0.42                     3.38
+                           P1 no transfer (same estimator)             81.75             82.80                   0.25                       3.25                0.34              0.38                     3.88
+                           P2 drift removal only (V)                   77.50             80.75                   0.23                       3.25                0.06              0.04                     0.62
+                           P3 SNR reference only (b)                   83.00             81.35                   0.45                       5.25                0.43              0.67                     5.12
+                           P4 PROPOSED: V + b                          80.13             82.20                   0.23                       3.25                0.10              0.04                     0.87
+                           K1 control: random directions + b           78.63             75.45                   0.93                       8.75                0.53              0.54                     3.88
+                           K2 control: V + b on shuffled SNR           78.12             81.55                   0.23                       3.25                0.08              0.04                     0.88
+
+=== E18 [UNTOUCHED | paper split | 256 packets] (b) SAME GAR for NEW radios: lowest attack acceptance (%) (nan = GAR not reachable) ===
+                                                         stranger -> any radio  stranger -> closest radio  known -> new radio  new -> new radio  look-alike -> new radio
+NEW-radio GAR >= 85 % P0 plain LDA (paper baseline)                       2.39                      24.34                0.26              0.49                     3.38
+                      P1 no transfer (same estimator)                     1.04                      11.94                0.10              0.35                     1.75
+                      P2 drift removal only (V)                           0.62                       7.62                0.13              0.36                     1.66
+                      P3 SNR reference only (b)                           1.14                      12.63                0.11              0.30                     1.78
+                      P4 PROPOSED: V + b                                  1.28                      14.75                0.17              0.33                     1.81
+                      K1 control: random directions + b                   2.26                      21.58                0.41              0.36                     2.47
+                      K2 control: V + b on shuffled SNR                   1.40                      16.25                0.13              0.39                     1.72
+NEW-radio GAR >= 80 % P0 plain LDA (paper baseline)                       0.49                       6.19                0.05              0.23                     1.03
+                      P1 no transfer (same estimator)                     0.24                       3.06                0.06              0.18                     1.03
+                      P2 drift removal only (V)                           0.28                       3.44                0.08              0.08                     0.78
+                      P3 SNR reference only (b)                           0.14                       1.88                0.06              0.15                     1.03
+                      P4 PROPOSED: V + b                                  0.24                       3.00                0.12              0.09                     1.03
+                      K1 control: random directions + b                   0.87                       9.06                0.23              0.24                     2.03
+                      K2 control: V + b on shuffled SNR                   0.26                       3.19                0.09              0.12                     1.16
+NEW-radio GAR >= 75 % P0 plain LDA (paper baseline)                       0.11                       1.50                0.02              0.12                     0.41
+                      P1 no transfer (same estimator)                     0.02                       0.31                0.00              0.05                     0.28
+                      P2 drift removal only (V)                           0.08                       1.00                0.05              0.03                     0.41
+                      P3 SNR reference only (b)                           0.04                       0.56                0.01              0.08                     0.34
+                      P4 PROPOSED: V + b                                  0.08                       0.94                0.04              0.02                     0.34
+                      K1 control: random directions + b                   0.29                       3.19                0.12              0.12                     0.75
+                      K2 control: V + b on shuffled SNR                   0.09                       1.12                0.05              0.04                     0.47
+
+=== E18 [UNTOUCHED | paper split | 512 packets] (b) SAME GAR for NEW radios: lowest attack acceptance (%) (nan = GAR not reachable) ===
+                                                         stranger -> any radio  stranger -> closest radio  known -> new radio  new -> new radio  look-alike -> new radio
+NEW-radio GAR >= 85 % P0 plain LDA (paper baseline)                        NaN                        NaN                 NaN               NaN                      NaN
+                      P1 no transfer (same estimator)                     0.35                       4.12                0.22              0.27                     2.88
+                      P2 drift removal only (V)                            NaN                        NaN                 NaN               NaN                      NaN
+                      P3 SNR reference only (b)                           0.54                       6.14                0.30              0.29                     3.44
+                      P4 PROPOSED: V + b                                   NaN                        NaN                 NaN               NaN                      NaN
+                      K1 control: random directions + b                   1.37                      12.13                0.43              0.38                     3.44
+                      K2 control: V + b on shuffled SNR                    NaN                        NaN                 NaN               NaN                      NaN
+NEW-radio GAR >= 80 % P0 plain LDA (paper baseline)                       0.36                       4.88                0.15              0.31                     2.44
+                      P1 no transfer (same estimator)                     0.07                       0.88                0.04              0.12                     0.81
+                      P2 drift removal only (V)                           0.03                       0.38                0.16              0.08                     1.56
+                      P3 SNR reference only (b)                           0.00                       0.00                0.06              0.10                     1.00
+                      P4 PROPOSED: V + b                                  0.03                       0.38                0.09              0.04                     0.81
+                      K1 control: random directions + b                   0.17                       1.25                0.19              0.17                     1.56
+                      K2 control: V + b on shuffled SNR                   0.05                       0.75                0.14              0.08                     1.38
+NEW-radio GAR >= 75 % P0 plain LDA (paper baseline)                       0.00                       0.00                0.04              0.04                     0.50
+                      P1 no transfer (same estimator)                     0.00                       0.00                0.01              0.02                     0.19
+                      P2 drift removal only (V)                           0.01                       0.12                0.03              0.02                     0.19
+                      P3 SNR reference only (b)                           0.00                       0.00                0.04              0.06                     0.62
+                      P4 PROPOSED: V + b                                  0.00                       0.00                0.03              0.02                     0.19
+                      K1 control: random directions + b                   0.17                       1.25                0.19              0.17                     1.56
+                      K2 control: V + b on shuffled SNR                   0.01                       0.12                0.03              0.02                     0.19
+
+=== E18 [UNTOUCHED | confirmation split | 256 packets] (b) SAME GAR for NEW radios: lowest attack acceptance (%) (nan = GAR not reachable) ===
+                                                         stranger -> any radio  stranger -> closest radio  known -> new radio  new -> new radio  look-alike -> new radio
+NEW-radio GAR >= 85 % P0 plain LDA (paper baseline)                        NaN                        NaN                 NaN               NaN                      NaN
+                      P1 no transfer (same estimator)                      NaN                        NaN                 NaN               NaN                      NaN
+                      P2 drift removal only (V)                            NaN                        NaN                 NaN               NaN                      NaN
+                      P3 SNR reference only (b)                            NaN                        NaN                 NaN               NaN                      NaN
+                      P4 PROPOSED: V + b                                   NaN                        NaN                 NaN               NaN                      NaN
+                      K1 control: random directions + b                    NaN                        NaN                 NaN               NaN                      NaN
+                      K2 control: V + b on shuffled SNR                    NaN                        NaN                 NaN               NaN                      NaN
+NEW-radio GAR >= 80 % P0 plain LDA (paper baseline)                       0.68                       8.31                0.27              0.24                     2.78
+                      P1 no transfer (same estimator)                     0.69                       8.00                0.33              0.29                     3.28
+                      P2 drift removal only (V)                           0.45                       5.62                0.44              0.51                     4.47
+                      P3 SNR reference only (b)                           0.67                       8.19                0.36              0.52                     4.03
+                      P4 PROPOSED: V + b                                  0.43                       5.25                0.20              0.12                     1.69
+                      K1 control: random directions + b                   1.29                      12.58                0.64              0.56                     4.44
+                      K2 control: V + b on shuffled SNR                   0.43                       5.38                0.24              0.26                     2.53
+NEW-radio GAR >= 75 % P0 plain LDA (paper baseline)                       0.30                       4.06                0.17              0.20                     2.16
+                      P1 no transfer (same estimator)                     0.20                       2.69                0.16              0.20                     1.97
+                      P2 drift removal only (V)                           0.28                       3.50                0.14              0.12                     1.38
+                      P3 SNR reference only (b)                           0.34                       4.25                0.24              0.42                     2.94
+                      P4 PROPOSED: V + b                                  0.30                       3.75                0.13              0.11                     1.22
+                      K1 control: random directions + b                   0.76                       8.45                0.24              0.30                     1.59
+                      K2 control: V + b on shuffled SNR                   0.29                       3.69                0.12              0.08                     1.13
+
+=== E18 [UNTOUCHED | confirmation split | 512 packets] (b) SAME GAR for NEW radios: lowest attack acceptance (%) (nan = GAR not reachable) ===
+                                                         stranger -> any radio  stranger -> closest radio  known -> new radio  new -> new radio  look-alike -> new radio
+NEW-radio GAR >= 85 % P0 plain LDA (paper baseline)                        NaN                        NaN                 NaN               NaN                      NaN
+                      P1 no transfer (same estimator)                      NaN                        NaN                 NaN               NaN                      NaN
+                      P2 drift removal only (V)                            NaN                        NaN                 NaN               NaN                      NaN
+                      P3 SNR reference only (b)                            NaN                        NaN                 NaN               NaN                      NaN
+                      P4 PROPOSED: V + b                                   NaN                        NaN                 NaN               NaN                      NaN
+                      K1 control: random directions + b                    NaN                        NaN                 NaN               NaN                      NaN
+                      K2 control: V + b on shuffled SNR                    NaN                        NaN                 NaN               NaN                      NaN
+NEW-radio GAR >= 80 % P0 plain LDA (paper baseline)                       0.34                       4.62                0.11              0.27                     1.62
+                      P1 no transfer (same estimator)                     0.28                       3.76                0.27              0.54                     3.44
+                      P2 drift removal only (V)                            NaN                        NaN                 NaN               NaN                      NaN
+                      P3 SNR reference only (b)                           0.38                       4.63                0.33              0.73                     4.26
+                      P4 PROPOSED: V + b                                  0.28                       3.63                0.12              0.08                     0.94
+                      K1 control: random directions + b                   1.13                      10.28                1.00              1.00                     8.63
+                      K2 control: V + b on shuffled SNR                    NaN                        NaN                 NaN               NaN                      NaN
+NEW-radio GAR >= 75 % P0 plain LDA (paper baseline)                       0.20                       2.75                0.01              0.08                     0.31
+                      P1 no transfer (same estimator)                     0.12                       1.62                0.07              0.06                     0.69
+                      P2 drift removal only (V)                           0.15                       2.12                0.08              0.04                     0.44
+                      P3 SNR reference only (b)                           0.27                       3.38                0.17              0.33                     2.07
+                      P4 PROPOSED: V + b                                  0.18                       2.50                0.08              0.04                     0.50
+                      K1 control: random directions + b                   0.48                       5.63                0.31              0.52                     2.94
+                      K2 control: V + b on shuffled SNR                   0.17                       2.38                0.07              0.04                     0.44
+
+The method is supported if P4 beats P0/P1, if BOTH parts (P2, P3) contribute, and if the controls K1/K2 do NOT reach P4.

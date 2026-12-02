@@ -1,0 +1,9 @@
+=== P4. UNKNOWN-DEVICE DETECTION — mean over 8 folds (%); threshold: <= 5 % of development strangers look registered (38 ft) ===
+                                     AUROC  AUROC_std  registered_known  stranger_guest  registered_decisions  stranger_decisions
+test       score                                                                                                                 
+S3 8-56 ft U1 LDA Mahalanobis (A3c)  93.88       4.27             82.31           78.70                  2844                 474
+           U2 LDA Mahalanobis + EVT  91.91       6.57             82.14           84.11                  2844                 474
+           U3 NCA prototypes + EVT   70.89      18.63             36.11           79.11                  2844                 474
+S3b 62 ft  U1 LDA Mahalanobis (A3c)  52.52      17.69              7.59          100.00                   540                  90
+           U2 LDA Mahalanobis + EVT  50.00      15.51             50.55           50.00                   540                  90
+           U3 NCA prototypes + EVT   49.08      10.04              0.18          100.00                   540                  90

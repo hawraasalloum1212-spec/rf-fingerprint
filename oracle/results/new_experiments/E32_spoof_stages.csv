@@ -1,0 +1,601 @@
+split,fold,copied,stage,rejected
+paper split,0,no copy,1 CFO,61.57635467980296
+paper split,0,no copy,2 + LO,78.57142857142856
+paper split,0,no copy,3 + IQ,93.22660098522168
+paper split,0,CFO,1 CFO,0.0
+paper split,0,CFO,2 + LO,24.261083743842367
+paper split,0,CFO,3 + IQ,81.28078817733989
+paper split,0,IQ + LO,1 CFO,61.57635467980296
+paper split,0,IQ + LO,2 + LO,63.669950738916256
+paper split,0,IQ + LO,3 + IQ,67.36453201970444
+paper split,0,CFO + IQ + LO,1 CFO,0.0
+paper split,0,CFO + IQ + LO,2 + LO,0.0
+paper split,0,CFO + IQ + LO,3 + IQ,1.724137931034483
+paper split,0,all traits,1 CFO,0.0
+paper split,0,all traits,2 + LO,0.0
+paper split,0,all traits,3 + IQ,1.724137931034483
+paper split,1,no copy,1 CFO,47.738095238095234
+paper split,1,no copy,2 + LO,73.09523809523809
+paper split,1,no copy,3 + IQ,95.83333333333333
+paper split,1,CFO,1 CFO,0.0
+paper split,1,CFO,2 + LO,33.69047619047619
+paper split,1,CFO,3 + IQ,88.45238095238095
+paper split,1,IQ + LO,1 CFO,47.738095238095234
+paper split,1,IQ + LO,2 + LO,49.04761904761905
+paper split,1,IQ + LO,3 + IQ,51.42857142857142
+paper split,1,CFO + IQ + LO,1 CFO,0.0
+paper split,1,CFO + IQ + LO,2 + LO,0.0
+paper split,1,CFO + IQ + LO,3 + IQ,0.0
+paper split,1,all traits,1 CFO,0.0
+paper split,1,all traits,2 + LO,0.0
+paper split,1,all traits,3 + IQ,0.0
+paper split,2,no copy,1 CFO,15.714285714285717
+paper split,2,no copy,2 + LO,51.40394088669951
+paper split,2,no copy,3 + IQ,90.7224958949097
+paper split,2,CFO,1 CFO,0.0
+paper split,2,CFO,2 + LO,35.36535303776683
+paper split,2,CFO,3 + IQ,87.33990147783251
+paper split,2,IQ + LO,1 CFO,15.714285714285717
+paper split,2,IQ + LO,2 + LO,17.76272577996716
+paper split,2,IQ + LO,3 + IQ,23.817733990147786
+paper split,2,CFO + IQ + LO,1 CFO,0.0
+paper split,2,CFO + IQ + LO,2 + LO,0.0
+paper split,2,CFO + IQ + LO,3 + IQ,1.724137931034483
+paper split,2,all traits,1 CFO,0.0
+paper split,2,all traits,2 + LO,0.0
+paper split,2,all traits,3 + IQ,1.724137931034483
+paper split,3,no copy,1 CFO,29.872448979591837
+paper split,3,no copy,2 + LO,67.52551020408163
+paper split,3,no copy,3 + IQ,98.21428571428571
+paper split,3,CFO,1 CFO,0.0
+paper split,3,CFO,2 + LO,43.163265306122454
+paper split,3,CFO,3 + IQ,90.5952380952381
+paper split,3,IQ + LO,1 CFO,29.872448979591837
+paper split,3,IQ + LO,2 + LO,30.51020408163265
+paper split,3,IQ + LO,3 + IQ,31.77721088435374
+paper split,3,CFO + IQ + LO,1 CFO,0.0
+paper split,3,CFO + IQ + LO,2 + LO,0.0
+paper split,3,CFO + IQ + LO,3 + IQ,0.0
+paper split,3,all traits,1 CFO,0.0
+paper split,3,all traits,2 + LO,0.0
+paper split,3,all traits,3 + IQ,0.0
+paper split,4,no copy,1 CFO,44.523809523809526
+paper split,4,no copy,2 + LO,71.66666666666667
+paper split,4,no copy,3 + IQ,100.0
+paper split,4,CFO,1 CFO,0.0
+paper split,4,CFO,2 + LO,35.95238095238095
+paper split,4,CFO,3 + IQ,97.14285714285715
+paper split,4,IQ + LO,1 CFO,44.523809523809526
+paper split,4,IQ + LO,2 + LO,46.54761904761905
+paper split,4,IQ + LO,3 + IQ,50.95238095238096
+paper split,4,CFO + IQ + LO,1 CFO,0.0
+paper split,4,CFO + IQ + LO,2 + LO,0.0
+paper split,4,CFO + IQ + LO,3 + IQ,0.0
+paper split,4,all traits,1 CFO,0.0
+paper split,4,all traits,2 + LO,0.0
+paper split,4,all traits,3 + IQ,0.0
+paper split,5,no copy,1 CFO,72.73809523809524
+paper split,5,no copy,2 + LO,86.66666666666666
+paper split,5,no copy,3 + IQ,97.14285714285714
+paper split,5,CFO,1 CFO,0.0
+paper split,5,CFO,2 + LO,42.881773399014776
+paper split,5,CFO,3 + IQ,90.8456486042693
+paper split,5,IQ + LO,1 CFO,72.73809523809524
+paper split,5,IQ + LO,2 + LO,73.69047619047619
+paper split,5,IQ + LO,3 + IQ,78.6904761904762
+paper split,5,CFO + IQ + LO,1 CFO,0.0
+paper split,5,CFO + IQ + LO,2 + LO,0.0
+paper split,5,CFO + IQ + LO,3 + IQ,15.172413793103454
+paper split,5,all traits,1 CFO,0.0
+paper split,5,all traits,2 + LO,0.0
+paper split,5,all traits,3 + IQ,15.172413793103454
+paper split,6,no copy,1 CFO,60.5952380952381
+paper split,6,no copy,2 + LO,77.02380952380953
+paper split,6,no copy,3 + IQ,93.57142857142857
+paper split,6,CFO,1 CFO,0.0
+paper split,6,CFO,2 + LO,32.142857142857146
+paper split,6,CFO,3 + IQ,77.38095238095238
+paper split,6,IQ + LO,1 CFO,60.5952380952381
+paper split,6,IQ + LO,2 + LO,62.85714285714287
+paper split,6,IQ + LO,3 + IQ,65.35714285714286
+paper split,6,CFO + IQ + LO,1 CFO,0.0
+paper split,6,CFO + IQ + LO,2 + LO,3.3333333333333335
+paper split,6,CFO + IQ + LO,3 + IQ,10.0
+paper split,6,all traits,1 CFO,0.0
+paper split,6,all traits,2 + LO,3.3333333333333335
+paper split,6,all traits,3 + IQ,10.0
+paper split,7,no copy,1 CFO,25.127551020408163
+paper split,7,no copy,2 + LO,92.6152357494722
+paper split,7,no copy,3 + IQ,100.0
+paper split,7,CFO,1 CFO,1.724137931034483
+paper split,7,CFO,2 + LO,60.38441238564391
+paper split,7,CFO,3 + IQ,94.89795918367348
+paper split,7,IQ + LO,1 CFO,25.127551020408163
+paper split,7,IQ + LO,2 + LO,28.75615763546798
+paper split,7,IQ + LO,3 + IQ,35.582336382829
+paper split,7,CFO + IQ + LO,1 CFO,1.724137931034483
+paper split,7,CFO + IQ + LO,2 + LO,3.448275862068966
+paper split,7,CFO + IQ + LO,3 + IQ,6.896551724137932
+paper split,7,all traits,1 CFO,1.724137931034483
+paper split,7,all traits,2 + LO,3.448275862068966
+paper split,7,all traits,3 + IQ,6.896551724137932
+paper split,8,no copy,1 CFO,25.71428571428571
+paper split,8,no copy,2 + LO,61.38341543513957
+paper split,8,no copy,3 + IQ,85.77175697865354
+paper split,8,CFO,1 CFO,0.0
+paper split,8,CFO,2 + LO,34.462233169129725
+paper split,8,CFO,3 + IQ,77.23727422003284
+paper split,8,IQ + LO,1 CFO,25.71428571428571
+paper split,8,IQ + LO,2 + LO,30.192939244663382
+paper split,8,IQ + LO,3 + IQ,33.797208538587846
+paper split,8,CFO + IQ + LO,1 CFO,0.0
+paper split,8,CFO + IQ + LO,2 + LO,0.0
+paper split,8,CFO + IQ + LO,3 + IQ,5.057471264367815
+paper split,8,all traits,1 CFO,0.0
+paper split,8,all traits,2 + LO,0.0
+paper split,8,all traits,3 + IQ,5.057471264367815
+paper split,9,no copy,1 CFO,29.99178981937603
+paper split,9,no copy,2 + LO,75.63628899835795
+paper split,9,no copy,3 + IQ,97.26190476190476
+paper split,9,CFO,1 CFO,1.724137931034483
+paper split,9,CFO,2 + LO,61.56814449917898
+paper split,9,CFO,3 + IQ,96.54761904761904
+paper split,9,IQ + LO,1 CFO,29.99178981937603
+paper split,9,IQ + LO,2 + LO,32.56157635467981
+paper split,9,IQ + LO,3 + IQ,40.369458128078826
+paper split,9,CFO + IQ + LO,1 CFO,1.724137931034483
+paper split,9,CFO + IQ + LO,2 + LO,3.448275862068966
+paper split,9,CFO + IQ + LO,3 + IQ,8.620689655172416
+paper split,9,all traits,1 CFO,1.724137931034483
+paper split,9,all traits,2 + LO,3.448275862068966
+paper split,9,all traits,3 + IQ,8.620689655172416
+paper split,10,no copy,1 CFO,22.02380952380953
+paper split,10,no copy,2 + LO,49.404761904761905
+paper split,10,no copy,3 + IQ,92.85714285714286
+paper split,10,CFO,1 CFO,0.0
+paper split,10,CFO,2 + LO,16.071428571428566
+paper split,10,CFO,3 + IQ,83.45238095238096
+paper split,10,IQ + LO,1 CFO,22.02380952380953
+paper split,10,IQ + LO,2 + LO,23.571428571428573
+paper split,10,IQ + LO,3 + IQ,27.02380952380953
+paper split,10,CFO + IQ + LO,1 CFO,0.0
+paper split,10,CFO + IQ + LO,2 + LO,0.0
+paper split,10,CFO + IQ + LO,3 + IQ,0.0
+paper split,10,all traits,1 CFO,0.0
+paper split,10,all traits,2 + LO,0.0
+paper split,10,all traits,3 + IQ,0.0
+paper split,11,no copy,1 CFO,23.690476190476193
+paper split,11,no copy,2 + LO,51.90476190476191
+paper split,11,no copy,3 + IQ,96.78571428571429
+paper split,11,CFO,1 CFO,0.0
+paper split,11,CFO,2 + LO,33.33333333333333
+paper split,11,CFO,3 + IQ,92.85714285714286
+paper split,11,IQ + LO,1 CFO,23.690476190476193
+paper split,11,IQ + LO,2 + LO,28.095238095238095
+paper split,11,IQ + LO,3 + IQ,32.142857142857146
+paper split,11,CFO + IQ + LO,1 CFO,0.0
+paper split,11,CFO + IQ + LO,2 + LO,5.0
+paper split,11,CFO + IQ + LO,3 + IQ,5.0
+paper split,11,all traits,1 CFO,0.0
+paper split,11,all traits,2 + LO,5.0
+paper split,11,all traits,3 + IQ,5.0
+paper split,12,no copy,1 CFO,30.0
+paper split,12,no copy,2 + LO,58.80952380952381
+paper split,12,no copy,3 + IQ,91.78571428571428
+paper split,12,CFO,1 CFO,0.0
+paper split,12,CFO,2 + LO,29.4047619047619
+paper split,12,CFO,3 + IQ,81.78571428571429
+paper split,12,IQ + LO,1 CFO,30.0
+paper split,12,IQ + LO,2 + LO,31.54761904761904
+paper split,12,IQ + LO,3 + IQ,39.64285714285713
+paper split,12,CFO + IQ + LO,1 CFO,0.0
+paper split,12,CFO + IQ + LO,2 + LO,0.0
+paper split,12,CFO + IQ + LO,3 + IQ,8.333333333333332
+paper split,12,all traits,1 CFO,0.0
+paper split,12,all traits,2 + LO,0.0
+paper split,12,all traits,3 + IQ,8.333333333333332
+paper split,13,no copy,1 CFO,17.118226600985217
+paper split,13,no copy,2 + LO,72.6847290640394
+paper split,13,no copy,3 + IQ,91.30952380952381
+paper split,13,CFO,1 CFO,1.7241379310344827
+paper split,13,CFO,2 + LO,69.07635467980296
+paper split,13,CFO,3 + IQ,88.92857142857143
+paper split,13,IQ + LO,1 CFO,17.118226600985217
+paper split,13,IQ + LO,2 + LO,18.226600985221676
+paper split,13,IQ + LO,3 + IQ,25.077996715927753
+paper split,13,CFO + IQ + LO,1 CFO,1.7241379310344827
+paper split,13,CFO + IQ + LO,2 + LO,1.7241379310344827
+paper split,13,CFO + IQ + LO,3 + IQ,6.896551724137931
+paper split,13,all traits,1 CFO,1.7241379310344827
+paper split,13,all traits,2 + LO,1.7241379310344827
+paper split,13,all traits,3 + IQ,6.896551724137931
+paper split,14,no copy,1 CFO,57.857142857142854
+paper split,14,no copy,2 + LO,75.0
+paper split,14,no copy,3 + IQ,96.9047619047619
+paper split,14,CFO,1 CFO,0.0
+paper split,14,CFO,2 + LO,31.54761904761904
+paper split,14,CFO,3 + IQ,83.92857142857143
+paper split,14,IQ + LO,1 CFO,57.857142857142854
+paper split,14,IQ + LO,2 + LO,58.57142857142856
+paper split,14,IQ + LO,3 + IQ,62.023809523809526
+paper split,14,CFO + IQ + LO,1 CFO,0.0
+paper split,14,CFO + IQ + LO,2 + LO,5.000000000000001
+paper split,14,CFO + IQ + LO,3 + IQ,6.666666666666667
+paper split,14,all traits,1 CFO,0.0
+paper split,14,all traits,2 + LO,5.000000000000001
+paper split,14,all traits,3 + IQ,6.666666666666667
+paper split,15,no copy,1 CFO,38.26530612244898
+paper split,15,no copy,2 + LO,79.97448979591837
+paper split,15,no copy,3 + IQ,95.59523809523809
+paper split,15,CFO,1 CFO,0.0
+paper split,15,CFO,2 + LO,49.57482993197279
+paper split,15,CFO,3 + IQ,94.03061224489797
+paper split,15,IQ + LO,1 CFO,38.26530612244898
+paper split,15,IQ + LO,2 + LO,42.585034013605444
+paper split,15,IQ + LO,3 + IQ,47.363945578231295
+paper split,15,CFO + IQ + LO,1 CFO,0.0
+paper split,15,CFO + IQ + LO,2 + LO,1.6666666666666667
+paper split,15,CFO + IQ + LO,3 + IQ,5.0
+paper split,15,all traits,1 CFO,0.0
+paper split,15,all traits,2 + LO,1.6666666666666667
+paper split,15,all traits,3 + IQ,5.0
+paper split,16,no copy,1 CFO,35.95238095238095
+paper split,16,no copy,2 + LO,68.45238095238096
+paper split,16,no copy,3 + IQ,98.09523809523809
+paper split,16,CFO,1 CFO,0.0
+paper split,16,CFO,2 + LO,38.45238095238095
+paper split,16,CFO,3 + IQ,93.21428571428571
+paper split,16,IQ + LO,1 CFO,35.95238095238095
+paper split,16,IQ + LO,2 + LO,40.95238095238095
+paper split,16,IQ + LO,3 + IQ,47.38095238095238
+paper split,16,CFO + IQ + LO,1 CFO,0.0
+paper split,16,CFO + IQ + LO,2 + LO,5.000000000000001
+paper split,16,CFO + IQ + LO,3 + IQ,6.666666666666667
+paper split,16,all traits,1 CFO,0.0
+paper split,16,all traits,2 + LO,5.000000000000001
+paper split,16,all traits,3 + IQ,6.666666666666667
+paper split,17,no copy,1 CFO,24.581280788177338
+paper split,17,no copy,2 + LO,72.23727422003284
+paper split,17,no copy,3 + IQ,98.21428571428571
+paper split,17,CFO,1 CFO,1.7241379310344827
+paper split,17,CFO,2 + LO,58.63300492610837
+paper split,17,CFO,3 + IQ,95.59523809523809
+paper split,17,IQ + LO,1 CFO,24.581280788177338
+paper split,17,IQ + LO,2 + LO,27.126436781609193
+paper split,17,IQ + LO,3 + IQ,35.11904761904762
+paper split,17,CFO + IQ + LO,1 CFO,1.7241379310344827
+paper split,17,CFO + IQ + LO,2 + LO,3.4482758620689653
+paper split,17,CFO + IQ + LO,3 + IQ,8.620689655172413
+paper split,17,all traits,1 CFO,1.7241379310344827
+paper split,17,all traits,2 + LO,3.4482758620689653
+paper split,17,all traits,3 + IQ,8.620689655172413
+paper split,18,no copy,1 CFO,25.467687074829932
+paper split,18,no copy,2 + LO,67.32142857142858
+paper split,18,no copy,3 + IQ,93.57142857142857
+paper split,18,CFO,1 CFO,0.0
+paper split,18,CFO,2 + LO,21.27551020408163
+paper split,18,CFO,3 + IQ,84.79591836734694
+paper split,18,IQ + LO,1 CFO,25.467687074829932
+paper split,18,IQ + LO,2 + LO,27.61054421768707
+paper split,18,IQ + LO,3 + IQ,33.197278911564624
+paper split,18,CFO + IQ + LO,1 CFO,0.0
+paper split,18,CFO + IQ + LO,2 + LO,0.0
+paper split,18,CFO + IQ + LO,3 + IQ,0.0
+paper split,18,all traits,1 CFO,0.0
+paper split,18,all traits,2 + LO,0.0
+paper split,18,all traits,3 + IQ,0.0
+paper split,19,no copy,1 CFO,92.38095238095238
+paper split,19,no copy,2 + LO,99.16666666666666
+paper split,19,no copy,3 + IQ,100.0
+paper split,19,CFO,1 CFO,0.0
+paper split,19,CFO,2 + LO,30.324302134646963
+paper split,19,CFO,3 + IQ,93.64942528735632
+paper split,19,IQ + LO,1 CFO,92.38095238095238
+paper split,19,IQ + LO,2 + LO,94.04761904761905
+paper split,19,IQ + LO,3 + IQ,95.35714285714285
+paper split,19,CFO + IQ + LO,1 CFO,0.0
+paper split,19,CFO + IQ + LO,2 + LO,0.0
+paper split,19,CFO + IQ + LO,3 + IQ,6.839080459770116
+paper split,19,all traits,1 CFO,0.0
+paper split,19,all traits,2 + LO,0.0
+paper split,19,all traits,3 + IQ,6.839080459770116
+confirmation split,0,no copy,1 CFO,69.33497536945814
+confirmation split,0,no copy,2 + LO,85.7142857142857
+confirmation split,0,no copy,3 + IQ,96.55172413793103
+confirmation split,0,CFO,1 CFO,0.0
+confirmation split,0,CFO,2 + LO,35.960591133004925
+confirmation split,0,CFO,3 + IQ,88.66995073891626
+confirmation split,0,IQ + LO,1 CFO,69.33497536945814
+confirmation split,0,IQ + LO,2 + LO,70.68965517241381
+confirmation split,0,IQ + LO,3 + IQ,73.27586206896554
+confirmation split,0,CFO + IQ + LO,1 CFO,0.0
+confirmation split,0,CFO + IQ + LO,2 + LO,1.724137931034483
+confirmation split,0,CFO + IQ + LO,3 + IQ,10.344827586206899
+confirmation split,0,all traits,1 CFO,0.0
+confirmation split,0,all traits,2 + LO,1.724137931034483
+confirmation split,0,all traits,3 + IQ,10.344827586206899
+confirmation split,1,no copy,1 CFO,52.85714285714286
+confirmation split,1,no copy,2 + LO,79.52380952380952
+confirmation split,1,no copy,3 + IQ,96.07142857142857
+confirmation split,1,CFO,1 CFO,0.0
+confirmation split,1,CFO,2 + LO,33.095238095238095
+confirmation split,1,CFO,3 + IQ,88.92857142857143
+confirmation split,1,IQ + LO,1 CFO,52.85714285714286
+confirmation split,1,IQ + LO,2 + LO,53.80952380952381
+confirmation split,1,IQ + LO,3 + IQ,57.50000000000001
+confirmation split,1,CFO + IQ + LO,1 CFO,0.0
+confirmation split,1,CFO + IQ + LO,2 + LO,0.0
+confirmation split,1,CFO + IQ + LO,3 + IQ,1.6666666666666667
+confirmation split,1,all traits,1 CFO,0.0
+confirmation split,1,all traits,2 + LO,0.0
+confirmation split,1,all traits,3 + IQ,1.6666666666666667
+confirmation split,2,no copy,1 CFO,18.468801313628898
+confirmation split,2,no copy,2 + LO,57.57389162561576
+confirmation split,2,no copy,3 + IQ,93.74794745484401
+confirmation split,2,CFO,1 CFO,0.0
+confirmation split,2,CFO,2 + LO,36.568144499178985
+confirmation split,2,CFO,3 + IQ,92.4055829228243
+confirmation split,2,IQ + LO,1 CFO,18.468801313628898
+confirmation split,2,IQ + LO,2 + LO,21.231527093596057
+confirmation split,2,IQ + LO,3 + IQ,32.5328407224959
+confirmation split,2,CFO + IQ + LO,1 CFO,0.0
+confirmation split,2,CFO + IQ + LO,2 + LO,0.0
+confirmation split,2,CFO + IQ + LO,3 + IQ,3.390804597701149
+confirmation split,2,all traits,1 CFO,0.0
+confirmation split,2,all traits,2 + LO,0.0
+confirmation split,2,all traits,3 + IQ,3.390804597701149
+confirmation split,3,no copy,1 CFO,44.438775510204074
+confirmation split,3,no copy,2 + LO,80.35714285714286
+confirmation split,3,no copy,3 + IQ,99.8809523809524
+confirmation split,3,CFO,1 CFO,0.0
+confirmation split,3,CFO,2 + LO,57.610544217687064
+confirmation split,3,CFO,3 + IQ,98.68197278911565
+confirmation split,3,IQ + LO,1 CFO,44.438775510204074
+confirmation split,3,IQ + LO,2 + LO,46.904761904761905
+confirmation split,3,IQ + LO,3 + IQ,54.46428571428571
+confirmation split,3,CFO + IQ + LO,1 CFO,0.0
+confirmation split,3,CFO + IQ + LO,2 + LO,1.7857142857142856
+confirmation split,3,CFO + IQ + LO,3 + IQ,10.47619047619048
+confirmation split,3,all traits,1 CFO,0.0
+confirmation split,3,all traits,2 + LO,1.7857142857142856
+confirmation split,3,all traits,3 + IQ,10.47619047619048
+confirmation split,4,no copy,1 CFO,49.76190476190476
+confirmation split,4,no copy,2 + LO,73.80952380952381
+confirmation split,4,no copy,3 + IQ,100.0
+confirmation split,4,CFO,1 CFO,0.0
+confirmation split,4,CFO,2 + LO,35.476190476190474
+confirmation split,4,CFO,3 + IQ,97.85714285714285
+confirmation split,4,IQ + LO,1 CFO,49.76190476190476
+confirmation split,4,IQ + LO,2 + LO,53.57142857142857
+confirmation split,4,IQ + LO,3 + IQ,60.238095238095234
+confirmation split,4,CFO + IQ + LO,1 CFO,0.0
+confirmation split,4,CFO + IQ + LO,2 + LO,0.0
+confirmation split,4,CFO + IQ + LO,3 + IQ,1.6666666666666667
+confirmation split,4,all traits,1 CFO,0.0
+confirmation split,4,all traits,2 + LO,0.0
+confirmation split,4,all traits,3 + IQ,1.6666666666666667
+confirmation split,5,no copy,1 CFO,75.0
+confirmation split,5,no copy,2 + LO,90.11904761904762
+confirmation split,5,no copy,3 + IQ,97.14285714285714
+confirmation split,5,CFO,1 CFO,0.0
+confirmation split,5,CFO,2 + LO,41.42446633825944
+confirmation split,5,CFO,3 + IQ,91.46551724137932
+confirmation split,5,IQ + LO,1 CFO,75.0
+confirmation split,5,IQ + LO,2 + LO,75.59523809523809
+confirmation split,5,IQ + LO,3 + IQ,80.5952380952381
+confirmation split,5,CFO + IQ + LO,1 CFO,0.0
+confirmation split,5,CFO + IQ + LO,2 + LO,0.0
+confirmation split,5,CFO + IQ + LO,3 + IQ,16.896551724137936
+confirmation split,5,all traits,1 CFO,0.0
+confirmation split,5,all traits,2 + LO,0.0
+confirmation split,5,all traits,3 + IQ,16.896551724137936
+confirmation split,6,no copy,1 CFO,71.42857142857143
+confirmation split,6,no copy,2 + LO,88.33333333333334
+confirmation split,6,no copy,3 + IQ,99.8809523809524
+confirmation split,6,CFO,1 CFO,10.000000000000002
+confirmation split,6,CFO,2 + LO,61.78571428571429
+confirmation split,6,CFO,3 + IQ,94.88095238095238
+confirmation split,6,IQ + LO,1 CFO,71.42857142857143
+confirmation split,6,IQ + LO,2 + LO,74.76190476190474
+confirmation split,6,IQ + LO,3 + IQ,76.90476190476191
+confirmation split,6,CFO + IQ + LO,1 CFO,10.000000000000002
+confirmation split,6,CFO + IQ + LO,2 + LO,13.333333333333336
+confirmation split,6,CFO + IQ + LO,3 + IQ,16.666666666666668
+confirmation split,6,all traits,1 CFO,10.000000000000002
+confirmation split,6,all traits,2 + LO,13.333333333333336
+confirmation split,6,all traits,3 + IQ,16.666666666666668
+confirmation split,7,no copy,1 CFO,63.019000703729766
+confirmation split,7,no copy,2 + LO,100.0
+confirmation split,7,no copy,3 + IQ,100.0
+confirmation split,7,CFO,1 CFO,1.724137931034483
+confirmation split,7,CFO,2 + LO,90.05102040816327
+confirmation split,7,CFO,3 + IQ,99.74489795918367
+confirmation split,7,IQ + LO,1 CFO,63.019000703729766
+confirmation split,7,IQ + LO,2 + LO,66.90270935960591
+confirmation split,7,IQ + LO,3 + IQ,76.67575650950036
+confirmation split,7,CFO + IQ + LO,1 CFO,1.724137931034483
+confirmation split,7,CFO + IQ + LO,2 + LO,5.172413793103448
+confirmation split,7,CFO + IQ + LO,3 + IQ,19.21182266009852
+confirmation split,7,all traits,1 CFO,1.724137931034483
+confirmation split,7,all traits,2 + LO,5.172413793103448
+confirmation split,7,all traits,3 + IQ,19.21182266009852
+confirmation split,8,no copy,1 CFO,30.940065681444995
+confirmation split,8,no copy,2 + LO,63.185550082101805
+confirmation split,8,no copy,3 + IQ,89.07224958949097
+confirmation split,8,CFO,1 CFO,0.0
+confirmation split,8,CFO,2 + LO,36.662561576354676
+confirmation split,8,CFO,3 + IQ,79.91789819376027
+confirmation split,8,IQ + LO,1 CFO,30.940065681444995
+confirmation split,8,IQ + LO,2 + LO,36.51888341543514
+confirmation split,8,IQ + LO,3 + IQ,40.27504105090311
+confirmation split,8,CFO + IQ + LO,1 CFO,0.0
+confirmation split,8,CFO + IQ + LO,2 + LO,3.390804597701149
+confirmation split,8,CFO + IQ + LO,3 + IQ,5.057471264367815
+confirmation split,8,all traits,1 CFO,0.0
+confirmation split,8,all traits,2 + LO,3.390804597701149
+confirmation split,8,all traits,3 + IQ,5.057471264367815
+confirmation split,9,no copy,1 CFO,36.231527093596064
+confirmation split,9,no copy,2 + LO,81.28899835796388
+confirmation split,9,no copy,3 + IQ,99.64285714285714
+confirmation split,9,CFO,1 CFO,1.724137931034483
+confirmation split,9,CFO,2 + LO,68.45238095238095
+confirmation split,9,CFO,3 + IQ,97.5
+confirmation split,9,IQ + LO,1 CFO,36.231527093596064
+confirmation split,9,IQ + LO,2 + LO,39.166666666666664
+confirmation split,9,IQ + LO,3 + IQ,49.39655172413793
+confirmation split,9,CFO + IQ + LO,1 CFO,1.724137931034483
+confirmation split,9,CFO + IQ + LO,2 + LO,5.172413793103448
+confirmation split,9,CFO + IQ + LO,3 + IQ,8.620689655172416
+confirmation split,9,all traits,1 CFO,1.724137931034483
+confirmation split,9,all traits,2 + LO,5.172413793103448
+confirmation split,9,all traits,3 + IQ,8.620689655172416
+confirmation split,10,no copy,1 CFO,33.80952380952381
+confirmation split,10,no copy,2 + LO,56.785714285714285
+confirmation split,10,no copy,3 + IQ,97.73809523809524
+confirmation split,10,CFO,1 CFO,0.0
+confirmation split,10,CFO,2 + LO,26.785714285714285
+confirmation split,10,CFO,3 + IQ,91.42857142857143
+confirmation split,10,IQ + LO,1 CFO,33.80952380952381
+confirmation split,10,IQ + LO,2 + LO,34.642857142857146
+confirmation split,10,IQ + LO,3 + IQ,39.523809523809526
+confirmation split,10,CFO + IQ + LO,1 CFO,0.0
+confirmation split,10,CFO + IQ + LO,2 + LO,0.0
+confirmation split,10,CFO + IQ + LO,3 + IQ,0.0
+confirmation split,10,all traits,1 CFO,0.0
+confirmation split,10,all traits,2 + LO,0.0
+confirmation split,10,all traits,3 + IQ,0.0
+confirmation split,11,no copy,1 CFO,39.166666666666664
+confirmation split,11,no copy,2 + LO,67.85714285714285
+confirmation split,11,no copy,3 + IQ,99.64285714285714
+confirmation split,11,CFO,1 CFO,0.0
+confirmation split,11,CFO,2 + LO,48.80952380952381
+confirmation split,11,CFO,3 + IQ,98.33333333333334
+confirmation split,11,IQ + LO,1 CFO,39.166666666666664
+confirmation split,11,IQ + LO,2 + LO,45.952380952380956
+confirmation split,11,IQ + LO,3 + IQ,51.30952380952382
+confirmation split,11,CFO + IQ + LO,1 CFO,0.0
+confirmation split,11,CFO + IQ + LO,2 + LO,8.333333333333332
+confirmation split,11,CFO + IQ + LO,3 + IQ,11.666666666666666
+confirmation split,11,all traits,1 CFO,0.0
+confirmation split,11,all traits,2 + LO,8.333333333333332
+confirmation split,11,all traits,3 + IQ,11.666666666666666
+confirmation split,12,no copy,1 CFO,35.714285714285715
+confirmation split,12,no copy,2 + LO,62.38095238095237
+confirmation split,12,no copy,3 + IQ,94.52380952380952
+confirmation split,12,CFO,1 CFO,0.0
+confirmation split,12,CFO,2 + LO,34.28571428571428
+confirmation split,12,CFO,3 + IQ,84.28571428571428
+confirmation split,12,IQ + LO,1 CFO,35.714285714285715
+confirmation split,12,IQ + LO,2 + LO,36.547619047619044
+confirmation split,12,IQ + LO,3 + IQ,42.97619047619047
+confirmation split,12,CFO + IQ + LO,1 CFO,0.0
+confirmation split,12,CFO + IQ + LO,2 + LO,0.0
+confirmation split,12,CFO + IQ + LO,3 + IQ,6.666666666666667
+confirmation split,12,all traits,1 CFO,0.0
+confirmation split,12,all traits,2 + LO,0.0
+confirmation split,12,all traits,3 + IQ,6.666666666666667
+confirmation split,13,no copy,1 CFO,23.854679802955665
+confirmation split,13,no copy,2 + LO,81.66666666666667
+confirmation split,13,no copy,3 + IQ,96.07142857142857
+confirmation split,13,CFO,1 CFO,1.7241379310344827
+confirmation split,13,CFO,2 + LO,74.86863711001642
+confirmation split,13,CFO,3 + IQ,95.35714285714285
+confirmation split,13,IQ + LO,1 CFO,23.854679802955665
+confirmation split,13,IQ + LO,2 + LO,28.32512315270936
+confirmation split,13,IQ + LO,3 + IQ,40.13546798029557
+confirmation split,13,CFO + IQ + LO,1 CFO,1.7241379310344827
+confirmation split,13,CFO + IQ + LO,2 + LO,3.4482758620689653
+confirmation split,13,CFO + IQ + LO,3 + IQ,8.620689655172413
+confirmation split,13,all traits,1 CFO,1.7241379310344827
+confirmation split,13,all traits,2 + LO,3.4482758620689653
+confirmation split,13,all traits,3 + IQ,8.620689655172413
+confirmation split,14,no copy,1 CFO,66.19047619047619
+confirmation split,14,no copy,2 + LO,86.19047619047619
+confirmation split,14,no copy,3 + IQ,100.0
+confirmation split,14,CFO,1 CFO,10.000000000000002
+confirmation split,14,CFO,2 + LO,55.952380952380956
+confirmation split,14,CFO,3 + IQ,91.54761904761905
+confirmation split,14,IQ + LO,1 CFO,66.19047619047619
+confirmation split,14,IQ + LO,2 + LO,67.85714285714286
+confirmation split,14,IQ + LO,3 + IQ,75.35714285714286
+confirmation split,14,CFO + IQ + LO,1 CFO,10.000000000000002
+confirmation split,14,CFO + IQ + LO,2 + LO,10.000000000000002
+confirmation split,14,CFO + IQ + LO,3 + IQ,15.000000000000005
+confirmation split,14,all traits,1 CFO,10.000000000000002
+confirmation split,14,all traits,2 + LO,10.000000000000002
+confirmation split,14,all traits,3 + IQ,15.000000000000005
+confirmation split,15,no copy,1 CFO,51.74319727891156
+confirmation split,15,no copy,2 + LO,87.3809523809524
+confirmation split,15,no copy,3 + IQ,99.52380952380952
+confirmation split,15,CFO,1 CFO,0.0
+confirmation split,15,CFO,2 + LO,71.53911564625852
+confirmation split,15,CFO,3 + IQ,98.92006802721089
+confirmation split,15,IQ + LO,1 CFO,51.74319727891156
+confirmation split,15,IQ + LO,2 + LO,59.80442176870749
+confirmation split,15,IQ + LO,3 + IQ,63.103741496598644
+confirmation split,15,CFO + IQ + LO,1 CFO,0.0
+confirmation split,15,CFO + IQ + LO,2 + LO,3.3333333333333335
+confirmation split,15,CFO + IQ + LO,3 + IQ,12.023809523809526
+confirmation split,15,all traits,1 CFO,0.0
+confirmation split,15,all traits,2 + LO,3.3333333333333335
+confirmation split,15,all traits,3 + IQ,12.023809523809526
+confirmation split,16,no copy,1 CFO,49.404761904761905
+confirmation split,16,no copy,2 + LO,76.78571428571429
+confirmation split,16,no copy,3 + IQ,99.76190476190476
+confirmation split,16,CFO,1 CFO,0.0
+confirmation split,16,CFO,2 + LO,46.666666666666664
+confirmation split,16,CFO,3 + IQ,97.73809523809524
+confirmation split,16,IQ + LO,1 CFO,49.404761904761905
+confirmation split,16,IQ + LO,2 + LO,54.76190476190476
+confirmation split,16,IQ + LO,3 + IQ,64.64285714285714
+confirmation split,16,CFO + IQ + LO,1 CFO,0.0
+confirmation split,16,CFO + IQ + LO,2 + LO,8.333333333333332
+confirmation split,16,CFO + IQ + LO,3 + IQ,10.000000000000002
+confirmation split,16,all traits,1 CFO,0.0
+confirmation split,16,all traits,2 + LO,8.333333333333332
+confirmation split,16,all traits,3 + IQ,10.000000000000002
+confirmation split,17,no copy,1 CFO,43.11165845648604
+confirmation split,17,no copy,2 + LO,86.78571428571428
+confirmation split,17,no copy,3 + IQ,100.0
+confirmation split,17,CFO,1 CFO,1.7241379310344827
+confirmation split,17,CFO,2 + LO,73.45238095238096
+confirmation split,17,CFO,3 + IQ,98.57142857142858
+confirmation split,17,IQ + LO,1 CFO,43.11165845648604
+confirmation split,17,IQ + LO,2 + LO,46.03448275862069
+confirmation split,17,IQ + LO,3 + IQ,63.300492610837445
+confirmation split,17,CFO + IQ + LO,1 CFO,1.7241379310344827
+confirmation split,17,CFO + IQ + LO,2 + LO,5.172413793103448
+confirmation split,17,CFO + IQ + LO,3 + IQ,18.735632183908052
+confirmation split,17,all traits,1 CFO,1.7241379310344827
+confirmation split,17,all traits,2 + LO,5.172413793103448
+confirmation split,17,all traits,3 + IQ,18.735632183908052
+confirmation split,18,no copy,1 CFO,35.00850340136054
+confirmation split,18,no copy,2 + LO,77.41496598639458
+confirmation split,18,no copy,3 + IQ,98.33333333333333
+confirmation split,18,CFO,1 CFO,0.0
+confirmation split,18,CFO,2 + LO,41.34353741496599
+confirmation split,18,CFO,3 + IQ,93.80952380952382
+confirmation split,18,IQ + LO,1 CFO,35.00850340136054
+confirmation split,18,IQ + LO,2 + LO,37.95068027210885
+confirmation split,18,IQ + LO,3 + IQ,43.53741496598639
+confirmation split,18,CFO + IQ + LO,1 CFO,0.0
+confirmation split,18,CFO + IQ + LO,2 + LO,0.0
+confirmation split,18,CFO + IQ + LO,3 + IQ,0.0
+confirmation split,18,all traits,1 CFO,0.0
+confirmation split,18,all traits,2 + LO,0.0
+confirmation split,18,all traits,3 + IQ,0.0
+confirmation split,19,no copy,1 CFO,94.64285714285715
+confirmation split,19,no copy,2 + LO,99.8809523809524
+confirmation split,19,no copy,3 + IQ,100.0
+confirmation split,19,CFO,1 CFO,0.0
+confirmation split,19,CFO,2 + LO,29.142036124794746
+confirmation split,19,CFO,3 + IQ,95.34482758620688
+confirmation split,19,IQ + LO,1 CFO,94.64285714285715
+confirmation split,19,IQ + LO,2 + LO,95.47619047619047
+confirmation split,19,IQ + LO,3 + IQ,97.26190476190474
+confirmation split,19,CFO + IQ + LO,1 CFO,0.0
+confirmation split,19,CFO + IQ + LO,2 + LO,0.0
+confirmation split,19,CFO + IQ + LO,3 + IQ,8.563218390804597
+confirmation split,19,all traits,1 CFO,0.0
+confirmation split,19,all traits,2 + LO,0.0
+confirmation split,19,all traits,3 + IQ,8.563218390804597

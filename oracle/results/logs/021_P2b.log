@@ -1,0 +1,15 @@
+=== P2b vs baseline at 5 matched genuine-acceptance levels (test, %) ===
+                        baseline_GAR  P2b_GAR  baseline_FAR  P2b_FAR FAR_difference_CI  P2b_better
+scenario val_GAR_level                                                                            
+S3       100.0                97.890   97.468         0.506    0.380  -0.225 to -0.042       False
+         97.9                 97.890   97.468         0.281    0.267  -0.070 to +0.028       False
+         95.8                 97.257   96.624         0.169    0.183  +0.000 to +0.042       False
+         93.8                 96.414   96.624         0.169    0.183  +0.000 to +0.042       False
+         91.7                 94.937   95.781         0.084    0.098  +0.000 to +0.042       False
+S2       100.0                95.579   95.579         0.021    0.021  +0.000 to +0.000       False
+         97.9                 91.895   91.895         0.021    0.021  +0.000 to +0.000       False
+         95.8                 89.684   89.684         0.021    0.021  +0.000 to +0.000       False
+         93.8                 88.842   88.842         0.014    0.014  +0.000 to +0.000       False
+         91.7                 88.526   88.526         0.014    0.014  +0.000 to +0.000       False
+
+P2b better at 0 of 10 levels -> NOT consistent: report as a minor observation, not a contribution

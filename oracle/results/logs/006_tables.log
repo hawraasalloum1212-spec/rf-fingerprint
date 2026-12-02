@@ -1,0 +1,64 @@
+=== PAPER TABLE: our method, TEST data (%), every choice and threshold from 38 ft ===
+                                                         representation classifier  frames    acc  acc 95% CI   prec    rec     f1    auc    eer    GAR   FAR  FAR_twin  decisions
+scenario                                                                                                                                                                          
+S1 same recording (paper's setting)   before filter (frame-aligned raw)        LDA      64  99.79  99.4-100.0  99.79  99.78  99.78  99.87   0.11  99.79  0.01      0.00        950
+S2 new recording, enrolled place     channel-free (filter + all traits)        LDA     128  98.42   97.0-99.5  98.49  98.43  98.43  99.91   0.52  95.58  0.02      0.00        950
+S3 never-enrolled distance           channel-free (filter + all traits)        LDA     256  97.26   94.9-99.2  97.51  97.25  97.27  99.77   1.08  97.89  0.37      0.84        474
+S3b 62 ft, never enrolled            channel-free (filter + all traits)        LDA     256  55.56   39.8-70.8  48.55  56.46  47.80  85.16  22.78  63.33  6.00     13.33         90
+
+=== TARGET CHECK ===
+scenario                      metric  value target  meets
+      S1                         acc  99.79   ≥ 90   True
+      S1                        prec  99.79   ≥ 90   True
+      S1                         rec  99.78   ≥ 90   True
+      S1                          f1  99.78   ≥ 90   True
+      S1                         auc  99.87   ≥ 90   True
+      S1                         eer   0.11   ≤ 10   True
+      S1                         FAR   0.01   ≤ 10   True
+      S1 FAR_twin (hardest attacker)   0.00   ≤ 10   True
+      S2                         acc  98.42   ≥ 90   True
+      S2                        prec  98.49   ≥ 90   True
+      S2                         rec  98.43   ≥ 90   True
+      S2                          f1  98.43   ≥ 90   True
+      S2                         auc  99.91   ≥ 90   True
+      S2                         eer   0.52   ≤ 10   True
+      S2                         FAR   0.02   ≤ 10   True
+      S2 FAR_twin (hardest attacker)   0.00   ≤ 10   True
+      S3                         acc  97.26   ≥ 90   True
+      S3                        prec  97.51   ≥ 90   True
+      S3                         rec  97.25   ≥ 90   True
+      S3                          f1  97.27   ≥ 90   True
+      S3                         auc  99.77   ≥ 90   True
+      S3                         eer   1.08   ≤ 10   True
+      S3                         FAR   0.37   ≤ 10   True
+      S3 FAR_twin (hardest attacker)   0.84   ≤ 10   True
+S1: 7/7 main targets met -> SOLVED
+S2: 7/7 main targets met -> SOLVED
+S3: 7/7 main targets met -> SOLVED
+
+=== COMPARISON WITH THE ORACLE CNN (accuracy, %) ===
+                            ORACLE CNN (your reproduction run)  our method (this notebook)
+S1 same recording                                        94.93                       99.79
+S2 new recording                                         28.86                       98.42
+S3 never-enrolled distance                                6.25                       97.26
+note: the CNN numbers come from ORACLE_Reproduction (R1, R2, R3); its split details differ slightly (R2 uses all distances, R3 one held-out distance set), so the comparison is per scenario, not per identical trial list.
+
+S3 accuracy per never-enrolled distance (%): {8: np.float64(100.0), 20: np.float64(100.0), 32: np.float64(100.0), 44: np.float64(100.0), 56: np.float64(85.6), 62: np.float64(55.6)}
+S3 accuracy per radio (%):
+3123D52    100.0
+3123D54    100.0
+3123D58     93.1
+3123D64    100.0
+3123D65     93.1
+3123D70    100.0
+3123D76    100.0
+3123D78    100.0
+3123D79     90.0
+3123D7B    100.0
+3123D7D     86.7
+3123D7E    100.0
+3123D80    100.0
+3123D89    100.0
+3123EFE    100.0
+3124E4A     93.1
+all tables and figures saved in /content/drive/MyDrive/ORACLE_Final

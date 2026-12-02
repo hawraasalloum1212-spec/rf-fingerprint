@@ -1,0 +1,16 @@
+H2 finished: 64 rows saved, 0 rounds failed
+
+=== H2. SESSION-LEVEL SECURITY — 256-packet windows, unknown attacker claims its closest identity; averaged over 16 attackers (%) ===
+split                           paper split                        confirmation split                       
+system                              S1 only S1 + S2 graph verifier            S1 only S1 + S2 graph verifier
+breach_within_1                       15.80                  11.30               5.09                   2.09
+genuine_lockout_after_1               11.34                  11.90              17.16                  21.70
+breach_within_3                       23.66                  19.30               8.37                   3.81
+genuine_lockout_after_3                3.74                   3.97               6.58                   8.63
+breach_within_5                       26.69                  23.48              11.66                   5.55
+genuine_lockout_after_5                1.12                   1.15               2.18                   3.17
+breach_within_10                      30.37                  29.46              20.43                  10.45
+genuine_lockout_after_10               0.00                   0.00               0.00                   0.04
+attacker_session_opened_2of3          16.05                  11.67               3.88                   1.56
+genuine_session_drop_per_window        8.75                   9.31              13.95                  18.64
+-> breach_within_N: chance an unknown look-alike gets in at least once in N tries; genuine_lockout_after_N: chance a real device fails N in a row.

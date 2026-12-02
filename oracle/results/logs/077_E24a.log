@@ -1,0 +1,19 @@
+frame period: 9600 samples | data subcarriers: 48
+resuming: 96
+pilot recordings: 96 | median frames: 207
+
+(1) share of variance that is BETWEEN radios (1 = pure identity, 0 = pure noise/distance), recording level:
+   average IQ (re)  — today's trait   0.715
+   average IQ (im)  — today's trait   0.337
+   profile SLOPE (re) — new           0.219
+   profile SLOPE (im) — new           0.269
+
+(2) physics fit eps_k = c0 + c1*k : median R^2 of the profile SHAPE explained = 0.055 | median |profile - its average| = 0.00142 vs |average| = 0.00157
+
+(3) identify the radio at 26 ft from centroids learned at 2 + 62 ft only (chance 6.25 %):
+   average IQ only (today's trait, 2 numbers)  : 31.2 %
+   profile slope only (new, 2 numbers)         : 3.1 %
+   average + slope (4 numbers)                 : 21.9 %
+   full profile SHAPE, average removed (96)  : 6.2 %
+
+GO if: the slope/shape has a high between-radio share (> ~0.5) AND identifies radios well above chance at the unseen distance.

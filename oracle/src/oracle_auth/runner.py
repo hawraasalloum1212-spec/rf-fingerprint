@@ -28,6 +28,7 @@ class Stage:
     outputs: list
     enabled: bool = True
     notebook_cells: list | None = None
+    requires: list | None = None
 
 
 def load_stages(stages_file: Path | None = None) -> list[Stage]:
@@ -92,7 +93,7 @@ def _install_figure_saver(fig_dir: Path, state: dict):
 
 
 def run(until: str | None = None, skip: list[str] | None = None, only_disabled: list[str] | None = None,
-        keep_going: bool = False, stages_file: Path | None = None, out_dir: Path | None = None) -> int:
+        only: list[str] | None = None, keep_going: bool = False, stages_file: Path | None = None, out_dir: Path | None = None) -> int:
     os.chdir(ROOT)
     out_dir = Path(out_dir or ROOT / "results")
     log_dir, fig_dir = out_dir / "logs", out_dir / "figures"
@@ -105,6 +106,18 @@ def run(until: str | None = None, skip: list[str] | None = None, only_disabled: 
         raise SystemExit(f"unknown stage {until!r}; see: python -m oracle_auth list")
     skip = set(skip or [])
     extra = set(only_disabled or [])
+    if only:                                   # the setup stages + the requested stages + what they require, in run order
+        unknown = [i for i in only if i not in ids]
+        if unknown:
+            raise SystemExit(f"unknown stage(s) {unknown}; see: python -m oracle_auth list")
+        want = set(only)
+        for s_ in stages:
+            if s_.id in want:
+                want |= set(s_.requires or [])
+        setup = {s_.id for s_ in stages if "/00_setup/" in s_.file}
+        keep = want | setup
+        skip |= {s_.id for s_ in stages if s_.id not in keep}
+        extra |= want
 
     state = {"stage": "", "n": 0}
     plt = _install_figure_saver(fig_dir, state)
@@ -115,7 +128,8 @@ def run(until: str | None = None, skip: list[str] | None = None, only_disabled: 
         if not st.enabled and st.id not in extra:
             continue
         if st.id in skip:
-            summary.append((i, st.id, "skipped", 0.0))
+            if not only:
+                summary.append((i, st.id, "skipped", 0.0))
             continue
         state.update(stage=f"{i:03d}_{st.id}", n=0)
         log_path = log_dir / f"{i:03d}_{st.id}.log"

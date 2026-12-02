@@ -1,0 +1,49 @@
+=== OPERATING POINTS — thresholds fixed on 38 ft, results on TEST (%) ===
+                                                             val_FAR     GAR     FRR    FAR  FAR_twin  FAR_worst_pair          worst_pair pairs_with_any_acceptance
+scenario                            threshold                                                                                                                      
+S1 same recording (paper's setting) validation EER point       0.000  99.789   0.211  0.014     0.000           3.448  3124E4A as 3123D65                  1 of 240
+                                    validation FAR = 1 %       0.972  99.789   0.211  0.302     0.000          10.526  3123D64 as 3123D65                 11 of 240
+                                    validation FAR = 0.1 %     0.069  99.789   0.211  0.028     0.000           3.448  3124E4A as 3123D65                  2 of 240
+                                    validation FAR = 0.01 %    0.000  99.789   0.211  0.014     0.000           3.448  3124E4A as 3123D65                  1 of 240
+S2 new recording, enrolled place    validation EER point       0.000  95.579   4.421  0.021     0.000           1.724  3124E4A as 3123D54                  3 of 240
+                                    validation FAR = 1 %       0.972  99.789   0.211  2.765     1.684          16.667  3123D76 as 3123D7D                103 of 240
+                                    validation FAR = 0.1 %     0.069  99.474   0.526  0.688     0.316          10.000  3123D54 as 3123D80                 42 of 240
+                                    validation FAR = 0.01 %    0.000  99.053   0.947  0.344     0.105          10.000  3123D54 as 3123D80                 25 of 240
+S3 never-enrolled distance          validation EER point       0.625  97.890   2.110  0.366     0.844          17.241  3123D58 as 3123D79                 13 of 240
+                                    validation FAR = 1 %       0.972  98.523   1.477  0.745     0.844          46.667  3123D79 as 3123D58                 17 of 240
+                                    validation FAR = 0.1 %     0.069  95.570   4.430  0.113     0.211          10.000  3123D7D as 3123D89                  6 of 240
+                                    validation FAR = 0.01 %    0.000  94.515   5.485  0.084     0.211           6.667  3123D7D as 3123D89                  5 of 240
+S3b 62 ft, never enrolled           validation EER point       1.875  63.333  36.667  6.000    13.333         100.000  3123D54 as 3123D64                 31 of 240
+                                    validation FAR = 1 %       0.972  58.889  41.111  4.370    11.111         100.000  3123D54 as 3123D64                 28 of 240
+                                    validation FAR = 0.1 %     0.069  48.889  51.111  1.852     5.556         100.000  3123D54 as 3123D64                 10 of 240
+                                    validation FAR = 0.01 %    0.000  43.333  56.667  1.556     5.556         100.000  3123D54 as 3123D64                  9 of 240
+
+--- strongest attacker chosen on validation, and whether each FAR target can be set from 38 ft ---
+                                                             FAR_val_strongest_pair  val_strongest_pair  test_impostor_trials                                  target_resolvable_on_val
+scenario                            threshold                                                                                                                                          
+S1 same recording (paper's setting) validation EER point                      0.000  3123D89 as 3123D7D                 14250                                                       yes
+                                    validation FAR = 1 %                      0.000  3123D89 as 3123D7D                 14250                                                       yes
+                                    validation FAR = 0.1 %                    0.000  3123D89 as 3123D7D                 14250                                                       yes
+                                    validation FAR = 0.01 %                   0.000  3123D89 as 3123D7D                 14250  NO (needs >= 10000 validation impostor trials, has 2880)
+S2 new recording, enrolled place    validation EER point                      0.000  3123D79 as 3123D58                 14250                                                       yes
+                                    validation FAR = 1 %                     15.000  3123D79 as 3123D58                 14250                                                       yes
+                                    validation FAR = 0.1 %                    6.667  3123D79 as 3123D58                 14250                                                       yes
+                                    validation FAR = 0.01 %                   0.000  3123D79 as 3123D58                 14250  NO (needs >= 10000 validation impostor trials, has 2880)
+S3 never-enrolled distance          validation EER point                     13.333  3123D79 as 3123D58                  7110                                                       yes
+                                    validation FAR = 1 %                     46.667  3123D79 as 3123D58                  7110                                                       yes
+                                    validation FAR = 0.1 %                    0.000  3123D79 as 3123D58                  7110                                                       yes
+                                    validation FAR = 0.01 %                   0.000  3123D79 as 3123D58                  7110  NO (needs >= 10000 validation impostor trials, has 1440)
+S3b 62 ft, never enrolled           validation EER point                      0.000  3123EFE as 3123D79                  1350                                                       yes
+                                    validation FAR = 1 %                      0.000  3123EFE as 3123D79                  1350                                                       yes
+                                    validation FAR = 0.1 %                    0.000  3123EFE as 3123D79                  1350                                                       yes
+                                    validation FAR = 0.01 %                   0.000  3123EFE as 3123D79                  1350  NO (needs >= 10000 validation impostor trials, has 1440)
+
+--- descriptive only (computed on the TEST scores, not a deployed error rate) ---
+                                     test_EER_descriptive  decisions_per_pair
+scenario                                                                     
+S1 same recording (paper's setting)                 0.112                  60
+S2 new recording, enrolled place                    0.519                  60
+S3 never-enrolled distance                          1.083                  30
+S3b 62 ft, never enrolled                          22.778                   6
+
+resolution: pooled FAR on test = accepted / test_impostor_trials (smallest non-zero value = 100/N %); a per-pair FAR uses only ~decisions_per_pair trials, so one accepted decision = 100/decisions_per_pair %.

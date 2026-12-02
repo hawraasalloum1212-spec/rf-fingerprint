@@ -45,3 +45,19 @@ def test_real_stage_files_parse():
     assert len(stages) > 70
     for s in stages:
         ast.parse((runner.ROOT / s.file).read_text())
+
+
+
+def test_only_runs_setup_requirements_and_requested(tmp_path):
+    """--only b,c runs the setup stage, b's requirement h, then b and c, in run order; a is left out"""
+    (tmp_path / "00_setup").mkdir()
+    (tmp_path / "00_setup" / "s1.py").write_text("order = ['s1']\n")
+    for n in ["a", "h", "b"]:
+        (tmp_path / f"{n}.py").write_text(f"order = order + ['{n}']\n")
+    (tmp_path / "c.py").write_text("order = order + ['c']\nassert order == ['s1', 'h', 'b', 'c'], order\n")
+    st = [{"id": "s1", "file": str(tmp_path / "00_setup" / "s1.py"), "title": "s1", "outputs": []}]
+    st += [{"id": n, "file": str(tmp_path / f"{n}.py"), "title": n, "outputs": []} for n in ["a", "h", "b", "c"]]
+    st[3]["requires"] = ["h"]
+    sf = tmp_path / "stages.json"
+    sf.write_text(json.dumps({"stages": st}))
+    assert runner.run(stages_file=sf, out_dir=tmp_path / "r", only=["b", "c"]) == 0

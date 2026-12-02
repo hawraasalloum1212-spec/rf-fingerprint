@@ -1,0 +1,32 @@
+=== E1b. LIFECYCLE WITH THE DISTANCE GATE — S3 test, averaged over the 16 radios (%) ===
+target                         1 % val FAR  0.1 % val FAR
+stranger_accepted_prob_only         100.00          70.42
+stranger_accepted_with_gate          30.02          25.42
+stranger_flagged_unknown             69.98          69.98
+known_flagged_unknown                 9.59           9.59
+existing_GAR_prob_only               98.38          95.50
+existing_GAR_with_gate               90.32          89.13
+existing_FAR_with_gate                0.50           0.05
+new_GAR_with_gate_all5               89.83          89.42
+attacks_on_new_with_gate_all5         0.97           0.10
+new_GAR_with_gate_1rec               88.36          87.11
+attacks_on_new_with_gate_1rec         0.96           0.07
+
+per radio @ 0.1 %:
+new_radio  stranger_accepted_prob_only  stranger_accepted_with_gate  stranger_flagged_unknown  new_GAR_with_gate_all5
+  3123D52                         26.7                          0.0                     100.0                    96.7
+  3123D54                         93.3                          0.0                     100.0                    96.7
+  3123D58                        100.0                         93.1                       6.9                    93.1
+  3123D64                         39.3                          0.0                     100.0                    85.7
+  3123D65                         24.1                          6.9                      82.8                    82.8
+  3123D70                        100.0                          0.0                     100.0                    89.7
+  3123D76                         56.7                         13.3                      76.7                   100.0
+  3123D78                         80.0                         40.0                      60.0                    80.0
+  3123D79                         93.3                         80.0                      20.0                    76.7
+  3123D7B                         43.3                         16.7                      83.3                    96.7
+  3123D7D                         56.7                         53.3                      33.3                    86.7
+  3123D7E                         80.0                          0.0                     100.0                    83.3
+  3123D80                         96.7                          0.0                     100.0                    96.7
+  3123D89                         76.7                         60.0                      26.7                    83.3
+  3123EFE                         63.3                         43.3                      30.0                   100.0
+  3124E4A                         96.6                          0.0                     100.0                    82.8

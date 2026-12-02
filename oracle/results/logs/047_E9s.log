@@ -1,0 +1,40 @@
+=== paper split — operating points (no gate, and gate 99 %) ===
+                                              known_GAR  unknown_FAR  unknown_FAR_no_twins   twins
+packets gate    method                                                                            
+256     99 %    baseline (paper)                  89.13         1.91                  1.22   84.83
+        no gate baseline (paper)                  95.50         4.92                  4.20   89.89
+512     99 %    baseline (paper)                  86.83         1.04                  0.34   85.00
+        no gate baseline (paper)                  97.54         6.71                  5.90  100.00
+256     99 %    remove 3 distance directions      87.66         1.51                  0.85   81.44
+        no gate remove 3 distance directions      95.01         5.05                  4.32   89.89
+512     99 %    remove 3 distance directions      85.71         0.50                  0.13   45.00
+        no gate remove 3 distance directions      96.62         6.79                  5.99  100.00
+256     99 %    shared-drift trajectory           90.89         2.12                  1.43   84.83
+        no gate shared-drift trajectory           94.19         5.03                  4.31   89.89
+512     99 %    shared-drift trajectory           92.00         1.25                  0.60   80.00
+        no gate shared-drift trajectory           96.42         5.92                  5.10  100.00
+256     99 %    both together                     88.66         1.34                  0.68   81.38
+        no gate both together                     95.27         4.88                  4.14   91.55
+512     99 %    both together                     87.29         0.33                  0.00   40.00
+        no gate both together                     96.71         6.46                  5.65  100.00
+
+=== confirmation split — operating points (no gate, and gate 99 %) ===
+                                              known_GAR  unknown_FAR  unknown_FAR_no_twins   twins
+packets gate    method                                                                            
+256     99 %    baseline (paper)                  81.08         0.63                  0.16   57.36
+        no gate baseline (paper)                  97.52         8.43                  7.72   88.10
+512     99 %    baseline (paper)                  81.88         0.50                  0.00   60.00
+        no gate baseline (paper)                  97.67         8.96                  8.16  100.00
+256     99 %    remove 3 distance directions      82.00         0.38                  0.11   32.30
+        no gate remove 3 distance directions      97.19         7.99                  7.29   86.38
+512     99 %    remove 3 distance directions      81.17         0.21                  0.00   25.00
+        no gate remove 3 distance directions      97.58         8.92                  8.18   90.00
+256     99 %    shared-drift trajectory           81.55         0.79                  0.27   62.47
+        no gate shared-drift trajectory           97.62         8.70                  8.00   86.38
+512     99 %    shared-drift trajectory           83.17         0.42                  0.04   45.00
+        no gate shared-drift trajectory           97.88        10.71                  9.98   90.00
+256     99 %    both together                     82.84         0.35                  0.08   32.36
+        no gate both together                     97.05         7.38                  6.67   86.38
+512     99 %    both together                     82.46         0.25                  0.00   30.00
+        no gate both together                     97.67         9.08                  8.35   90.00
+

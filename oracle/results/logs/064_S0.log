@@ -1,0 +1,23 @@
+            cfo   drift
+radio                  
+3123D52  1.2936  0.0003
+3123D54  1.4088  0.0002
+3123D58  1.1241  0.0009
+3123D64  1.3829  0.0003
+3123D65  1.2465  0.0006
+3123D70 -0.5765 -0.0001
+3123D76  1.1681  0.0003
+3123D78  1.1972 -0.0008
+3123D79  1.0873  0.0002
+3123D7B  1.3269  0.0003
+3123D7D  1.1532  0.0003
+3123D7E  0.2564 -0.0001
+3123D80  1.1602  0.0003
+3123D89  1.1908  0.0003
+3123EFE  1.0781  0.0002
+3124E4A  1.3279  0.0004
+
+across 16 radios: Pearson r = 0.311 (p = 0.24) | Spearman = 0.297 (p = 0.26)
+drift ≈ 0.0002178 * CFO + 8.141e-06 | residual spread 0.0003373 vs drift spread 0.0003549
+within-radio spread across recordings: CFO 0.02853 kHz, drift 0.000483
+-> strong |r| (close to 1) = the traits are linked, and a CFO-only spoof would break the link (defense possible).

@@ -1,0 +1,43 @@
+E31 same distances, other run done
+E31 different distances done
+
+=== E31. Radios correctly linked across the two networks (%), mean over draws ===
+                                                                                linked           chance          
+attacker                                                                         naive whitening  naive whitening
+networks                  overlap                  drift_removal protection                                      
+same distances, other run full (16 / 16)           k = 0         none             62.5      12.5    6.2       6.2
+                                                                 orthogonal key   62.5      12.5    6.2       6.2
+                                                                 DPGO             40.0      12.5    6.2       6.2
+                                                                 per-device key   16.2       8.1    6.2       6.2
+                                                   k = 3         none             68.8      31.2    6.2       6.2
+                                                                 orthogonal key   68.8      31.2    6.2       6.2
+                                                                 DPGO             32.5      31.2    6.2       6.2
+                                                                 per-device key   20.0       8.1    6.2       6.2
+                          partial (8 of 12 shared) k = 0         none             40.0       7.5    8.3       8.3
+                                                                 orthogonal key   48.8       3.8    8.3       8.3
+                                                                 DPGO             23.8       6.2    8.3       8.3
+                                                                 per-device key   11.2       6.2    8.3       8.3
+                                                   k = 3         none             36.2      15.0    8.3       8.3
+                                                                 orthogonal key   37.5      15.0    8.3       8.3
+                                                                 DPGO             20.0      12.5    8.3       8.3
+                                                                 per-device key   23.8      13.8    8.3       8.3
+different distances       full (16 / 16)           k = 0         none            100.0      18.8    6.2       6.2
+                                                                 orthogonal key  100.0      18.8    6.2       6.2
+                                                                 DPGO             39.4      18.8    6.2       6.2
+                                                                 per-device key   10.6      11.9    6.2       6.2
+                                                   k = 3         none             62.5      18.8    6.2       6.2
+                                                                 orthogonal key   62.5      18.8    6.2       6.2
+                                                                 DPGO             42.5      18.8    6.2       6.2
+                                                                 per-device key   12.5       6.2    6.2       6.2
+                          partial (8 of 12 shared) k = 0         none             23.8       7.5    8.3       8.3
+                                                                 orthogonal key   30.0       6.2    8.3       8.3
+                                                                 DPGO             16.2       8.8    8.3       8.3
+                                                                 per-device key   12.5      12.5    8.3       8.3
+                                                   k = 3         none             21.2      10.0    8.3       8.3
+                                                                 orthogonal key   28.8       8.8    8.3       8.3
+                                                                 DPGO             32.5      21.2    8.3       8.3
+                                                                 per-device key   16.2       5.0    8.3       8.3
+DPGO and per-device key: largest change of any probe-template score: 4.55e-13 (must be ~0)
+best attacker, different distances, full overlap, k = 3: unprotected 62.5 %, DPGO 42.5 %, per-device key 12.5 %, chance 6.2 %
+PASS, DPGO (a real linkage threat, every score preserved, the best attacker stopped): False
+PASS, per-device key (same bar): True

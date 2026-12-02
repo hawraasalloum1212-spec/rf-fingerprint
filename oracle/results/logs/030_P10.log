@@ -1,0 +1,117 @@
+  aPAC (S1, n=64): 16 of 16 directions kept (validation GAR 100.0 %)
+  aPAC (S2, n=128): 11 of 11 directions kept (validation GAR 100.0 %)
+=== P10. EVERY METHOD vs BASELINE at the baseline's validation GAR — test, paired 95 % CI over recordings (%) ===
+                                                                                           GAR    dGAR           dGAR_CI     FAR    dFAR             dFAR_CI  worst_pair  base_worst_pair  pairs  base_pairs  FAR_lower_sig  GAR_ok
+method                                                      scenario                                                                                                                                                               
+P2a feature selection, J_robust                             S1 same recording           99.789   0.000    +0.00 to +0.00   0.014   0.000    +0.000 to +0.000       3.448            3.448      1           1          False    True
+                                                            S2 new recording            95.579   0.000    +0.00 to +0.00   0.021   0.000    +0.000 to +0.000       1.724            1.724      3           3          False    True
+                                                            S3 never-enrolled 8-56 ft   97.890   0.000    +0.00 to +0.00   0.506   0.000    +0.000 to +0.000      24.138           24.138     17          17          False    True
+                                                            S3b 62 ft (exploratory)     56.667   2.222   -7.61 to +12.90   2.593   0.000    -0.667 to +0.667      83.333          100.000     17          17          False    True
+P2b feature selection, Fisher J                             S1 same recording           99.789   0.000    +0.00 to +0.00   0.014   0.000    +0.000 to +0.000       3.448            3.448      1           1          False    True
+                                                            S2 new recording            95.579   0.000    +0.00 to +0.00   0.021   0.000    +0.000 to +0.000       1.724            1.724      3           3          False    True
+                                                            S3 never-enrolled 8-56 ft   97.468  -0.422    -1.06 to +0.00   0.380  -0.127    -0.225 to -0.042      17.241           24.138     13          17           True    True
+                                                            S3b 62 ft (exploratory)     54.444   0.000    -3.30 to +3.41   2.741   0.148    -0.293 to +0.620      83.333          100.000     24          17          False    True
+P3a aPAC pair-weighted LDA                                  S1 same recording           98.316  -1.474    -2.84 to -0.32   0.014   0.000    +0.000 to +0.000       3.448            3.448      1           1          False   False
+                                                            S2 new recording            90.632  -4.947    -7.79 to -2.42   0.007  -0.014    -0.035 to +0.000       1.724            1.724      1           3          False   False
+                                                            S3 never-enrolled 8-56 ft   97.257  -0.633    -1.89 to +0.21   0.338  -0.169    -0.323 to -0.042      13.333           24.138     15          17           True    True
+                                                            S3b 62 ft (exploratory)     54.444   0.000    -3.30 to +3.30   2.519  -0.074    -0.543 to +0.383     100.000          100.000     11          17          False    True
+P3b NCA metric + prototypes                                 S1 same recording           99.895   0.105    +0.00 to +0.32  25.635  25.621  +21.760 to +29.688      81.034            3.448    169           1          False    True
+                                                            S2 new recording            98.632   3.053    +0.73 to +5.67   3.207   3.186    +2.638 to +3.765      68.333            1.724     63           3          False    True
+                                                            S3 never-enrolled 8-56 ft   99.789   1.899    +0.21 to +3.83  19.212  18.706  +16.518 to +21.043     100.000           24.138    103          17          False    True
+                                                            S3b 62 ft (exploratory)     31.111 -23.333   -41.57 to -5.38   6.519   3.926    +2.519 to +5.287     100.000          100.000     46          17          False   False
+P3c pair-aware diagonal weights + prototypes                S1 same recording           77.789 -22.000  -28.28 to -15.81   1.389   1.375    +1.020 to +1.770      23.333            3.448     37           1          False   False
+                                                            S2 new recording            98.000   2.421    +0.21 to +4.93  11.074  11.053  +10.186 to +11.936      98.333            1.724    105           3          False    True
+                                                            S3 never-enrolled 8-56 ft  100.000   2.110    +0.63 to +4.03  38.762  38.256  +35.442 to +40.997     100.000           24.138    155          17          False    True
+                                                            S3b 62 ft (exploratory)     32.222 -22.222   -35.56 to -9.09   5.333   2.741    +1.778 to +3.755      83.333          100.000     36          17          False   False
+P3d prototypes on the original traits (control for P3b/P3c) S1 same recording           80.632 -19.158  -25.13 to -13.37   2.196   2.182    +1.679 to +2.718      23.333            3.448     54           1          False   False
+                                                            S2 new recording            98.316   2.737    +0.53 to +5.25   9.628   9.607   +8.842 to +10.374      98.333            1.724     96           3          False    True
+                                                            S3 never-enrolled 8-56 ft   98.945   1.055    -0.63 to +2.95  17.271  16.765  +15.410 to +18.159     100.000           24.138    105          17          False    True
+                                                            S3b 62 ft (exploratory)     23.333 -31.111  -47.78 to -13.82   9.778   7.185    +5.217 to +9.272     100.000          100.000     50          17          False   False
+P5a triplet (seed 0)                                        S1 same recording           99.895   0.105    +0.00 to +0.32   2.456   2.442    +1.783 to +3.155      21.667            3.448     73           1          False    True
+                                                            S2 new recording            99.684   4.105    +1.89 to +6.73   6.744   6.723    +4.290 to +9.388      38.983            1.724    151           3          False    True
+                                                            S3 never-enrolled 8-56 ft   96.624  -1.266    -3.39 to +0.84   0.549   0.042    -0.213 to +0.296      27.586           24.138     17          17          False   False
+                                                            S3b 62 ft (exploratory)     24.444 -30.000  -48.89 to -11.83   7.926   5.333    +3.333 to +7.341     100.000          100.000     40          17          False   False
+P5a triplet (seed 1)                                        S1 same recording           99.684  -0.105    -0.32 to +0.00   0.568   0.554    +0.339 to +0.801      20.000            3.448     30           1          False    True
+                                                            S2 new recording            99.895   4.316    +2.09 to +6.97   5.951   5.930    +3.628 to +8.594      25.000            1.724    159           3          False    True
+                                                            S3 never-enrolled 8-56 ft   98.734   0.844    -0.21 to +1.90   2.236   1.730    +1.174 to +2.372      40.000           24.138     50          17          False    True
+                                                            S3b 62 ft (exploratory)     36.667 -17.778   -33.70 to -1.11   7.926   5.333    +3.030 to +7.704     100.000          100.000     40          17          False   False
+P5a triplet (seed 2)                                        S1 same recording           99.579  -0.211    -0.53 to +0.00   0.218   0.204    +0.077 to +0.354      16.667            3.448      9           1          False    True
+                                                            S2 new recording            99.895   4.316    +2.09 to +6.97   4.646   4.625    +2.911 to +6.569      25.000            1.724    126           3          False    True
+                                                            S3 never-enrolled 8-56 ft   98.734   0.844    +0.00 to +1.91   1.617   1.111    +0.573 to +1.741      24.138           24.138     46          17          False    True
+                                                            S3b 62 ft (exploratory)     25.556 -28.889  -46.07 to -11.24   8.000   5.407    +3.516 to +7.191     100.000          100.000     38          17          False   False
+P5b triplet + adversarial (seed 0)                          S1 same recording           99.789   0.000    +0.00 to +0.00   2.154   2.140    +1.504 to +2.849      23.333            3.448     70           1          False    True
+                                                            S2 new recording            99.789   4.211    +2.00 to +6.82   4.260   4.239    +2.674 to +6.164      27.119            1.724    122           3          False    True
+                                                            S3 never-enrolled 8-56 ft   95.359  -2.532    -4.70 to -0.42   0.520   0.014    -0.253 to +0.282      17.241           24.138     17          17          False   False
+                                                            S3b 62 ft (exploratory)     26.667 -27.778  -45.45 to -10.64   7.778   5.185    +3.215 to +7.280     100.000          100.000     40          17          False   False
+P5b triplet + adversarial (seed 1)                          S1 same recording           99.895   0.105    +0.00 to +0.32   0.786   0.772    +0.495 to +1.091      21.667            3.448     36           1          False    True
+                                                            S2 new recording            99.895   4.316    +2.09 to +6.97   5.874   5.853    +3.549 to +8.516      26.667            1.724    157           3          False    True
+                                                            S3 never-enrolled 8-56 ft   97.468  -0.422    -2.55 to +1.88   0.506   0.000    -0.268 to +0.283      13.793           24.138     17          17          False    True
+                                                            S3b 62 ft (exploratory)     41.111 -13.333   -27.59 to +1.16   5.111   2.519    +1.288 to +3.651     100.000          100.000     28          17          False   False
+P5b triplet + adversarial (seed 2)                          S1 same recording           99.684  -0.105    -0.32 to +0.00   0.575   0.561    +0.328 to +0.826      20.000            3.448     28           1          False    True
+                                                            S2 new recording            99.895   4.316    +2.09 to +6.97   5.593   5.572    +3.523 to +7.952      25.000            1.724    140           3          False    True
+                                                            S3 never-enrolled 8-56 ft   98.523   0.633    -0.63 to +1.90   0.830   0.323    -0.014 to +0.706      17.241           24.138     30          17          False    True
+                                                            S3b 62 ft (exploratory)     25.556 -28.889  -46.07 to -11.24   7.481   4.889    +3.181 to +6.515     100.000          100.000     39          17          False   False
+P5c unsupervised contrastive (seed 0)                       S1 same recording           99.579  -0.211    -0.53 to +0.00   0.070   0.056    +0.014 to +0.120       8.333            3.448      4           1          False    True
+                                                            S2 new recording           100.000   4.421    +2.20 to +7.07   8.414   8.393   +5.876 to +11.158      38.983            1.724    162           3          False    True
+                                                            S3 never-enrolled 8-56 ft   95.148  -2.743    -4.88 to -0.84   1.857   1.350    +0.908 to +1.807      34.483           24.138     46          17          False   False
+                                                            S3b 62 ft (exploratory)     25.556 -28.889  -42.39 to -15.96  14.815  12.222   +6.884 to +19.348     100.000          100.000     60          17          False   False
+P5c unsupervised contrastive (seed 1)                       S1 same recording           98.316  -1.474    -3.29 to -0.21   0.014   0.000    -0.021 to +0.021       1.724            3.448      2           1          False   False
+                                                            S2 new recording            99.263   3.684    +1.37 to +6.43   1.768   1.747    +1.018 to +2.601      13.793            1.724     90           3          False    True
+                                                            S3 never-enrolled 8-56 ft   97.890   0.000    -1.69 to +1.68   8.805   8.298    +7.031 to +9.664      83.333           24.138    116          17          False    True
+                                                            S3b 62 ft (exploratory)     17.778 -36.667  -54.55 to -17.98   9.185   6.593    +4.348 to +8.938     100.000          100.000     37          17          False   False
+P5c unsupervised contrastive (seed 2)                       S1 same recording           99.895   0.105    +0.00 to +0.32   1.502   1.488    +1.033 to +1.975      24.561            3.448     47           1          False    True
+                                                            S2 new recording            99.895   4.316    +2.08 to +7.00   5.389   5.368    +3.400 to +7.597      27.119            1.724    141           3          False    True
+                                                            S3 never-enrolled 8-56 ft   97.890   0.000    -1.47 to +1.47   4.332   3.826    +2.971 to +4.732      93.333           24.138     76          17          False    True
+                                                            S3b 62 ft (exploratory)     41.111 -13.333   -29.55 to +1.18  19.333  16.741  +11.536 to +21.993     100.000          100.000    101          17          False   False
+P6 CORAL session alignment (transductive)                   S3 never-enrolled 8-56 ft   96.203  -1.688    -3.38 to -0.21   0.633   0.127    -0.084 to +0.351      17.241           24.138     27          17          False   False
+                                                            S3b 62 ft (exploratory)     13.333 -41.111  -58.70 to -22.35   5.333   2.741    +1.521 to +3.968     100.000          100.000     31          17          False   False
+P6b CORAL + aPAC (transductive)                             S3 never-enrolled 8-56 ft   97.890   0.000    -1.27 to +1.27   0.366  -0.141    -0.351 to +0.056      13.333           24.138     13          17          False    True
+                                                            S3b 62 ft (exploratory)      6.667 -47.778  -66.67 to -26.37   6.296   3.704    +2.222 to +5.000     100.000          100.000     17          17          False   False
+
+=== P10. VERDICT (rule fixed in advance) ===
+  P2a feature selection, J_robust: no demonstrated improvement
+  P2b feature selection, Fisher J: IMPROVEMENT (S3 FAR lower, significant; GAR kept; S2 not worse)
+  P3a aPAC pair-weighted LDA: S3 better but breaks S2
+  P3b NCA metric + prototypes: no demonstrated improvement
+  P3c pair-aware diagonal weights + prototypes: no demonstrated improvement
+  P3d prototypes on the original traits (control for P3b/P3c): no demonstrated improvement
+  P5a triplet (seed 0): no demonstrated improvement
+  P5a triplet (seed 1): no demonstrated improvement
+  P5a triplet (seed 2): no demonstrated improvement
+  P5b triplet + adversarial (seed 0): no demonstrated improvement
+  P5b triplet + adversarial (seed 1): no demonstrated improvement
+  P5b triplet + adversarial (seed 2): no demonstrated improvement
+  P5c unsupervised contrastive (seed 0): no demonstrated improvement
+  P5c unsupervised contrastive (seed 1): no demonstrated improvement
+  P5c unsupervised contrastive (seed 2): no demonstrated improvement
+  P6 CORAL session alignment (transductive): no demonstrated improvement
+  P6b CORAL + aPAC (transductive): no demonstrated improvement
+
+=== P10. PER-DISTANCE (S3 8-56 ft and S3b 62 ft), 1 % validation FAR (%) ===
+                                                                GAR                                         FAR                               worst_pair_FAR                                       
+distance                                                       8 ft   20 ft   32 ft   44 ft  56 ft  62 ft  8 ft 20 ft 32 ft 44 ft 56 ft 62 ft           8 ft   20 ft   32 ft  44 ft   56 ft   62 ft
+method                                                                                                                                                                                             
+B0 baseline LDA (A1/A2)                                      100.00  100.00  100.00  100.00  92.22  58.89  0.35  0.49  0.49  0.42  2.07  4.37          66.67   66.67   50.00  50.00  100.00  100.00
+P2a feature selection, J_robust                              100.00  100.00  100.00  100.00  92.22  65.56  0.35  0.49  0.49  0.42  2.07  4.07          66.67   66.67   50.00  50.00  100.00  100.00
+P2b feature selection, Fisher J                              100.00  100.00  100.00  100.00  87.78  62.22  0.28  0.49  0.56  0.28  2.44  4.59          66.67   66.67   50.00  33.33  100.00  100.00
+P3a aPAC pair-weighted LDA                                   100.00  100.00  100.00  100.00  87.78  62.22  0.07  0.35  0.21  0.56  2.30  4.74          16.67   50.00   16.67  50.00   83.33  100.00
+P3b NCA metric + prototypes                                   95.83   92.71   94.79  100.00  82.22  26.67  1.88  1.32  1.88  0.90  3.33  5.19         100.00  100.00  100.00  50.00   75.00  100.00
+P3c pair-aware diagonal weights + prototypes                 100.00  100.00   98.96  100.00  76.67  34.44  0.76  0.35  0.76  0.83  2.81  5.85          50.00   50.00   50.00  66.67   75.00   83.33
+P3d prototypes on the original traits (control for P3b/P3c)   87.50   89.58   86.46   88.54  73.33  10.00  0.83  0.49  0.56  0.42  1.26  5.70         100.00   83.33   66.67  50.00   40.00  100.00
+P5a triplet (seed 0)                                         100.00  100.00  100.00  100.00  83.33  17.78  0.00  0.00  0.35  0.07  2.74  5.41           0.00    0.00   50.00  16.67  100.00  100.00
+P5a triplet (seed 1)                                         100.00  100.00  100.00  100.00  93.33  28.89  0.14  0.07  1.32  1.18  6.44  5.04          33.33   16.67  100.00  33.33  100.00  100.00
+P5a triplet (seed 2)                                         100.00  100.00  100.00  100.00  93.33  21.11  0.00  0.00  0.42  0.56  6.52  4.96           0.00    0.00   66.67  50.00  100.00  100.00
+P5b triplet + adversarial (seed 0)                           100.00  100.00  100.00  100.00  84.44  18.89  0.00  0.00  0.28  0.35  5.41  5.04           0.00    0.00   50.00  33.33  100.00  100.00
+P5b triplet + adversarial (seed 1)                           100.00  100.00  100.00  100.00  87.78  36.67  0.00  0.07  0.90  0.69  4.52  4.15           0.00   16.67  100.00  50.00  100.00  100.00
+P5b triplet + adversarial (seed 2)                           100.00  100.00  100.00  100.00  93.33  18.89  0.00  0.00  0.21  0.14  5.93  5.04           0.00    0.00   16.67  16.67  100.00  100.00
+P5c unsupervised contrastive (seed 0)                        100.00  100.00   97.92  100.00  58.89  13.33  0.00  0.00  0.14  0.21  3.19  5.26           0.00    0.00   16.67  33.33   83.33  100.00
+P5c unsupervised contrastive (seed 1)                        100.00  100.00   98.96   97.92  68.89  13.33  0.00  0.00  0.07  0.35  2.44  5.48           0.00    0.00   16.67  50.00   66.67  100.00
+P5c unsupervised contrastive (seed 2)                        100.00  100.00  100.00   98.96  71.11  17.78  0.00  0.00  0.14  0.35  2.74  5.11           0.00    0.00   16.67  66.67   50.00   66.67
+P6 CORAL session alignment (transductive)                    100.00  100.00  100.00  100.00  86.67  21.11  0.49  0.69  0.83  1.18  4.30  8.81         100.00   83.33   66.67  83.33  100.00  100.00
+P6b CORAL + aPAC (transductive)                              100.00  100.00  100.00  100.00  92.22   6.67  0.76  0.28  0.76  0.62  3.04  7.04          66.67   66.67   66.67  66.67   80.00  100.00
+
+=== P10. WORST-PAIR UNCERTAINTY (P9) — baseline and the methods judged an improvement ===
+                                                  scenario operating_point    preselected_pair  preselected_rate preselected_acc_att preselected_CP_CI preselected_boot_CI  observed_max  max_boot_median max_boot_CI
+method                                                                                                                                                                                                               
+B0 baseline LDA (A1/A2)          S3 never-enrolled 8-56 ft     1 % val FAR  3123EFE as 3123D58              3.33                1/30          0.1-17.2            0.0-11.1         46.67            48.48   33.3-70.0
+P2b feature selection, Fisher J  S3 never-enrolled 8-56 ft     1 % val FAR  3123EFE as 3123D58              3.33                1/30          0.1-17.2            0.0-11.1         46.67            50.00   33.3-69.7

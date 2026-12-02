@@ -1,0 +1,83 @@
+=== (1) PER-DISTANCE SUMMARY — thresholds from 38 ft (%; 'strongest_by_score' = highest mean claim score) ===
+                        GAR_1pct  FAR_1pct  strongest_by_score     worst_pair_1pct  worst_pair_acc_1pct  pairs_accepted_1pct  pairs_accepted_EER  decisions_per_pair
+distance                                                                                                                                                            
+38 ft (validation)        100.00      0.97  3123D79 as 3123D58  3123D79 as 3123D58               100.00                    7                   4                   6
+8 ft (never enrolled)     100.00      0.35  3123D79 as 3123D58  3123D79 as 3123D58                66.67                    2                   0                   6
+20 ft (never enrolled)    100.00      0.49  3123D58 as 3123D79  3123D58 as 3123D79                66.67                    2                   1                   6
+32 ft (never enrolled)    100.00      0.49  3123D58 as 3123D79  3123D58 as 3123EFE                50.00                    4                   0                   6
+44 ft (never enrolled)    100.00      0.42  3123D58 as 3123D79  3123D79 as 3123D58                50.00                    3                   2                   6
+56 ft (never enrolled)     92.22      2.07  3123D7D as 3123D89  3123D7D as 3123D89               100.00                   15                  13                   6
+62 ft (never enrolled)     58.89      4.37  3123D54 as 3123D64  3123D54 as 3123D64               100.00                   28                  31                   6
+
+=== (2) DOES THE 38 ft STRONGEST ATTACKER (3123D79 as 3123D58) STAY THE STRONGEST? ===
+spearman = agreement of the 240-pair ranking with 38 ft (1 = same order); top10_shared = how many of the 10 most dangerous pairs are the same
+          spearman_with_38ft  top10_shared_with_38ft      strongest_here  same_as_38ft  acc_1pct_of_38ft_strongest  acc_1pct_of_strongest_here
+distance                                                                                                                                      
+8 ft                    0.98                       8  3123D79 as 3123D58          True                       66.67                       66.67
+20 ft                   0.99                       8  3123D58 as 3123D79         False                       50.00                       66.67
+32 ft                   0.99                       7  3123D58 as 3123D79         False                       16.67                       50.00
+44 ft                   0.99                       8  3123D58 as 3123D79         False                       50.00                       50.00
+56 ft                   0.95                       5  3123D7D as 3123D89         False                       50.00                      100.00
+62 ft                   0.78                       1  3123D54 as 3123D64         False                        0.00                      100.00
+
+=== (3) ACCEPTANCE (%) AT THE 1 % FAR THRESHOLD — every pair that is top-5 by score or accepted at least once at ANY distance ===
+                    38 ft  8 ft  20 ft  32 ft  44 ft  56 ft  62 ft worst test distance  worst over test distances
+3123D54 as 3123D64    0.0   0.0    0.0    0.0    0.0    0.0  100.0               62 ft                      100.0
+3124E4A as 3123D89    0.0   0.0    0.0    0.0    0.0    0.0  100.0               62 ft                      100.0
+3123D7D as 3123D89   16.7   0.0    0.0    0.0    0.0  100.0   50.0               56 ft                      100.0
+3123D58 as 3123D79   33.3   0.0   66.7   33.3   33.3   60.0   83.3               62 ft                       83.3
+3123D79 as 3123D58  100.0  66.7   50.0   16.7   50.0   50.0    0.0                8 ft                       66.7
+3123D65 as 3123D7D    0.0   0.0    0.0    0.0    0.0   40.0   66.7               62 ft                       66.7
+3123D65 as 3123D64    0.0   0.0    0.0    0.0    0.0    0.0   50.0               62 ft                       50.0
+3123D58 as 3123EFE   16.7   0.0    0.0   50.0    0.0   20.0   16.7               32 ft                       50.0
+3123D76 as 3123D89    0.0   0.0    0.0    0.0    0.0    0.0   50.0               62 ft                       50.0
+3123D76 as 3123D7D    0.0   0.0    0.0    0.0    0.0    0.0   50.0               62 ft                       50.0
+3123D79 as 3123EFE    0.0   0.0    0.0    0.0    0.0   50.0   33.3               56 ft                       50.0
+3123D52 as 3123D89    0.0   0.0    0.0    0.0    0.0    0.0   40.0               62 ft                       40.0
+3123D52 as 3123D7D    0.0   0.0    0.0    0.0    0.0    0.0   40.0               62 ft                       40.0
+3124E4A as 3123D54    0.0   0.0    0.0    0.0    0.0   40.0    0.0               56 ft                       40.0
+3123D52 as 3123D65    0.0   0.0    0.0    0.0    0.0    0.0   40.0               62 ft                       40.0
+3123D78 as 3123D7D    0.0   0.0    0.0    0.0    0.0    0.0   33.3               62 ft                       33.3
+3123D79 as 3123D78    0.0   0.0    0.0    0.0    0.0    0.0   33.3               62 ft                       33.3
+3123D78 as 3123D64    0.0   0.0    0.0    0.0    0.0    0.0   33.3               62 ft                       33.3
+3123D78 as 3123D76    0.0   0.0    0.0    0.0    0.0    0.0   33.3               62 ft                       33.3
+3123D65 as 3123D52    0.0   0.0    0.0    0.0    0.0   20.0    0.0               56 ft                       20.0
+3123D52 as 3123D7B    0.0   0.0    0.0    0.0    0.0    0.0   20.0               62 ft                       20.0
+3123D65 as 3123D89    0.0   0.0    0.0    0.0    0.0   20.0    0.0               56 ft                       20.0
+3123D65 as 3123D76    0.0   0.0    0.0    0.0    0.0   20.0   16.7               56 ft                       20.0
+3123D58 as 3123D78    0.0   0.0    0.0    0.0    0.0   20.0   16.7               56 ft                       20.0
+3123D52 as 3123D76    0.0   0.0    0.0    0.0    0.0    0.0   20.0               62 ft                       20.0
+3123EFE as 3123D78    0.0   0.0    0.0    0.0    0.0    0.0   16.7               62 ft                       16.7
+3123D7D as 3123D76    0.0   0.0    0.0    0.0    0.0   16.7    0.0               56 ft                       16.7
+3123D78 as 3123D7B    0.0   0.0    0.0    0.0    0.0   16.7    0.0               56 ft                       16.7
+3123D7B as 3123D65    0.0   0.0    0.0    0.0    0.0    0.0   16.7               62 ft                       16.7
+3123D58 as 3123D89    0.0   0.0    0.0    0.0    0.0    0.0   16.7               62 ft                       16.7
+... 40 pairs listed in total (CSV has all)
+
+(4) EER point: pairs ever accepted at a test distance: 38 of 240 (at 38 ft only: 4) | > 10 %: 38 | > 25 %: 25 | > 50 %: 9
+
+(4) FAR 1 %: pairs ever accepted at a test distance: 38 of 240 (at 38 ft only: 7) | > 10 %: 38 | > 25 %: 19 | > 50 %: 6
+
+(4) FAR 0.1 %: pairs ever accepted at a test distance: 15 of 240 (at 38 ft only: 1) | > 10 %: 15 | > 25 %: 9 | > 50 %: 2
+    (same, 1 % FAR, test distances 8-56 ft only, without 62 ft: 17 pairs ever accepted, 17 above 10 %)
+
+=== (5) MOST DANGEROUS ATTACKER (highest mean claim score) OF EVERY CLAIMED RADIO, PER DISTANCE ===
+           38 ft     8 ft    20 ft    32 ft    44 ft    56 ft    62 ft  different attackers
+3123D52  3123D65  3123D65  3123D65  3123D65  3123D65  3123D65  3123D7B                    2
+3123D54  3123D64  3123D78  3124E4A  3124E4A  3123D64  3124E4A  3123D80                    4
+3123D58  3123D79  3123D79  3123D79  3123D79  3123D79  3123D79  3123EFE                    2
+3123D64  3123D7B  3123D7B  3123D7B  3123D78  3123D7B  3123D78  3123D54                    3
+3123D65  3123D7D  3123D7B  3123D7B  3123D7B  3123D7D  3123D7D  3123D52                    3
+3123D70  3123D7E  3123D7E  3123D7E  3123D7E  3123D7E  3123D7E  3123D7E                    1
+3123D76  3123D89  3123D89  3123D89  3123D89  3123D89  3123D7D  3123D78                    3
+3123D78  3123EFE  3123EFE  3123EFE  3123EFE  3123EFE  3123D7D  3123D79                    3
+3123D79  3123D58  3123D58  3123D58  3123D58  3123D58  3123D58  3123D58                    1
+3123D7B  3123D52  3123D65  3123D65  3123D65  3123D65  3123D89  3124E4A                    4
+3123D7D  3123D89  3123D89  3123D89  3123D65  3123D89  3123D65  3123D65                    2
+3123D7E  3123D79  3123D79  3123D79  3123D70  3123D70  3123D70  3123D79                    2
+3123D80  3123D79  3123D79  3123D79  3123D79  3123D79  3123D79  3123D58                    2
+3123D89  3123D7D  3123D7D  3123D7D  3123D7D  3123D7D  3123D7D  3124E4A                    2
+3123EFE  3123D58  3123D58  3123D58  3123D58  3123D58  3123D79  3123D79                    2
+3124E4A  3123D7B  3123D7B  3123D7B  3123D7B  3123D7B  3123D78  3123D54                    3
+claimed radios whose most dangerous attacker changes with distance: 14 of 16
+resolution: ~6 decisions per pair per distance -> one accepted decision = 17 points. Use the mean claim score ranking for comparisons; acceptance shows the actual risk.

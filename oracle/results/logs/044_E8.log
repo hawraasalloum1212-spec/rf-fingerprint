@@ -1,0 +1,20 @@
+=== E8. JITTER and OWN-DRIFT-TRAJECTORY fingerprints — unknown-device attack, 0.1 % val FAR, averaged over 16 attackers (%) ===
+                                                          known_GAR  insider_FAR  unknown_FAR  fully_blocked  unknown_D58_as_D79  unknown_D79_as_D58
+packets gate      method                                                                                                                            
+256     no gate   baseline: 11 trait averages (paper)         95.50         0.12         4.92              0               93.10               86.67
+        gate 99 % baseline: 11 trait averages (paper)         89.13         0.05         1.91              7               89.66               80.00
+512     no gate   baseline: 11 trait averages (paper)         97.54         0.21         6.71              0              100.00              100.00
+        gate 99 % baseline: 11 trait averages (paper)         86.83         0.08         1.04             11               90.00               80.00
+256     no gate   (a) jitter: averages + spreads (22)         96.15         0.19         6.20              0               89.66               86.67
+        gate 99 % (a) jitter: averages + spreads (22)         85.98         0.05         2.34              7               68.97               76.67
+512     no gate   (a) jitter: averages + spreads (22)         97.38         0.33         7.58              0              100.00              100.00
+        gate 99 % (a) jitter: averages + spreads (22)         84.17         0.10         0.96             11               70.00               50.00
+256     no gate   (b) trajectory, shared drift (control)      94.19         0.15         5.03              0               93.10               86.67
+        gate 99 % (b) trajectory, shared drift (control)      90.89         0.08         2.12              7               89.66               80.00
+512     no gate   (b) trajectory, shared drift (control)      96.42         0.20         5.92              0              100.00              100.00
+        gate 99 % (b) trajectory, shared drift (control)      92.00         0.12         1.25              9               90.00               70.00
+256     no gate   (b) trajectory, each radio's own drift      70.93         0.08         2.67              1               41.38               40.00
+        gate 99 % (b) trajectory, each radio's own drift      70.13         0.06         1.29              5               41.38               40.00
+512     no gate   (b) trajectory, each radio's own drift      89.96         0.24         4.12              0               50.00               80.00
+        gate 99 % (b) trajectory, each radio's own drift      88.46         0.18         1.83              7               50.00               80.00
+check: 'baseline' rows must match E2 (256 no gate: 95.50 / 0.12 / 4.92 ; 256 gate 99 %: 89.13 / 0.05 / 1.91)

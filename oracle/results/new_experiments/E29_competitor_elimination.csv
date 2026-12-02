@@ -1,0 +1,9 @@
+split,variant,GAR,insider_FAR,worst_pair
+paper split,"all traits (k = 0, same estimator)",90.29535864978902,0.05625879043600562,3.4482758620689653
+paper split,"final system (all traits, k = 3)",88.60759493670885,0.05625879043600562,3.4482758620689653
+paper split,per-radio sets (competitor elimination),77.42616033755274,0.37974683544303794,17.24137931034483
+paper split,"per-radio sets, all traits where a competitor is not eliminated",77.63713080168776,0.3234880450070323,17.24137931034483
+confirmation split,"all traits (k = 0, same estimator)",85.0210970464135,0.21097046413502107,20.689655172413794
+confirmation split,"final system (all traits, k = 3)",85.86497890295358,0.21097046413502107,17.24137931034483
+confirmation split,per-radio sets (competitor elimination),67.08860759493672,0.4360056258790436,50.0
+confirmation split,"per-radio sets, all traits where a competitor is not eliminated",72.78481012658227,0.04219409282700422,10.0

@@ -1,0 +1,7 @@
+(1) conditioned copies: 491 of 491 done
+
+(2) S3 8-56 ft test; both thresholds give the same 38 ft validation GAR (95.8 %):
+   B0 + best match (1 % val FAR)                 GAR 97.26 (94.9-99.2) | FAR 0.183 (0.06-0.34) | worst pair 10.0 % 3123D79 as 3123EFE 3/30 | pairs 8
+   B0 stricter global threshold, same val GAR    GAR 97.26 (94.9-99.2) | FAR 0.169 (0.06-0.31) | worst pair 10.0 % 3123D7D as 3123D89 3/30 | pairs 8
+   best match minus stricter threshold: dGAR +0.00 (+0.00 to +0.00), dFAR +0.014 (+0.000 to +0.042)
+   -> dFAR CI entirely below 0 = best match helps beyond strictness; CI containing 0 = it is just a stricter threshold

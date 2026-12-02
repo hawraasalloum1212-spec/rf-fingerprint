@@ -1,0 +1,113 @@
+=== A5 CALIBRATION on 38 ft (mean over folds; val rates in %) ===
+                                                         feasible_folds  tau_claim  tau_unknown  val_registered_full  val_reg_impostor_full  val_stranger_impostor_full  reg_impostor_trials  stranger_impostor_trials
+test                              rule                                                                                                                                                                                
+S2 new recording, 8-56 ft         J1 joint                            8      0.253      110.810               92.361                  0.134                       0.434               1584.0                     288.0
+                                  J2 joint + best match               8      0.253      110.810               92.361                  0.000                       0.434               1584.0                     288.0
+S3 never enrolled, 8 ft           J1 joint                            8      0.406       23.632               90.799                  0.473                       0.260                792.0                     144.0
+                                  J2 joint + best match               8      0.587       23.632               88.889                  0.205                       0.260                792.0                     144.0
+S3 never enrolled, 20 ft          J1 joint                            8      0.406       23.632               90.799                  0.473                       0.260                792.0                     144.0
+                                  J2 joint + best match               8      0.587       23.632               88.889                  0.205                       0.260                792.0                     144.0
+S3 never enrolled, 32 ft          J1 joint                            8      0.406       23.632               90.799                  0.473                       0.260                792.0                     144.0
+                                  J2 joint + best match               8      0.587       23.632               88.889                  0.205                       0.260                792.0                     144.0
+S3 never enrolled, 44 ft          J1 joint                            8      0.406       23.632               90.799                  0.473                       0.260                792.0                     144.0
+                                  J2 joint + best match               8      0.587       23.632               88.889                  0.205                       0.260                792.0                     144.0
+S3 never enrolled, 56 ft          J1 joint                            8      0.406       23.632               90.799                  0.473                       0.260                792.0                     144.0
+                                  J2 joint + best match               8      0.587       23.632               88.889                  0.205                       0.260                792.0                     144.0
+S3 never enrolled, 8-56 ft pooled J1 joint                            8      0.406       23.632               90.799                  0.473                       0.260                792.0                     144.0
+                                  J2 joint + best match               8      0.587       23.632               88.889                  0.205                       0.260                792.0                     144.0
+S3b never enrolled, 62 ft         J1 joint                            8      0.371       98.405               96.354                  0.174                       0.174                792.0                     144.0
+                                  J2 joint + best match               8      0.374       98.405               96.181                  0.032                       0.174                792.0                     144.0
+resolution: 1 % of the development-stranger trials = 1.6 trials per fold (coarse).
+
+=== A5. ACCESS CONTROL — same folds, decisions and claims; pooled over 8 folds (%) ===
+rule                                                                              A3 original     A3c  A3c-BM  J1 joint  J2 joint + best match  attempts
+S2 new recording, 8-56 ft         registered full access                                88.37   94.35   93.32     92.21                  91.51      5700
+                                  registered guest assignment                           10.02    5.63    5.63      5.04                   5.04      5700
+                                  registered rejected                                    1.61    0.02    1.05      2.75                   3.46      5700
+                                  random-impostor full access                            0.14    3.33    0.14      0.63                   0.05      5700
+                                  twin-impostor full access                              0.37    5.47    0.14      1.14                   0.14      5700
+                                  stranger guest assignment                             78.00   81.89   81.89     82.21                  82.21       950
+                                  stranger full access (random registered claim)         1.58    4.74    1.68      1.68                   1.37       950
+S3 never enrolled, 8 ft           registered full access                                92.88   92.01   92.01     91.32                  91.32       576
+                                  registered guest assignment                            7.12    7.99    7.99      1.39                   1.39       576
+                                  registered rejected                                    0.00    0.00    0.00      7.29                   7.29       576
+                                  random-impostor full access                            0.00    0.35    0.00      0.00                   0.00       576
+                                  twin-impostor full access                              0.00    0.17    0.00      0.00                   0.00       576
+                                  stranger guest assignment                             75.00   75.00   75.00     62.50                  62.50        96
+                                  stranger full access (random registered claim)         2.08    3.12    2.08      1.04                   1.04        96
+S3 never enrolled, 20 ft          registered full access                                95.66   96.18   96.18     92.88                  92.88       576
+                                  registered guest assignment                            4.34    3.82    3.82      0.00                   0.00       576
+                                  registered rejected                                    0.00    0.00    0.00      7.12                   7.12       576
+                                  random-impostor full access                            0.00    0.00    0.00      0.00                   0.00       576
+                                  twin-impostor full access                              0.00    0.00    0.00      0.00                   0.00       576
+                                  stranger guest assignment                             72.92   75.00   75.00     62.50                  62.50        96
+                                  stranger full access (random registered claim)         3.12    4.17    1.04      3.12                   1.04        96
+S3 never enrolled, 32 ft          registered full access                                90.80   90.62   90.62     92.71                  92.71       576
+                                  registered guest assignment                            9.20    9.38    9.38      0.17                   0.17       576
+                                  registered rejected                                    0.00    0.00    0.00      7.12                   7.12       576
+                                  random-impostor full access                            0.00    0.35    0.00      0.00                   0.00       576
+                                  twin-impostor full access                              0.00    0.35    0.00      0.17                   0.00       576
+                                  stranger guest assignment                             78.12   78.12   78.12     65.62                  65.62        96
+                                  stranger full access (random registered claim)         3.12    4.17    2.08      1.04                   0.00        96
+S3 never enrolled, 44 ft          registered full access                                89.58   89.93   89.93     92.01                  92.01       576
+                                  registered guest assignment                           10.42   10.07   10.07      1.04                   1.04       576
+                                  registered rejected                                    0.00    0.00    0.00      6.94                   6.94       576
+                                  random-impostor full access                            0.00    0.17    0.00      0.17                   0.00       576
+                                  twin-impostor full access                              0.00    0.69    0.00      0.52                   0.00       576
+                                  stranger guest assignment                             75.00   75.00   75.00     64.58                  64.58        96
+                                  stranger full access (random registered claim)         1.04    2.08    2.08      1.04                   1.04        96
+S3 never enrolled, 56 ft          registered full access                                37.78   36.67   35.56     35.19                  34.63       540
+                                  registered guest assignment                           56.67   59.81   59.81     53.89                  53.89       540
+                                  registered rejected                                    5.56    3.52    4.63     10.93                  11.48       540
+                                  random-impostor full access                            1.11    1.11    0.74      0.56                   0.37       540
+                                  twin-impostor full access                              0.56    0.93    0.56      0.37                   0.19       540
+                                  stranger guest assignment                             93.33   91.11   91.11     81.11                  81.11        90
+                                  stranger full access (random registered claim)         0.00    2.22    1.11      1.11                   1.11        90
+S3 never enrolled, 8-56 ft pooled registered full access                                81.89   81.65   81.43     81.40                  81.29      2844
+                                  registered guest assignment                           17.05   17.69   17.69     10.76                  10.76      2844
+                                  registered rejected                                    1.05    0.67    0.88      7.84                   7.95      2844
+                                  random-impostor full access                            0.11    0.35    0.11      0.11                   0.04      2844
+                                  twin-impostor full access                              0.11    0.42    0.11      0.21                   0.04      2844
+                                  stranger guest assignment                             78.69   78.69   78.69     67.09                  67.09       474
+                                  stranger full access (random registered claim)         1.69    2.11    1.90      1.05                   1.05       474
+S3b never enrolled, 62 ft         registered full access                                 7.41    7.41    7.41      5.93                   5.93       540
+                                  registered guest assignment                           92.41   92.41   92.41     93.33                  93.33       540
+                                  registered rejected                                    0.19    0.19    0.19      0.74                   0.74       540
+                                  random-impostor full access                            0.00    0.37    0.00      0.00                   0.00       540
+                                  twin-impostor full access                              0.00    0.00    0.00      0.00                   0.00       540
+                                  stranger guest assignment                            100.00  100.00  100.00    100.00                 100.00        90
+                                  stranger full access (random registered claim)         0.00    0.00    0.00      0.00                   0.00        90
+
+=== A5. WORST-PAIR FULL ACCESS per test distance (registered attackers, and strangers claiming every registered id); mean | max over folds (%) ===
+rule                                                    A3 original           A3c        A3c-BM      J1 joint J2 joint + best match
+test                              attacker                                                                                         
+S2 new recording, 8-56 ft         registered attacker     6.1 | 8.3   17.1 | 28.3     5.9 | 8.3    6.1 | 10.0             3.8 | 8.3
+                                  stranger attacker     20.9 | 40.0   24.1 | 60.0   19.7 | 46.7   17.8 | 51.7           16.5 | 46.7
+S3 never enrolled, 8 ft           registered attacker     0.0 | 0.0   25.0 | 83.3     0.0 | 0.0    2.1 | 16.7             0.0 | 0.0
+                                  stranger attacker    33.3 | 100.0  37.5 | 100.0  37.5 | 100.0  37.5 | 100.0          37.5 | 100.0
+S3 never enrolled, 20 ft          registered attacker     0.0 | 0.0   16.7 | 33.3     0.0 | 0.0    8.3 | 33.3             0.0 | 0.0
+                                  stranger attacker    41.7 | 100.0  37.5 | 100.0  35.4 | 100.0  37.5 | 100.0          35.4 | 100.0
+S3 never enrolled, 32 ft          registered attacker     0.0 | 0.0   33.3 | 50.0     0.0 | 0.0   16.7 | 50.0             0.0 | 0.0
+                                  stranger attacker    33.3 | 100.0  37.5 | 100.0  31.2 | 100.0  31.2 | 100.0          31.2 | 100.0
+S3 never enrolled, 44 ft          registered attacker     0.0 | 0.0   29.2 | 66.7     0.0 | 0.0    8.3 | 16.7             0.0 | 0.0
+                                  stranger attacker    35.4 | 100.0  37.5 | 100.0  37.5 | 100.0  33.3 | 100.0          33.3 | 100.0
+S3 never enrolled, 56 ft          registered attacker   21.7 | 50.0  40.4 | 100.0   25.8 | 66.7  32.1 | 100.0           23.8 | 66.7
+                                  stranger attacker      8.8 | 33.3   17.9 | 66.7   17.9 | 66.7   11.7 | 60.0           11.7 | 60.0
+S3 never enrolled, 8-56 ft pooled registered attacker    4.2 | 10.0   16.0 | 23.3    5.0 | 13.3    8.4 | 20.0            4.6 | 13.3
+                                  stranger attacker     29.9 | 80.0   31.2 | 93.1   27.4 | 80.0   25.8 | 80.0           24.2 | 80.0
+S3b never enrolled, 62 ft         registered attacker    2.1 | 16.7   14.6 | 33.3    2.1 | 16.7    8.3 | 66.7             0.0 | 0.0
+                                  stranger attacker       0.0 | 0.0     0.0 | 0.0     0.0 | 0.0     0.0 | 0.0             0.0 | 0.0
+attempts per pair: ~6 (one accepted decision = 17 points)
+
+=== A5. WHY GENUINE ATTEMPTS DO NOT GET FULL ACCESS (% of all genuine attempts) ===
+rule                              A3 original                                                        A3c                                                     A3c-BM                                                    J1 joint                                                    J2 joint + best match                                                   
+                                      genuine fails_claim_only % fails_known_only % fails_both % genuine fails_claim_only % fails_known_only % fails_both % genuine fails_claim_only % fails_known_only % fails_both %  genuine fails_claim_only % fails_known_only % fails_both %               genuine fails_claim_only % fails_known_only % fails_both %
+test                                                                                                                                                                                                                                                                                                                                                       
+S2 new recording, 8-56 ft                5700               1.61               9.25         0.77    5700               0.02               5.49         0.14    5700               1.05               5.37         0.26     5700               2.75               4.68         0.35                  5700               3.46               4.63         0.40
+S3 never enrolled, 8 ft                   576               0.00               7.12         0.00     576               0.00               7.99         0.00     576               0.00               7.99         0.00      576               7.29               1.39         0.00                   576               7.29               1.39         0.00
+S3 never enrolled, 20 ft                  576               0.00               4.34         0.00     576               0.00               3.82         0.00     576               0.00               3.82         0.00      576               7.12               0.00         0.00                   576               7.12               0.00         0.00
+S3 never enrolled, 32 ft                  576               0.00               9.20         0.00     576               0.00               9.38         0.00     576               0.00               9.38         0.00      576               7.12               0.17         0.00                   576               7.12               0.17         0.00
+S3 never enrolled, 44 ft                  576               0.00              10.42         0.00     576               0.00              10.07         0.00     576               0.00              10.07         0.00      576               6.94               1.04         0.00                   576               6.94               1.04         0.00
+S3 never enrolled, 56 ft                  540               5.56              46.48        10.19     540               3.52              54.44         5.37     540               4.63              51.85         7.96      540              10.93              45.56         8.33                   540              11.48              44.63         9.26
+S3 never enrolled, 8-56 ft pooled        2844               1.05              15.12         1.93    2844               0.67              16.67         1.02    2844               0.88              16.17         1.51     2844               7.84               9.18         1.58                  2844               7.95               9.00         1.76
+S3b never enrolled, 62 ft                 540               0.19              53.70        38.70     540               0.19              54.81        37.59     540               0.19              51.30        41.11      540               0.74              52.04        41.30                   540               0.74              51.11        42.22

@@ -1,0 +1,75 @@
+E11 finished: 1152 rows saved, 0 folds failed []
+
+=== E11. NEW RADIOS NEVER IN TRAINING — gate 99 %, 0.1 % val FAR, averaged over folds (%) ===
+                                                                                  new_GAR  known_GAR  unseen_attacks_unseen  known_attacks_new  lookalike_attacks_new  worst_pair_on_new
+data        split              packets group        enrollment                                                                                                                          
+development paper split        256     1 new radio  all enrolled distances          87.99      88.61                    NaN               0.17                   2.11               2.11
+UNTOUCHED   paper split        256     1 new radio  all enrolled distances          86.83      87.95                    NaN               0.15                   1.88               1.88
+development paper split        256     1 new radio  one recording (26 ft, run 1)    85.26      88.55                    NaN               0.13                   1.06               1.47
+UNTOUCHED   paper split        256     1 new radio  one recording (26 ft, run 1)    85.88      87.93                    NaN               0.10                   0.94               1.25
+development paper split        256     4 new radios all enrolled distances          86.69      88.32                   0.17               0.16                   1.68               5.20
+UNTOUCHED   paper split        256     4 new radios all enrolled distances          85.31      86.93                   0.12               0.14                   1.62               4.62
+development paper split        256     4 new radios one recording (26 ft, run 1)    85.64      88.16                   0.15               0.10                   1.05               4.21
+UNTOUCHED   paper split        256     4 new radios one recording (26 ft, run 1)    85.41      86.91                   0.12               0.09                   1.06               3.25
+development paper split        512     1 new radio  all enrolled distances          83.12      87.29                    NaN               0.21                   3.12               3.12
+UNTOUCHED   paper split        512     1 new radio  all enrolled distances          81.46      87.07                    NaN               0.19                   2.19               2.81
+development paper split        512     1 new radio  one recording (26 ft, run 1)    83.75      87.29                    NaN               0.08                   0.00               1.25
+UNTOUCHED   paper split        512     1 new radio  one recording (26 ft, run 1)    84.28      87.07                    NaN               0.11                   0.94               1.56
+development paper split        512     4 new radios all enrolled distances          81.12      87.38                   0.25               0.23                   3.12              10.50
+UNTOUCHED   paper split        512     4 new radios all enrolled distances          80.14      86.48                   0.21               0.16                   2.25               8.00
+development paper split        512     4 new radios one recording (26 ft, run 1)    83.75      87.38                   0.04               0.18                   1.62               6.00
+UNTOUCHED   paper split        512     4 new radios one recording (26 ft, run 1)    84.24      86.48                   0.12               0.16                   1.62               5.50
+development confirmation split 256     1 new radio  all enrolled distances          76.84      82.81                    NaN               0.13                   1.47               1.69
+UNTOUCHED   confirmation split 256     1 new radio  all enrolled distances          73.62      82.16                    NaN               0.17                   2.19               2.19
+development confirmation split 256     1 new radio  one recording (26 ft, run 1)    79.81      82.81                    NaN               0.15                   1.69               1.90
+UNTOUCHED   confirmation split 256     1 new radio  one recording (26 ft, run 1)    79.78      82.17                    NaN               0.17                   1.88               2.19
+development confirmation split 256     4 new radios all enrolled distances          73.84      81.56                   0.28               0.14                   2.25               8.01
+UNTOUCHED   confirmation split 256     4 new radios all enrolled distances          71.95      80.93                   0.32               0.19                   2.94               8.25
+development confirmation split 256     4 new radios one recording (26 ft, run 1)    79.16      81.52                   0.23               0.15                   1.86               5.60
+UNTOUCHED   confirmation split 256     4 new radios one recording (26 ft, run 1)    79.25      80.89                   0.31               0.18                   2.22               6.50
+development confirmation split 512     1 new radio  all enrolled distances          72.50      82.46                    NaN               0.25                   3.75               3.75
+UNTOUCHED   confirmation split 512     1 new radio  all enrolled distances          71.61      82.80                    NaN               0.15                   2.19               2.19
+development confirmation split 512     1 new radio  one recording (26 ft, run 1)    80.00      82.46                    NaN               0.04                   0.62               0.62
+UNTOUCHED   confirmation split 512     1 new radio  one recording (26 ft, run 1)    79.88      82.80                    NaN               0.08                   1.25               1.25
+development confirmation split 512     4 new radios all enrolled distances          69.00      82.33                   0.25               0.14                   2.38               8.50
+UNTOUCHED   confirmation split 512     4 new radios all enrolled distances          68.86      83.20                   0.19               0.11                   1.75               5.50
+development confirmation split 512     4 new radios one recording (26 ft, run 1)    79.00      82.42                   0.04               0.05                   0.75               3.00
+UNTOUCHED   confirmation split 512     4 new radios one recording (26 ft, run 1)    79.75      83.20                   0.15               0.10                   1.44               4.50
+
+=== E11. NEW RADIOS NEVER IN TRAINING — no gate, 0.1 % val FAR, averaged over folds (%) ===
+                                                                                  new_GAR  known_GAR  unseen_attacks_unseen  known_attacks_new  lookalike_attacks_new  worst_pair_on_new
+data        split              packets group        enrollment                                                                                                                          
+development paper split        256     1 new radio  all enrolled distances          95.37      95.20                    NaN               0.20                   2.33               2.33
+UNTOUCHED   paper split        256     1 new radio  all enrolled distances          94.51      94.57                    NaN               0.21                   2.34               2.50
+development paper split        256     1 new radio  one recording (26 ft, run 1)    93.69      95.12                    NaN               0.20                   1.69               2.10
+UNTOUCHED   paper split        256     1 new radio  one recording (26 ft, run 1)    94.03      94.59                    NaN               0.19                   1.56               1.88
+development paper split        256     4 new radios all enrolled distances          94.52      94.53                   0.31               0.23                   2.02               6.20
+UNTOUCHED   paper split        256     4 new radios all enrolled distances          94.41      93.67                   0.29               0.25                   2.41               6.78
+development paper split        256     4 new radios one recording (26 ft, run 1)    94.77      94.47                   0.27               0.15                   1.48               5.04
+UNTOUCHED   paper split        256     4 new radios one recording (26 ft, run 1)    94.04      93.75                   0.27               0.20                   1.97               6.13
+development paper split        512     1 new radio  all enrolled distances          96.88      96.62                    NaN               0.38                   5.00               5.62
+UNTOUCHED   paper split        512     1 new radio  all enrolled distances          97.47      97.37                    NaN               0.42                   5.00               5.35
+development paper split        512     1 new radio  one recording (26 ft, run 1)    96.88      96.62                    NaN               0.29                   3.12               3.75
+UNTOUCHED   paper split        512     1 new radio  one recording (26 ft, run 1)    97.47      97.39                    NaN               0.25                   2.19               3.16
+development paper split        512     4 new radios all enrolled distances          96.62      97.21                   1.38               0.83                   9.38              28.00
+UNTOUCHED   paper split        512     4 new radios all enrolled distances          97.78      97.75                   1.27               0.85                   9.44              24.83
+development paper split        512     4 new radios one recording (26 ft, run 1)    97.88      97.33                   1.08               0.82                   8.25              20.50
+UNTOUCHED   paper split        512     4 new radios one recording (26 ft, run 1)    98.42      97.81                   1.08               0.68                   7.44              18.28
+development confirmation split 256     1 new radio  all enrolled distances          95.99      96.91                    NaN               0.31                   2.73               3.79
+UNTOUCHED   confirmation split 256     1 new radio  all enrolled distances          95.61      96.71                    NaN               0.40                   3.59               3.91
+development confirmation split 256     1 new radio  one recording (26 ft, run 1)    95.78      96.91                    NaN               0.34                   2.54               3.37
+UNTOUCHED   confirmation split 256     1 new radio  one recording (26 ft, run 1)    95.30      96.72                    NaN               0.47                   3.28               4.53
+development confirmation split 256     4 new radios all enrolled distances          95.31      95.50                   0.79               0.42                   4.15              12.21
+UNTOUCHED   confirmation split 256     4 new radios all enrolled distances          95.19      95.27                   0.79               0.49                   4.91              13.03
+development confirmation split 256     4 new radios one recording (26 ft, run 1)    95.69      95.40                   0.74               0.43                   3.81               9.94
+UNTOUCHED   confirmation split 256     4 new radios one recording (26 ft, run 1)    95.22      95.31                   0.72               0.46                   3.88              10.26
+development confirmation split 512     1 new radio  all enrolled distances          96.88      97.58                    NaN               0.54                   5.62               6.88
+UNTOUCHED   confirmation split 512     1 new radio  all enrolled distances          98.40      98.70                    NaN               0.40                   4.06               4.06
+development confirmation split 512     1 new radio  one recording (26 ft, run 1)    96.25      97.58                    NaN               0.42                   3.75               5.62
+UNTOUCHED   confirmation split 512     1 new radio  one recording (26 ft, run 1)    98.09      98.72                    NaN               0.40                   4.38               4.38
+development confirmation split 512     4 new radios all enrolled distances          97.12      97.46                   1.33               0.74                   7.25              23.50
+UNTOUCHED   confirmation split 512     4 new radios all enrolled distances          97.97      98.59                   1.29               0.71                   6.75              19.08
+development confirmation split 512     4 new radios one recording (26 ft, run 1)    97.25      97.46                   1.21               0.74                   7.12              18.00
+UNTOUCHED   confirmation split 512     4 new radios one recording (26 ft, run 1)    98.10      98.57                   1.19               0.80                   7.38              17.57
+
+check: '1 new radio' rows are the E1 setting with the final system; '4 new radios' is the harder, open-set setting.

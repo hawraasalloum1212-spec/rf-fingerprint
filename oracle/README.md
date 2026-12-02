@@ -30,7 +30,11 @@ Negative results are reported too. The published ORACLE accuracy does not hold b
 │   ├── 01_operating_points/ … 09_iq_profile/
 │   └── stages.json         run order, titles, output tables
 ├── data/                   bundle for the fast replay (manifest, frame check; cache from the release)
-├── results/paper/          every result table of the report (reference for the check)
+├── results/                outputs of the full Colab run (see results/README.md)
+│   ├── paper/              every result table of the report + X2_reproduction_check.csv (107/107 MATCH)
+│   ├── new_experiments/    E25-E32 tables
+│   ├── figures/            every figure
+│   └── logs/               the printed output of every stage + run summaries
 ├── docs/                  report.pdf, notebook_notes.md (the notebook's explanations)
 └── tests/                  tests of the runner
 ```
@@ -48,8 +52,8 @@ In Google Colab, use the same lines with `!` in front and `%cd rf-fingerprint/or
 
 The last stage, `verify`, compares every table of this run with `results/paper/`. It prints MATCH or DIFFERS per table and writes `results/run/X2_reproduction_check.csv`.
 
-- **Run time (replay, Colab CPU):** `<FILL IN>`
-- **Result of the check:** `<FILL IN, e.g. all tables MATCH>`
+- **Run time (Colab, measured):** 75.6 min for the 79 stages, plus 18.5 min for E25-E32 (`results/logs/run_summary_*.csv`).
+- **Result of the check:** all 107 tables MATCH, largest difference 0 (`results/paper/X2_reproduction_check.csv`).
 
 Each stage writes its printed output to `results/logs/`, its figures to `results/figures/` and its tables to `results/run/`.
 
@@ -58,6 +62,7 @@ Each stage writes its printed output to `results/logs/`, its figures to `results
 ```bash
 python -m oracle_auth list                    # every stage with its title
 python -m oracle_auth run --until Z2          # stop after the final untouched test
+python -m oracle_auth run --only E31,E32          # only these (after the setup stages and what they require): minutes
 python -m oracle_auth run --keep-going        # do not stop at a failed stage
 python -m oracle_auth run --with export       # also write the reproduction bundle (needs the raw-data setup)
 pytest -q                                     # tests of the runner
@@ -226,6 +231,23 @@ The stages share one namespace and run in a fixed order. Later experiments reuse
 | # | Stage | What it tests | Output tables |
 |---|---|---|---|
 | 77 | [E24a](experiments/09_iq_profile/077_E24a_iq_profile_pilot.py) | PILOT: PER-SUBCARRIER I/Q-IMBALANCE PROFILE — is there radio-specific information beyond the one-number IQ tra… | `E24a_iq_profile_pilot.csv` |
+
+## New experiments (E25-E32, development data only)
+
+Each states its pass bar before running and prints PASS or FAIL. Tables in `results/new_experiments/`, printed output in `results/logs/`.
+
+| # | Experiment | Verdict |
+|---|---|---|
+| E25 | competitor margin and step-up against strangers on the final open-set system (A4/A6 tested insiders only) | FAIL |
+| E26 | anchor-relative fingerprint ("project everything against one device"), alone and with drift transfer | FAIL |
+| E27 | distance estimation (device charting) from the drift subspace that authentication removes | FAIL |
+| E28 | security-constrained fingerprint shrinking: accuracy rule vs worst-pair rule | FAIL |
+| E29 | competitor elimination: each radio's smallest trait set that rules out every other radio | FAIL |
+| E30 | certified progressive authentication: early rejection from the cheap traits with an exact bound | **PASS** |
+| E31 | privacy: cross-network linkage of protected fingerprint databases (DPGO / per-device key) | DPGO FAIL, **per-device key PASS** |
+| E32 | spoofing: stage at which each copy is caught, and per-group gates vs one full gate | FAIL |
+
+Run them with `python -m oracle_auth run --only E25,E26,E27` (any list of ids).
 
 ## Data and citation
 

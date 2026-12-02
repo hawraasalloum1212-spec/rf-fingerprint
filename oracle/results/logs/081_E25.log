@@ -1,0 +1,21 @@
+E25 paper split done
+E25 confirmation split done
+
+=== E25. Rules against strangers, development data, 256 frames, mean over 20 folds (%) ===
+                                                         GAR known radios  GAR new radios  stranger -> any radio  stranger -> closest radio  look-alike -> new radio
+split              rule                                                                                                                                             
+paper split        R0 current (posterior + gate)                    87.66           86.85                   1.29                      15.33                     1.72
+                   R1 + best match                                  87.53           86.64                   1.29                      15.33                     0.59
+                   R2 + margin                                      83.56           79.45                   0.84                      10.13                     0.13
+                   R3 step-up (sent to a second factor)              3.96            7.19                   0.44                       5.20                     0.46
+confirmation split R0 current (posterior + gate)                    81.06           78.39                   0.34                       4.17                     1.86
+                   R1 + best match                                  80.91           78.26                   0.34                       4.17                     0.63
+                   R2 + margin                                      77.19           72.56                   0.31                       3.76                     0.21
+                   R3 step-up (sent to a second factor)              3.72            5.70                   0.03                       0.42                     0.42
+R3 row = share of decisions sent to a second factor (accepted by R1, too close to call)
+
+=== E25. Same-GAR comparison: R2 (margin) vs the current rule with a stricter threshold ===
+                split  GAR_R2  closest_stranger_R2  best_R0_at_same_or_higher_GAR  margin_better
+0         paper split   81.51                10.13                           5.02          False
+1  confirmation split   74.87                 3.76                           2.75          False
+PASS (margin helps against strangers in both splits): False

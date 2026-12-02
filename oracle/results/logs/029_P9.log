@@ -1,0 +1,8 @@
+=== P9. WORST-PAIR UNCERTAINTY — baseline (%) ===
+                                             preselected_pair  preselected_rate preselected_acc_att preselected_CP_CI preselected_boot_CI  observed_max  max_boot_median  max_boot_CI
+scenario                  operating_point                                                                                                                                            
+S3 never-enrolled 8-56 ft 1 % val FAR      3123EFE as 3123D58              3.33                1/30          0.1-17.2            0.0-11.1         46.67            48.48    33.3-70.0
+                          0.1 % val FAR    3123EFE as 3123D58              0.00                0/30          0.0-11.6             0.0-0.0         10.00            11.11     3.4-33.3
+S3b 62 ft (exploratory)   1 % val FAR      3123EFE as 3123D79              0.00                 0/6          0.0-45.9             0.0-0.0        100.00           100.00  100.0-100.0
+                          0.1 % val FAR    3123EFE as 3123D79              0.00                 0/6          0.0-45.9             0.0-0.0        100.00           100.00   66.7-100.0
+-> preselected_* = risk of the pair a designer would flag on validation; max_boot_* = how unstable the 'worst pair' number itself is.
