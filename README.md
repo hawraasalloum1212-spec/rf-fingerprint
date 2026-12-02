@@ -17,8 +17,34 @@ The two tracks disagree on one consequential point: Zahraa's fusion of the spect
 the same fusion found no gain. Here both are scored on identical trials and a **pre-registered rule** (accuracy under a
 security bar) decides. See [`PREREGISTRATION.md`](PREREGISTRATION.md).
 
-> **Results:** filled in by `scripts/report.py` → [`results/tables.md`](results/tables.md) (development, 5 folds) and
-> [`results/lockbox/`](results/lockbox) (locked test, run once). Nothing in this README is a result until those files exist.
+## Results
+
+Full write-up: [`docs/paper.md`](docs/paper.md). Tables: [`results/tables.md`](results/tables.md) (development, 5 device
+folds) and [`results/lockbox_analysis.md`](results/lockbox_analysis.md) (locked test, analysed after it was run). Numbers
+are one packet, mean ± sample sd over folds; TAR = genuine packets accepted at 1 % FAR.
+
+| | development (ManyTx, week later) | locked test (16 new receivers, run once) |
+|---|---|---|
+| selected system (pre-registered rule) | `crnn_plda`: 2 CRNNs, PLDA, two-session templates, quality check | same, unchanged |
+| EER | **4.43 ± 0.70 %** | **7.01 ± 0.25 %**, inside the pre-registered band 1.66–8.61 % → **H4 holds** |
+| TAR, all claimed devices | 87.4 % | 55.5 % |
+| TAR, devices from the development collection | 87.4 % | 81.2 % |
+| TAR, 11 never-seen transmitters | — | **13.1 %** |
+| strongest spectrum copy accepted | 20.3 % | 12.6 % |
+| best comparator (LDA / ORACLE-style CNN / non-ML CFO) | 9.79 / 13.17 / 13.82 % EER, all worse in 5 of 5 folds (**H1 supported**) | 12.81 / 14.50 / 15.88 % |
+
+* **H2, fusion:** the CNN + CRNN fusion is not significantly more accurate (−0.21 points, p = 0.46) and accepts twice as
+  many copied packets (40.4 % vs 20.3 %). The simpler CRNN system is kept, which resolves the disagreement between the tracks.
+* **H3, design parts:** two-session templates (+3.1 points without), the quality check (+1.8), PLDA (+0.9) and the
+  hardware branch (+1.8) are needed. The per-receiver check, TGn augmentation and a second network add little.
+* **Locked test:** the system works at new receivers for the kind of devices it was developed on, but **not for
+  hardware it never saw**. On those devices the PLDA layer does worse than plain cosine scoring for every network
+  (`results/lockbox_analysis.md`, section C). A post-hoc run shows `fusion_cos` doing better there. The selection is
+  not changed on test data, and its security on new hardware is untested.
+* **Constraint (RIS):** usable at 20 dB SNR, or at 10 dB only with an adaptive RIS configuration. At 0 dB the quality
+  check refuses every packet. 8-bit edge models keep the accuracy (±0.06 points).
+* **Recommendation:** a second factor for known hardware populations, never the only factor, and a human
+  decision for unfamiliar devices. Conditions of use: [`docs/model_card.md`](docs/model_card.md).
 
 ## Repository layout
 
