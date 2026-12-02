@@ -1,0 +1,6 @@
+# networks trained from scratch by this check (parsed from rffa_runs/logs/run_cv.log)
+trained fold0 crnn s0
+trained fold0 crnn s1
+trained fold0 oracle s0
+trained fold0 spec s0
+trained fold0 spec s1

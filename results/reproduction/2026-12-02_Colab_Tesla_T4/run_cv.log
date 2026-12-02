@@ -1,0 +1,74 @@
+16:24:07 run_cv | config default.yaml | hash 309e2b3848e0 | overrides []
+16:24:07 WiSig ManyTx: 511515 packets | 150 transmitters | 18 receivers | days ['2021_03_01', '2021_03_08', '2021_03_15', '2021_03_23']
+16:24:10 fold 0: 120 training devices, 15 claimed, 15 attackers | same-day/seen-rx: 8040+8040 trials, same-day/unseen-rx: 2320+2320 trials, week/seen-rx: 8040+8040 trials, week/unseen-rx: 2280+2280 trials
+16:24:18 [fold0 crnn s0 stage1] 0.74 M parameters | 149832 packets | 96 devices | 11 receivers | 292 steps/epoch
+16:24:39 [fold0 crnn s0 stage1] epoch 1/8 | loss 12.265 | 22 s
+16:24:59 [fold0 crnn s0 stage1] epoch 2/8 | loss 10.812 | validation EER 0.1359 | 19 s
+16:25:18 [fold0 crnn s0 stage1] epoch 3/8 | loss 10.184 | validation EER 0.1075 | 19 s
+16:25:37 [fold0 crnn s0 stage1] epoch 4/8 | loss 8.850 | validation EER 0.1013 | 19 s
+16:25:57 [fold0 crnn s0 stage1] epoch 5/8 | loss 7.873 | validation EER 0.1004 | 19 s
+16:26:17 [fold0 crnn s0 stage1] epoch 6/8 | loss 7.315 | validation EER 0.1048 | 19 s
+16:26:37 [fold0 crnn s0 stage1] epoch 7/8 | loss 6.445 | validation EER 0.1066 | 20 s
+16:26:57 [fold0 crnn s0 stage1] epoch 8/8 | loss 6.534 | validation EER 0.1083 | 20 s
+16:26:57 [fold0 crnn s0 stage1] restored epoch 5 (validation EER 0.1004)
+16:26:58 [fold0 crnn s0 final] 0.74 M parameters | 238496 packets | 120 devices | 14 receivers | 465 steps/epoch
+16:27:29 [fold0 crnn s0 final] epoch 1/8 | loss 12.034 | 32 s
+16:28:01 [fold0 crnn s0 final] epoch 2/8 | loss 10.154 | 32 s
+16:28:33 [fold0 crnn s0 final] epoch 3/8 | loss 10.176 | 32 s
+16:29:05 [fold0 crnn s0 final] epoch 4/8 | loss 8.878 | 32 s
+16:29:38 [fold0 crnn s0 final] epoch 5/8 | loss 7.866 | 32 s
+16:29:38 [fold0 crnn s1 stage1] 0.74 M parameters | 149832 packets | 96 devices | 11 receivers | 292 steps/epoch
+16:29:59 [fold0 crnn s1 stage1] epoch 1/8 | loss 12.275 | 20 s
+16:30:19 [fold0 crnn s1 stage1] epoch 2/8 | loss 10.986 | validation EER 0.1283 | 20 s
+16:30:40 [fold0 crnn s1 stage1] epoch 3/8 | loss 10.135 | validation EER 0.1075 | 20 s
+16:31:01 [fold0 crnn s1 stage1] epoch 4/8 | loss 8.560 | validation EER 0.0975 | 20 s
+16:31:22 [fold0 crnn s1 stage1] epoch 5/8 | loss 7.949 | validation EER 0.0931 | 20 s
+16:31:42 [fold0 crnn s1 stage1] epoch 6/8 | loss 7.176 | validation EER 0.0942 | 20 s
+16:32:04 [fold0 crnn s1 stage1] epoch 7/8 | loss 6.601 | validation EER 0.0954 | 21 s
+16:32:26 [fold0 crnn s1 stage1] epoch 8/8 | loss 6.159 | validation EER 0.0948 | 22 s
+16:32:26 [fold0 crnn s1 stage1] restored epoch 5 (validation EER 0.0931)
+16:32:27 [fold0 crnn s1 final] 0.74 M parameters | 238496 packets | 120 devices | 14 receivers | 465 steps/epoch
+16:33:00 [fold0 crnn s1 final] epoch 1/8 | loss 11.994 | 33 s
+16:33:34 [fold0 crnn s1 final] epoch 2/8 | loss 10.057 | 34 s
+16:34:08 [fold0 crnn s1 final] epoch 3/8 | loss 9.962 | 34 s
+16:34:41 [fold0 crnn s1 final] epoch 4/8 | loss 8.729 | 34 s
+16:35:15 [fold0 crnn s1 final] epoch 5/8 | loss 7.755 | 34 s
+16:35:16 [fold0 spec s0] 3.33 M parameters | 238496 packets | 120 devices | 4000 steps
+16:35:21 [fold0 spec s0] step 500/4000 | loss 7.132 | 6 s
+16:35:28 [fold0 spec s0] step 1000/4000 | loss 5.909 | 12 s
+16:35:33 [fold0 spec s0] step 1500/4000 | loss 5.595 | 18 s
+16:35:39 [fold0 spec s0] step 2000/4000 | loss 5.417 | 23 s
+16:35:45 [fold0 spec s0] step 2500/4000 | loss 5.263 | 29 s
+16:35:51 [fold0 spec s0] step 3000/4000 | loss 5.168 | 35 s
+16:35:57 [fold0 spec s0] step 3500/4000 | loss 5.109 | 41 s
+16:36:03 [fold0 spec s0] step 4000/4000 | loss 5.106 | 47 s
+16:36:03 [fold0 spec s1] 3.33 M parameters | 238496 packets | 120 devices | 4000 steps
+16:36:10 [fold0 spec s1] step 500/4000 | loss 7.083 | 6 s
+16:36:15 [fold0 spec s1] step 1000/4000 | loss 5.956 | 12 s
+16:36:21 [fold0 spec s1] step 1500/4000 | loss 5.640 | 18 s
+16:36:27 [fold0 spec s1] step 2000/4000 | loss 5.449 | 24 s
+16:36:33 [fold0 spec s1] step 2500/4000 | loss 5.293 | 29 s
+16:36:39 [fold0 spec s1] step 3000/4000 | loss 5.208 | 36 s
+16:36:45 [fold0 spec s1] step 3500/4000 | loss 5.163 | 41 s
+16:36:51 [fold0 spec s1] step 4000/4000 | loss 5.138 | 48 s
+16:36:55 [fold0 oracle s0] step 500/3000 | loss 3.024 | 4 s
+16:36:59 [fold0 oracle s0] step 1000/3000 | loss 2.821 | 8 s
+16:37:03 [fold0 oracle s0] step 1500/3000 | loss 2.368 | 11 s
+16:37:06 [fold0 oracle s0] step 2000/3000 | loss 2.357 | 15 s
+16:37:10 [fold0 oracle s0] step 2500/3000 | loss 1.985 | 19 s
+16:37:14 [fold0 oracle s0] step 3000/3000 | loss 2.006 | 23 s
+16:37:25 fold 0: embedded 168436 packets with crnn_s0 in 11 s
+16:37:36 fold 0: embedded 168436 packets with crnn_s1 in 11 s
+16:37:38 fold 0: embedded 168436 packets with spec_s0 in 3 s
+16:37:41 fold 0: embedded 168436 packets with spec_s1 in 3 s
+16:37:43 fold 0: embedded 168436 packets with oracle_s0 in 3 s
+16:38:19 fold 0: crnn_cos     main EER m=1 0.0525 | m=4 0.0331 | TAR@1%FAR m=1 0.831
+16:38:43 fold 0: crnn_plda    main EER m=1 0.0493 | m=4 0.0415 | TAR@1%FAR m=1 0.885
+16:39:03 fold 0: spec_cos     main EER m=1 0.0572 | m=4 0.0378 | TAR@1%FAR m=1 0.727
+16:39:26 fold 0: spec_plda    main EER m=1 0.0464 | m=4 0.0211 | TAR@1%FAR m=1 0.865
+16:39:47 fold 0: fusion_cos   main EER m=1 0.0493 | m=4 0.0264 | TAR@1%FAR m=1 0.862
+16:40:15 fold 0: fusion_plda  main EER m=1 0.0373 | m=4 0.0237 | TAR@1%FAR m=1 0.927
+16:43:24 fold 0: nonml        main EER m=1 0.1365
+16:43:43 fold 0: lda_cos      main EER m=1 0.1032
+16:44:02 fold 0: oracle_cos   main EER m=1 0.1402
+16:44:02 fold 0 done in 19.9 min

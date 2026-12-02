@@ -1,0 +1,107 @@
+{
+ "who": "Colab Tesla T4",
+ "checked_at": "2026-12-02T16:46:14",
+ "folds": [
+  0
+ ],
+ "all_folds": false,
+ "failures": [],
+ "tolerance_misses": [],
+ "systems": {
+  "crnn_cos": {
+   "per_fold_diff": [
+    0.0
+   ]
+  },
+  "spec_cos": {
+   "per_fold_diff": [
+    0.0
+   ]
+  },
+  "crnn_plda": {
+   "per_fold_diff": [
+    0.0
+   ]
+  },
+  "spec_plda": {
+   "per_fold_diff": [
+    0.0
+   ]
+  },
+  "fusion_cos": {
+   "per_fold_diff": [
+    0.0
+   ]
+  },
+  "fusion_plda": {
+   "per_fold_diff": [
+    0.0
+   ]
+  },
+  "lda_cos": {
+   "per_fold_diff": [
+    0.0
+   ]
+  },
+  "nonml": {
+   "per_fold_diff": [
+    0.0
+   ]
+  },
+  "nonml_cfo_only": {
+   "per_fold_diff": [
+    0.0
+   ]
+  },
+  "oracle_cos": {
+   "per_fold_diff": [
+    0.0007765078205211051
+   ]
+  }
+ },
+ "identical_network_systems": [
+  "crnn_cos",
+  "crnn_plda",
+  "fusion_cos",
+  "fusion_plda",
+  "spec_cos",
+  "spec_plda"
+ ],
+ "training_record": {
+  "trained": [
+   [
+    0,
+    "crnn"
+   ],
+   [
+    0,
+    "oracle"
+   ],
+   [
+    0,
+    "spec"
+   ]
+  ],
+  "loaded": []
+ },
+ "H1": {
+  "folds_lower": {
+   "lda_cos": 1,
+   "oracle_cos": 1,
+   "nonml": 1
+  },
+  "holds": true
+ },
+ "H2_EER_diff": {
+  "rerun": -0.011979440216857755,
+  "committed": -0.011979440216857755
+ },
+ "selection": {
+  "rerun": "crnn_plda",
+  "committed_same_folds": "crnn_plda",
+  "committed": "crnn_plda"
+ },
+ "decisions_reproduced": true,
+ "all_within_tolerance": true,
+ "reproduced": true
+}
