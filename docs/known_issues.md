@@ -91,6 +91,12 @@ None of these was exploited. Every file in question currently matches the freeze
   * the committed results are read from git, not from the possibly overwritten working file;
   * the report, with the rerun's environment, is written to `results/reproduction/`.
   Reviewers run it from `notebooks/04_reproduction_check.ipynb` (1 to 2 hours, one or two folds with the copy attack).
+* **Training turned out to be deterministic.** Notebook 04, run from a new, empty output folder whose training log
+  shows all five networks trained from scratch, reproduced every CRNN- and spectrum-based EER of fold 0 bit for bit
+  (Colab T4, PyTorch 2.14). Only the ORACLE-style CNN varies (+0.26 and +0.58 points in two runs). An earlier version
+  of the checker treated bit-identical values as proof that networks had been reused. That rule was wrong and has been
+  replaced. Retraining is now confirmed from the training record that notebook 04 writes (`trained_networks.txt` and the
+  training log, copied into the record folder).
 * **The tolerance was justified only by an anecdote.** `results/reproduction/tolerance.md` now sets it against the gaps
   the conclusions rest on.
 

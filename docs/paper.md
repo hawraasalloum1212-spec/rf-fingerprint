@@ -22,7 +22,8 @@ p = 0.46) and accepted twice as many copied packets (40.4 % against 20.3 %). On 
 transmitters that no part of the development ever read, the EER rose to 7.01 % and stayed inside the pre-registered
 band (H4 holds). An analysis written after the locked test shows what the EER hid: genuine acceptance at 1 % FAR fell
 from 87.4 % to 55.5 %. Devices from the development collection kept 81 %, but never-seen transmitters fell to 13 %. On
-those transmitters PLDA was worse than plain cosine scoring for every backbone. **The system can be used as a second
+those transmitters PLDA was worse than plain cosine scoring for every backbone. This rests on 11 transmitters, the same
+in every fold: the direction holds in 5 of 5 folds for every learned system, but the size of the drop is uncertain. **The system can be used as a second
 factor for device populations like those it was developed on, at new receivers in the same building. It must not
 decide alone for hardware it has never seen.**
 
@@ -171,7 +172,21 @@ recent WiSig methods cited in section 2, for two reasons.
   networks and the PLDA are never changed after training. CRODA-ST uses its enrollment packets to adapt the model
   to the receiver, and its known classes were seen in training. A fair comparison needs a protocol in which both
   methods get the same enrollment packets, the claimed devices are new and the test is a week later. We did not
-  build it, so CRODA-ST remains untested in our setting.
+  build it, so CRODA-ST itself remains untested in our setting.
+  **Its mechanism was tested as a controlled substitute** (`archive/Zahraa` nb 56–57), as DRIFT's was (below). The
+  spectrum network was fine-tuned with each device's enrollment packets and a contrastive loss that pulls the same
+  device together across receivers. Everything else (folds, data, thresholds, quality check) was kept as the control.
+  This corresponds to the first of CRODA-ST's two components, its structure anchoring (target-class anchoring plus
+  cross-receiver contrast). The second, rejection-oriented alignment, was not tested. In CRODA-ST's own ablation, the
+  first component alone leaves 23.6 % false accepts at 90 % genuine acceptance, and the full method 4.7 % [4].
+  * The main EER fell from 6.15 to 5.67 %, and from 7.26 to 6.48 % one session later, consistent across folds. It
+    missed the pre-set bar for adoption by 0.02 points.
+  * Against the copy attack it was not easier to fool: the EER between genuine and forged packets moved from 33.0 to
+    32.5 %. Accepted attacker trials at the threshold rose slightly, from 5.4 to 5.9 %.
+
+  Adapting the model at enrollment therefore buys about half a point, which is less than the 0.87 points PLDA gives
+  over cosine, and it requires retraining at every enrollment. Two limits: it was tested on the spectrum network, not
+  the CRNN, and with Zahraa's six-fold protocol rather than this repository's five folds.
 * **DRIFT's [5] central idea was tested directly.** Its key component is a receiver adversary: a small discriminator
   tries to predict the receiver from the embedding, and a gradient reversal layer trains the network against it.
   `archive/Zahraa` nb 60 added exactly this to the spectrum network, with two adversary weights, keeping everything
@@ -371,8 +386,11 @@ attack was measured only in development (26.4 ± 8.0 %, close to the 30 % bar) a
 
 **Caveat.** The 11 new transmitters and the 16 receivers are the same in every fold. Fold spreads therefore understate
 the uncertainty about new hardware (effectively n = 11 devices), and the per-trial scores needed for a device bootstrap
-of this subset were not saved. The direction of the effect is consistent across folds and backbones. Its size is
-uncertain.
+of this subset were not saved. The direction of the effect is consistent: every learned system (all networks and
+the LDA) accepts fewer genuine packets on the new transmitters than on ManyTx devices in 5 of 5 folds (`crnn_plda`:
+9.6 to 21.8 % against 72.7 to 89.6 %). Only the non-ML comparator, which learns nothing from training devices, shows no
+consistent gap (3 of 5). Its size is uncertain. We therefore claim only that the system must not be trusted for
+unfamiliar hardware, not how much worse it is there.
 
 ## 10. Failure analysis
 
