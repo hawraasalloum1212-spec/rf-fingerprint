@@ -24,6 +24,7 @@ Negative results are reported too. The published ORACLE accuracy does not hold b
 
 ```
 ├── src/oracle_auth/        pipeline runner and command line
+├── scripts/                export_bundle_colab.py (builds the replay bundle from the saved Drive files)
 ├── experiments/            one file per experiment, in run order (stages.json)
 │   ├── 00_setup/           configuration, 802.11a receiver, channel-free traits, evaluation harness
 │   ├── 01_operating_points/ … 09_iq_profile/
@@ -37,13 +38,13 @@ Negative results are reported too. The published ORACLE accuracy does not hold b
 ## Quick start: rerun everything without the 10 GB of raw data
 
 ```bash
-git clone https://github.com/<USER>/<REPO>.git && cd <REPO>
+git clone https://github.com/hawraasalloum1212-spec/rf-fingerprint.git && cd rf-fingerprint/oracle
 pip install -e ".[neural,test]"
 wget <RELEASE-URL>/oracle_cache.zip && unzip oracle_cache.zip -d data/bundle      # -> data/bundle/cache/*.npz
 python -m oracle_auth run            # all 79 stages, in order (replay mode is detected automatically)
 ```
 
-In Google Colab, use the same lines with `!` in front and `%cd <REPO>` for the `cd`.
+In Google Colab, use the same lines with `!` in front and `%cd rf-fingerprint/oracle` for the `cd`, or open [notebooks/run_on_colab.ipynb](notebooks/run_on_colab.ipynb).
 
 The last stage, `verify`, compares every table of this run with `results/paper/`. It prints MATCH or DIFFERS per table and writes `results/run/X2_reproduction_check.csv`.
 
