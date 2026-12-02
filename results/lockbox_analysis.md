@@ -1,6 +1,6 @@
 # Locked test: post-hoc analysis (exploratory)
 
-Written after the locked test (`lockbox/ACCESS_LOG.md`), from the committed result files only, by `scripts/analyze_lockbox.py`. No packet was read again and the pre-registered choice (`crnn_plda`) is **not** changed by anything below. All p values are exploratory. Values are percent, mean ± sample sd (ddof = 1) over 5 folds, one packet unless stated.
+Written after the locked test (`lockbox/ACCESS_LOG.md`), from the committed result files only, by `analysis/analyze_lockbox.py`. No packet was read again and the pre-registered choice (`crnn_plda`) is **not** changed by anything below. All p values are exploratory. Values are percent, mean ± sample sd (ddof = 1) over 5 folds, one packet unless stated.
 
 **Caveat for every locked-test number.** The 11 never-seen transmitters and the 16 locked receivers are the same in every fold; only the 15 ManyTx claimed devices change. Fold spreads and fold t tests therefore understate the uncertainty about *new hardware* (effectively n = 11 devices). Per-trial scores of the locked test were not saved, so a device bootstrap of the subsets cannot be computed from the committed files.
 

@@ -64,6 +64,8 @@ src/rffa/                   the package
   attacks.py, ris.py        spectrum-copy attack; BRISC RIS emulation
   lockbox.py                manifest from counts only, freeze/verify, guarded download, access log
 scripts/                    one script per step (see "Reproduce")
+analysis/                   post-hoc analyses of the locked test, from committed result files only (outside the
+                            freeze, so adding them does not reopen the locked test)
 notebooks/                  thin Colab runners for the scripts
 tests/                      pytest: metrics, leakage guards, signal operations, PLDA, the lockbox guard
 results/                    committed outputs: tables.md, summary.json, selection.json, figures/, lockbox/

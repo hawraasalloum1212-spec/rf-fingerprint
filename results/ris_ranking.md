@@ -1,6 +1,6 @@
 # Selection under the RIS constraint (descriptive)
 
-Written after the locked test by `scripts/analyze_ris_ranking.py` from `results/summary.json` (`ris`, 5 development folds). Main EER in percent, one packet, mean over folds; in brackets, the number of folds in which the system is lower than the selected `crnn_plda`. 'pass' = EER on the packets that pass the quality check. Templates and thresholds are those set without the RIS. Lowest eligible value per row in bold. `fusion_plda` is shown for reference; it is excluded by the security bar.
+Written after the locked test by `analysis/analyze_ris_ranking.py` from `results/summary.json` (`ris`, 5 development folds). Main EER in percent, one packet, mean over folds; in brackets, the number of folds in which the system is lower than the selected `crnn_plda`. 'pass' = EER on the packets that pass the quality check. Templates and thresholds are those set without the RIS. Lowest eligible value per row in bold. `fusion_plda` is shown for reference; it is excluded by the security bar.
 
 | condition | crnn_plda all | crnn_plda pass | crnn_cos all | crnn_cos pass | fusion_cos all | fusion_cos pass | fusion_plda all | fusion_plda pass | best eligible (all packets) |
 |---|---|---|---|---|---|---|---|---|---|

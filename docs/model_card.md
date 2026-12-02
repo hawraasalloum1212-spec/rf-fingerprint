@@ -32,7 +32,7 @@ sample sd (ddof = 1).
 | Attacker copying the claimed device's spectrum | development / locked test | strongest copy accepted 20.3 ± 4.0 % / 12.6 ± 2.1 % | **never as the only factor** |
 | Moving device, other building, other capture campaign | not tested | — | **unknown**: do not use without a new test |
 
-**Does the choice of `crnn_plda` hold under the RIS?** (`results/ris_ranking.md`, from `scripts/analyze_ris_ranking.py`)
+**Does the choice of `crnn_plda` hold under the RIS?** (`results/ris_ranking.md`, from `analysis/analyze_ris_ranking.py`)
 Yes wherever the table above says "yes": it has the lowest EER of the eligible systems in every clean and 20 dB
 condition, and it is level with `fusion_cos` at 10 dB with the adaptive RIS (8.30 vs 8.48 %). At 10 dB without the
 adaptive RIS the ranking reverses: `fusion_cos` is 0.76 points lower, in 4 of 5 folds. At 0 dB `crnn_cos` is lowest,

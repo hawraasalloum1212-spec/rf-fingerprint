@@ -13,7 +13,7 @@ understate the uncertainty about new devices; read them as "stable over the Many
 intervals. Per-trial scores of the locked test were not saved, so a device bootstrap of the subsets is not possible
 from the committed files.
 
-Usage: python scripts/analyze_lockbox.py
+Usage: python analysis/analyze_lockbox.py
 """
 from __future__ import annotations
 
@@ -68,7 +68,7 @@ def main():
     js = {"note": __doc__.split("\n\n")[0], "n_folds": nf}
     L = ["# Locked test: post-hoc analysis (exploratory)", "",
          "Written after the locked test (`lockbox/ACCESS_LOG.md`), from the committed result files only, by "
-         "`scripts/analyze_lockbox.py`. No packet was read again and the pre-registered choice (`crnn_plda`) is "
+         "`analysis/analyze_lockbox.py`. No packet was read again and the pre-registered choice (`crnn_plda`) is "
          "**not** changed by anything below. All p values are exploratory. Values are percent, mean ± sample sd "
          "(ddof = 1) over 5 folds, one packet unless stated.", "",
          "**Caveat for every locked-test number.** The 11 never-seen transmitters and the 16 locked receivers are the "

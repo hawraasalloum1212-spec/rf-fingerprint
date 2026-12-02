@@ -11,7 +11,7 @@ At 0 dB no packet passes, so only 'all packets' exists there.
 
 Writes results/ris_ranking.md and results/ris_ranking.json.
 
-Usage: python scripts/analyze_ris_ranking.py
+Usage: python analysis/analyze_ris_ranking.py
 """
 from __future__ import annotations
 
@@ -35,7 +35,7 @@ def main():
     assert len(folds) == 5, len(folds)
     out = {}
     L = ["# Selection under the RIS constraint (descriptive)", "",
-         "Written after the locked test by `scripts/analyze_ris_ranking.py` from `results/summary.json` (`ris`, 5 "
+         "Written after the locked test by `analysis/analyze_ris_ranking.py` from `results/summary.json` (`ris`, 5 "
          "development folds). Main EER in percent, one packet, mean over folds; in brackets, the number of folds in "
          "which the system is lower than the selected `crnn_plda`. 'pass' = EER on the packets that pass the quality "
          "check. Templates and thresholds are those set without the RIS. Lowest eligible value per row in bold. "

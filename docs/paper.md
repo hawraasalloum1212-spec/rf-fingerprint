@@ -224,7 +224,7 @@ slower than 32-bit on one CPU thread when packets arrive one at a time (8.6 agai
 batches (1.6–1.9 ms).
 
 **Does the selection hold under the RIS?** We re-ranked the three systems that passed the security bar in every RIS
-condition (`scripts/analyze_ris_ranking.py`, `results/ris_ranking.md`). EER on all packets, mean of 5 folds; the
+condition (`analysis/analyze_ris_ranking.py`, `results/ris_ranking.md`). EER on all packets, mean of 5 folds; the
 brackets give the folds in which the system beats `crnn_plda`.
 
 | condition | crnn_plda | fusion_cos | crnn_cos | lowest |
@@ -278,8 +278,8 @@ In UTC, on 2026-12-01:
 | 19:20–19:41 | RESULT rows for folds 0–4 (EER 7.34, 6.91, 6.68, 6.97, 7.17 %) | — | — |
 
 No rerun was requested (`run_lockbox.py` refuses a second evaluation without `--rerun-reason`, which would be logged).
-The analyses written afterwards (`scripts/analyze_lockbox.py`,
-`scripts/analyze_ris_ranking.py`) read only the committed result files, not the test data.
+The analyses written afterwards (`analysis/analyze_lockbox.py`,
+`analysis/analyze_ris_ranking.py`) read only the committed result files, not the test data.
 
 **Pre-registered result.** `crnn_plda`, one packet: EER **7.01 ± 0.25 %** over the 5 fold runs (90 % device bootstrap,
 mean over folds 5.0–9.1 %). It is inside the band 1.66–8.61 %, so **H4 holds**. About 10,000 genuine and 10,000
@@ -374,7 +374,7 @@ uncertain.
   hash.
 * A rerun is accepted if every candidate's main EER is within 0.5 points per fold and 0.3 points on the 5-fold mean,
   and the selection is unchanged. `scripts/compare_reproduction.py` checks this.
-* The post-hoc analyses are `python scripts/analyze_lockbox.py` and `python scripts/analyze_ris_ranking.py`. They run on the committed result files only, with no GPU
+* The post-hoc analyses are `python analysis/analyze_lockbox.py` and `python analysis/analyze_ris_ranking.py`. They run on the committed result files only, with no GPU
   and no data.
 * Who did what: `docs/contributions.md`.
 
