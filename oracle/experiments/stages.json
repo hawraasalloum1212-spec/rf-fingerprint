@@ -1,0 +1,982 @@
+{
+ "pipeline": "ORACLE RF-fingerprint authentication",
+ "stages": [
+  {
+   "id": "config",
+   "file": "experiments/00_setup/001_config_configuration_and_data.py",
+   "title": "Configuration: paths, distance split, constants, list of recordings (raw or replay)",
+   "outputs": [],
+   "enabled": true,
+   "notebook_cells": [
+    "1"
+   ]
+  },
+  {
+   "id": "receiver",
+   "file": "experiments/00_setup/002_receiver_ieee80211a_receiver.py",
+   "title": "IEEE 802.11a preamble, Schmidl-Cox frame detector and the frame check on real recordings",
+   "outputs": [],
+   "enabled": true,
+   "notebook_cells": [
+    "3"
+   ]
+  },
+  {
+   "id": "features",
+   "file": "experiments/00_setup/003_features_channel_free_traits.py",
+   "title": "Channel removal (LTF estimate, equalization, pilot tracking) and the per-frame transmitter traits",
+   "outputs": [],
+   "enabled": true,
+   "notebook_cells": [
+    "5"
+   ]
+  },
+  {
+   "id": "icc",
+   "file": "experiments/00_setup/004_icc_trait_stability_icc.py",
+   "title": "Did the filter remove the distance? Stability (ICC) of every trait across recordings",
+   "outputs": [
+    "icc_v1.csv",
+    "icc_v2.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "7"
+   ]
+  },
+  {
+   "id": "eval",
+   "file": "experiments/00_setup/005_eval_evaluation_harness.py",
+   "title": "Evaluation harness: representations, classifiers, the three scenarios (S1-S3)",
+   "outputs": [
+    "results_all.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "9"
+   ]
+  },
+  {
+   "id": "tables",
+   "file": "experiments/00_setup/006_tables_paper_tables.py",
+   "title": "Paper tables: one configuration per scenario, chosen on 38 ft only",
+   "outputs": [
+    "paper_table.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "11"
+   ]
+  },
+  {
+   "id": "A1",
+   "file": "experiments/01_operating_points/007_A1_operating_points.py",
+   "title": "OPERATING POINTS: FRR, FAR targets (1 %, 0.1 %, 0.01 %), worst attacker pair",
+   "outputs": [
+    "operating_points.csv",
+    "test_eer_descriptive.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "13"
+   ]
+  },
+  {
+   "id": "A2",
+   "file": "experiments/01_operating_points/008_A2_all_attacker_target_pairs.py",
+   "title": "A2. ALL ATTACKER-TARGET PAIRS AT EVERY DISTANCE",
+   "outputs": [
+    "auth_most_dangerous_attacker.csv",
+    "auth_pairs_per_distance.csv",
+    "auth_pairs_stability.csv",
+    "auth_pairs_summary.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "15"
+   ]
+  },
+  {
+   "id": "A3",
+   "file": "experiments/01_operating_points/009_A3_registered_stranger_impostor.py",
+   "title": "A3. REGISTERED / STRANGER / IMPOSTOR",
+   "outputs": [
+    "auth_registered_stranger_impostor.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "17"
+   ]
+  },
+  {
+   "id": "A3c",
+   "file": "experiments/01_operating_points/010_A3c_registered_stranger_impostor_consistent.py",
+   "title": "A3c. REGISTERED / STRANGER / IMPOSTOR \u2014 CONSISTENT WITH A1/A2",
+   "outputs": [
+    "auth_A3c_calibration.csv",
+    "auth_A3c_records.csv",
+    "auth_A3c_side_by_side.csv",
+    "auth_A3c_worst_pairs.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "19"
+   ]
+  },
+  {
+   "id": "A4",
+   "file": "experiments/01_operating_points/011_A4_identity_consistent_margin_stepup.py",
+   "title": "A4. IDENTITY-CONSISTENT VERIFICATION + MARGIN + STEP-UP",
+   "outputs": [
+    "auth_A4_dangerous_pairs.csv",
+    "auth_A4_rules.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "21"
+   ]
+  },
+  {
+   "id": "A5",
+   "file": "experiments/01_operating_points/012_A5_joint_calibration.py",
+   "title": "A5. JOINT CALIBRATION + FAILURE BREAKDOWN (needs the A3c cell above)",
+   "outputs": [
+    "auth_A5_access.csv",
+    "auth_A5_calibration.csv",
+    "auth_A5_failures.csv",
+    "auth_A5_worst_pairs.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "22"
+   ]
+  },
+  {
+   "id": "A6",
+   "file": "experiments/01_operating_points/013_A6_target_specific_thresholds.py",
+   "title": "A6. TARGET-SPECIFIC THRESHOLDS + COMPETITOR MARGIN (A1/A2 model unchanged)",
+   "outputs": [
+    "auth_A6_pairs.csv",
+    "auth_A6_results.csv",
+    "auth_A6_val_targets.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "23"
+   ]
+  },
+  {
+   "id": "A7",
+   "file": "experiments/01_operating_points/014_A7_same_gar_comparison.py",
+   "title": "A7. SAME-GAR COMPARISON: T3 vs a STRICTER GLOBAL THRESHOLD (run after A6)",
+   "outputs": [
+    "auth_A7_paired.csv",
+    "auth_A7_same_gar.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "24"
+   ]
+  },
+  {
+   "id": "P0",
+   "file": "experiments/02_published_baselines/015_P0_shared_experiment_harness.py",
+   "title": "P0. SHARED HARNESS FOR THE PAPER EXPERIMENTS (run once, right after section 5)",
+   "outputs": [],
+   "enabled": true,
+   "notebook_cells": [
+    "25"
+   ]
+  },
+  {
+   "id": "C2",
+   "file": "experiments/02_published_baselines/016_C2_snr_conditioned_references.py",
+   "title": "C2. SNR-CONDITIONED REFERENCES WITH SEVERAL ENROLLMENT DISTANCES (your idea + the paper's enrollment)",
+   "outputs": [
+    "C2_feasibility.csv",
+    "C2_paired.csv",
+    "C2_results.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "26"
+   ]
+  },
+  {
+   "id": "C2b",
+   "file": "experiments/02_published_baselines/017_C2b_snr_conditioned_check.py",
+   "title": "C2 check: (1) did the conditioning finish?  (2) is best match better than simply a stricter global threshold?",
+   "outputs": [],
+   "enabled": true,
+   "notebook_cells": [
+    "27"
+   ]
+  },
+  {
+   "id": "C1",
+   "file": "experiments/02_published_baselines/018_C1_channel_conditioned_enrollment.py",
+   "title": "C1. CHANNEL-CONDITIONED ENROLLMENT: \"make device A at 8 ft look like it is at the probe's distance\"",
+   "outputs": [
+    "C1_feasibility.csv",
+    "C1_paired.csv",
+    "C1_results.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "28"
+   ]
+  },
+  {
+   "id": "P1",
+   "file": "experiments/02_published_baselines/019_P1_distance_invariance_diagnosis.py",
+   "title": "P1. PAPER 1 (distance-invariant RFF) \u2014 DIAGNOSIS: which traits change with distance?",
+   "outputs": [
+    "P1_feature_stability.csv",
+    "P1_pair_separation.csv",
+    "P1_shift_by_distance.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "29"
+   ]
+  },
+  {
+   "id": "P2",
+   "file": "experiments/02_published_baselines/020_P2_fisher_feature_selection.py",
+   "title": "P2. DISTANCE-ROBUST FEATURE SELECTION (Methodology 1)",
+   "outputs": [],
+   "enabled": true,
+   "notebook_cells": [
+    "30"
+   ]
+  },
+  {
+   "id": "P2b",
+   "file": "experiments/02_published_baselines/021_P2b_fisher_selection_check.py",
+   "title": "P2b CHECK: is Fisher feature selection better than the baseline at EVERY genuine-acceptance level? (run after P0 and P2)",
+   "outputs": [],
+   "enabled": true,
+   "notebook_cells": [
+    "31"
+   ]
+  },
+  {
+   "id": "P3",
+   "file": "experiments/02_published_baselines/022_P3_pair_aware_metric_learning.py",
+   "title": "P3. PAIR-AWARE WEIGHTING / REGULARIZED METRIC LEARNING (Methodology 2)",
+   "outputs": [],
+   "enabled": true,
+   "notebook_cells": [
+    "32"
+   ]
+  },
+  {
+   "id": "P4",
+   "file": "experiments/02_published_baselines/023_P4_open_set_evt.py",
+   "title": "P4. PAPER 3 (open-set prototypes + extreme value theory) \u2014 known-device check",
+   "outputs": [
+    "P4_openset.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "33"
+   ]
+  },
+  {
+   "id": "P5",
+   "file": "experiments/02_published_baselines/024_P5_triplet_domain_adversarial.py",
+   "title": "P5. PAPER 2 (triplet + domain-adversarial) and the UNSUPERVISED CONTRASTIVE paper",
+   "outputs": [],
+   "enabled": true,
+   "notebook_cells": [
+    "34"
+   ]
+  },
+  {
+   "id": "P6",
+   "file": "experiments/02_published_baselines/025_P6_coral_alignment.py",
+   "title": "P6. PAPER 1 (domain adaptation) \u2014 CORAL alignment of each unlabeled probe session",
+   "outputs": [],
+   "enabled": true,
+   "notebook_cells": [
+    "35"
+   ]
+  },
+  {
+   "id": "fix1",
+   "file": "experiments/02_published_baselines/026_fix1_restore_receiver_decision.py",
+   "title": "Restore the receiver's symbol-decision function (A5 redefined a function of the same name)",
+   "outputs": [],
+   "enabled": true,
+   "notebook_cells": [
+    "37"
+   ]
+  },
+  {
+   "id": "P7",
+   "file": "experiments/02_published_baselines/027_P7_snr_vs_distance.py",
+   "title": "P7. IS IT JUST SNR? real 62 ft vs 56 ft recordings degraded to the SAME SNR",
+   "outputs": [
+    "P7_snr_vs_distance.csv",
+    "P7_trait_shift.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "38"
+   ]
+  },
+  {
+   "id": "P8",
+   "file": "experiments/02_published_baselines/028_P8_repeated_attacks.py",
+   "title": "P8. REPEATED ATTACKS and a \"two consecutive acceptances\" policy",
+   "outputs": [
+    "P8_consecutive.csv",
+    "P8_repeated_attacks.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "39"
+   ]
+  },
+  {
+   "id": "P9",
+   "file": "experiments/02_published_baselines/029_P9_worst_pair_uncertainty.py",
+   "title": "P9. HOW CERTAIN IS THE WORST-PAIR FAR?",
+   "outputs": [],
+   "enabled": true,
+   "notebook_cells": [
+    "40"
+   ]
+  },
+  {
+   "id": "P10",
+   "file": "experiments/02_published_baselines/030_P10_summary_same_gar.py",
+   "title": "P10. SUMMARY \u2014 every method vs the baseline, at the SAME validation GAR",
+   "outputs": [
+    "P10_per_distance.csv",
+    "P10_summary.csv",
+    "P_all_results.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "41"
+   ]
+  },
+  {
+   "id": "D1",
+   "file": "experiments/03_deployment/031_D1_cascade_authentication.py",
+   "title": "D1. CASCADE AUTHENTICATION (\"speculative\" early decisions): decide fast when sure, wait when unsure",
+   "outputs": [
+    "D1_cascade.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "42"
+   ]
+  },
+  {
+   "id": "D2",
+   "file": "experiments/03_deployment/032_D2_step_up_authentication.py",
+   "title": "D2. STEP-UP AUTHENTICATION (accept / ask for a password / reject) + the SECURITY-USABILITY FRONTIER",
+   "outputs": [
+    "D2_stepup.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "44"
+   ]
+  },
+  {
+   "id": "D3",
+   "file": "experiments/03_deployment/033_D3_confusability_graph_figures.py",
+   "title": "D3. FIGURES: CONFUSABILITY GRAPH of the 16 radios + the DISTANCE DIRECTION in trait space",
+   "outputs": [],
+   "enabled": true,
+   "notebook_cells": [
+    "45"
+   ]
+  },
+  {
+   "id": "D3b",
+   "file": "experiments/03_deployment/034_D3b_distance_direction_clean.py",
+   "title": "D3b. DISTANCE DIRECTION without the failed capture (3123D58, 2 ft, run 1; SNR 0.9 dB)",
+   "outputs": [],
+   "enabled": true,
+   "notebook_cells": [
+    "46"
+   ]
+  },
+  {
+   "id": "E1",
+   "file": "experiments/04_open_set_and_new_radios/035_E1_new_radio_enrollment.py",
+   "title": "E1. APPROVED NEW-RADIO ENROLLMENT WITHOUT REFITTING (leave-one-radio-out, S3 protocol)",
+   "outputs": [
+    "E1_new_radio_enrollment.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "47"
+   ]
+  },
+  {
+   "id": "E1b",
+   "file": "experiments/04_open_set_and_new_radios/036_E1b_lifecycle_distance_gate.py",
+   "title": "E1b. SAME LIFECYCLE + A DISTANCE GATE (Mahalanobis, same frozen LDA) TO FLAG UNKNOWN RADIOS",
+   "outputs": [
+    "E1b_lifecycle_gate.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "48"
+   ]
+  },
+  {
+   "id": "E1c",
+   "file": "experiments/04_open_set_and_new_radios/037_E1c_unregistered_attacker.py",
+   "title": "E1c. UNREGISTERED RADIO AS AN ATTACKER \u2014 per-claim FAR (comparable to the paper's FAR), 0.1 % target",
+   "outputs": [
+    "E1c_unregistered_attacker.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "49"
+   ]
+  },
+  {
+   "id": "E2",
+   "file": "experiments/04_open_set_and_new_radios/038_E2_unknown_device_tradeoff.py",
+   "title": "E2. CAN WE BLOCK UNKNOWN DEVICES BETTER? decision length x distance-gate level (leave-one-radio-out)",
+   "outputs": [
+    "E2_unknown_device_tradeoff.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "50"
+   ]
+  },
+  {
+   "id": "E3",
+   "file": "experiments/04_open_set_and_new_radios/039_E3_distance_aware_gate.py",
+   "title": "E3. DISTANCE-AWARE GATE: gate radius calibrated on held-out ENROLLED distances (no test data)",
+   "outputs": [
+    "E3_distance_aware_gate.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "51"
+   ]
+  },
+  {
+   "id": "E4",
+   "file": "experiments/04_open_set_and_new_radios/040_E4_two_branch_system.py",
+   "title": "E4. TWO-BRANCH SYSTEM: router \"is this a registered radio?\" -> insider branch or unknown branch",
+   "outputs": [
+    "E4_two_branch.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "52"
+   ]
+  },
+  {
+   "id": "E5",
+   "file": "experiments/04_open_set_and_new_radios/041_E5_gate_matched_gar.py",
+   "title": "E5. (a) GATE vs NO GATE AT THE SAME GAR  (b) ARE D58 AND D79 SEPARABLE AT ALL?",
+   "outputs": [
+    "E5a_gate_matched_gar.csv",
+    "E5b_D58_vs_D79_separability.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "53"
+   ]
+  },
+  {
+   "id": "E6",
+   "file": "experiments/04_open_set_and_new_radios/042_E6_richer_features.py",
+   "title": "E6. RICHER RF REPRESENTATION vs THE UNKNOWN-DEVICE ATTACK (leave-one-radio-out, same protocol as E2)",
+   "outputs": [
+    "E6_richer_features.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "54"
+   ]
+  },
+  {
+   "id": "E7",
+   "file": "experiments/04_open_set_and_new_radios/043_E7_direction_ablation.py",
+   "title": "E7. \"DIRECTION ABLATION\" (from the refusal-direction idea): project out the distance-drift directions",
+   "outputs": [
+    "E7_direction_ablation.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "55"
+   ]
+  },
+  {
+   "id": "E8",
+   "file": "experiments/04_open_set_and_new_radios/044_E8_jitter_and_trajectory.py",
+   "title": "E8. TWO NEW FINGERPRINTS TESTABLE ON ORACLE: (a) packet-to-packet JITTER, (b) each radio's own DRIFT TRAJECTORY",
+   "outputs": [
+    "E8_jitter_trajectory.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "56"
+   ]
+  },
+  {
+   "id": "E9",
+   "file": "experiments/04_open_set_and_new_radios/045_E9_gar_far_curves_paper_split.py",
+   "title": "E9. Full GAR-vs-FAR curves on the paper's distance split",
+   "outputs": [
+    "E9_curves.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "59"
+   ]
+  },
+  {
+   "id": "E9c",
+   "file": "experiments/04_open_set_and_new_radios/046_E9c_gar_far_curves_confirmation_split.py",
+   "title": "E9 (confirmation). Same curves on a fresh, never-inspected distance split (switch, run, restore)",
+   "outputs": [
+    "E9_curves.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "58",
+    "59",
+    "60"
+   ]
+  },
+  {
+   "id": "E9s",
+   "file": "experiments/04_open_set_and_new_radios/047_E9s_both_splits_summary.py",
+   "title": "both_splits_summary",
+   "outputs": [
+    "E9_curves.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "62"
+   ]
+  },
+  {
+   "id": "E10",
+   "file": "experiments/04_open_set_and_new_radios/048_E10_more_packets_lookalike.py",
+   "title": "E10 (v2). MORE PACKETS + LOOK-ALIKE FAR: 256 / 512 / 1024 / 2048 packets, BOTH distance splits",
+   "outputs": [
+    "E10_more_packets_lookalike.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "64"
+   ]
+  },
+  {
+   "id": "F1",
+   "file": "experiments/05_advanced_verifiers/049_F1_identity_specific_region.py",
+   "title": "F1. IDENTITY-SPECIFIC ACCEPTANCE REGION (\"is this signal shaped like D79's OWN variation?\")",
+   "outputs": [
+    "F1_identity_gate.csv",
+    "F1_windows.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "65"
+   ]
+  },
+  {
+   "id": "F2",
+   "file": "experiments/05_advanced_verifiers/050_F2_risk_aware.py",
+   "title": "F2. RISK-AWARE AUTHENTICATION: stricter treatment only for identities that have a close look-alike",
+   "outputs": [
+    "F2_risk_aware.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "66"
+   ]
+  },
+  {
+   "id": "F3",
+   "file": "experiments/05_advanced_verifiers/051_F3_sequential.py",
+   "title": "F3. SEQUENTIAL (ADAPTIVE) AUTHENTICATION: decide at 256 packets when sure, listen to 512 only when unsure",
+   "outputs": [
+    "F3_sequential.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "67"
+   ]
+  },
+  {
+   "id": "F4",
+   "file": "experiments/05_advanced_verifiers/052_F4_likelihood_ratio.py",
+   "title": "F4. CLAIMED-IDENTITY LIKELIHOOD RATIO:  \u039b_A(x) = log p(x | A) \u2212 log p(x | background)",
+   "outputs": [
+    "F4_likelihood_ratio.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "68"
+   ]
+  },
+  {
+   "id": "F5",
+   "file": "experiments/05_advanced_verifiers/053_F5_sprt.py",
+   "title": "F5. SEQUENTIAL PROBABILITY RATIO TEST (SPRT) WITH A PACKET-CORRELATION MODEL",
+   "outputs": [
+    "F5_sprt.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "69"
+   ]
+  },
+  {
+   "id": "G1",
+   "file": "experiments/05_advanced_verifiers/054_G1_graph_guided_hybrid.py",
+   "title": "G1. GRAPH-GUIDED HYBRID VERIFICATION (stage 1 = current system, stage 2 = specialised verifier for the claimed radio)",
+   "outputs": [
+    "G1_hybrid_graph.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "71"
+   ]
+  },
+  {
+   "id": "G1b",
+   "file": "experiments/05_advanced_verifiers/055_G1b_graph_ablation.py",
+   "title": "G1b (v2, with error log). DOES THE GRAPH MATTER? Confusability-graph neighbourhood verification vs RANDOM neighbours",
+   "outputs": [
+    "G1b_graph_ablation.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "84"
+   ]
+  },
+  {
+   "id": "H1",
+   "file": "experiments/05_advanced_verifiers/056_H1_combined_pipeline.py",
+   "title": "H1. THE COMBINED PIPELINE (+ \"multi-agent\" vote) WITH A FULL ABLATION",
+   "outputs": [
+    "H1_pipeline.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "85"
+   ]
+  },
+  {
+   "id": "H2",
+   "file": "experiments/05_advanced_verifiers/057_H2_session_level.py",
+   "title": "H2. SESSION LEVEL: \"security proxy\" (attempt budget / lockout) + \"durable agent\" (continuous re-authentication)",
+   "outputs": [
+    "H2_sessions.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "86"
+   ]
+  },
+  {
+   "id": "fix2",
+   "file": "experiments/06_final_untouched_test/058_fix2_restore_receiver_decision.py",
+   "title": "Restore the receiver's symbol-decision function before processing new samples",
+   "outputs": [],
+   "enabled": true,
+   "notebook_cells": [
+    "87"
+   ]
+  },
+  {
+   "id": "Z1",
+   "file": "experiments/06_final_untouched_test/059_Z1_untouched_samples.py",
+   "title": "Z1. PROCESS THE NEVER-SEEN PART OF THE RECORDINGS (samples 8 M \u2013 20 M) FOR AN UNTOUCHED FINAL TEST",
+   "outputs": [],
+   "enabled": true,
+   "notebook_cells": [
+    "88"
+   ]
+  },
+  {
+   "id": "untouched",
+   "file": "experiments/06_final_untouched_test/060_untouched_untouched_helper.py",
+   "title": "Helper: swap test recordings for their never-seen part (used by E11)",
+   "outputs": [],
+   "enabled": true,
+   "notebook_cells": [
+    "89"
+   ]
+  },
+  {
+   "id": "E11",
+   "file": "experiments/04_open_set_and_new_radios/061_E11_leave4out_new_radios.py",
+   "title": "E11. LEAVE-4-RADIOS-OUT: NEW RADIOS NEVER SEEN IN TRAINING, ATTACKED BY OTHER UNSEEN RADIOS",
+   "outputs": [
+    "E11_leave4out_new_radios.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "90"
+   ]
+  },
+  {
+   "id": "Z2",
+   "file": "experiments/06_final_untouched_test/062_Z2_final_frozen_comparison.py",
+   "title": "Z2. FINAL FROZEN COMPARISON ON UNTOUCHED DATA (run ONCE; whatever it shows is what the paper reports)",
+   "outputs": [
+    "Z2_final_untouched.csv",
+    "Z2_final_windows.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "91"
+   ]
+  },
+  {
+   "id": "E12",
+   "file": "experiments/04_open_set_and_new_radios/063_E12_full_open_set.py",
+   "title": "E12. FULL OPEN SET: KNOWN radios + NEW radios (never trained) + STRANGERS (never trained, never registered)",
+   "outputs": [
+    "E12_full_open_set.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "92"
+   ]
+  },
+  {
+   "id": "S0",
+   "file": "experiments/07_spoofing/064_S0_cfo_clock_link.py",
+   "title": "S0. ARE CFO AND CLOCK DRIFT LINKED? (same oscillator -> should move together across radios)",
+   "outputs": [],
+   "enabled": true,
+   "notebook_cells": [
+    "94"
+   ]
+  },
+  {
+   "id": "E13",
+   "file": "experiments/07_spoofing/065_E13_spoofing.py",
+   "title": "E13. SPOOFING: STRANGERS WHO COPY THE TARGET'S HARDWARE TRAITS",
+   "outputs": [
+    "E13_spoofing.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "95"
+   ]
+  },
+  {
+   "id": "E14",
+   "file": "experiments/07_spoofing/066_E14_anti_spoofing.py",
+   "title": "E14. ANTI-SPOOFING DEFENSES: checks a spoofer cannot pass by copying the target's AVERAGE traits",
+   "outputs": [
+    "E14_antispoofing.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "96"
+   ]
+  },
+  {
+   "id": "E15",
+   "file": "experiments/07_spoofing/067_E15_anti_spoofing_matched_gar.py",
+   "title": "E15. ANTI-SPOOFING, ROUND 2: OSCILLATOR WANDER + TRAIT CO-MOVEMENT, compared AT THE SAME GAR",
+   "outputs": [
+    "E15_antispoofing_matched.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "97"
+   ]
+  },
+  {
+   "id": "E16",
+   "file": "experiments/07_spoofing/068_E16_lookalike_verifiers.py",
+   "title": "E16. NEW VERIFIERS FOR HARDWARE LOOK-ALIKES: (A1) cohort likelihood ratio, (A2) channel-robust LR, (C) worst-pair (CVaR) metric",
+   "outputs": [
+    "E16_new_verifiers.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "98"
+   ]
+  },
+  {
+   "id": "E17",
+   "file": "experiments/07_spoofing/069_E17_confusability_aware_evidence.py",
+   "title": "E17. (B) CONFUSABILITY-AWARE EVIDENCE: more packets only for claims of radios that have close look-alikes",
+   "outputs": [
+    "E17_risk_aware_packets.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "99"
+   ]
+  },
+  {
+   "id": "E18",
+   "file": "experiments/08_drift_transfer/070_E18_drift_transfer_ablation.py",
+   "title": "E18. ABLATION OF THE PROPOSED METHOD: \"POPULATION DRIFT TRANSFER\" FOR ONE-RECORDING ENROLLMENT",
+   "outputs": [
+    "E18_drift_transfer_ablation.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "100"
+   ]
+  },
+  {
+   "id": "E19",
+   "file": "experiments/08_drift_transfer/071_E19_hierarchical.py",
+   "title": "E19. HIERARCHICAL POPULATION-TO-DEVICE AUTHENTICATION (combines the three parts that worked)",
+   "outputs": [
+    "E19_hierarchical.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "101"
+   ]
+  },
+  {
+   "id": "E20",
+   "file": "experiments/08_drift_transfer/072_E20_adaptive_shrinkage.py",
+   "title": "E20. DATA-ADAPTIVE SHRINKAGE: each radio trusts its OWN spread in proportion to how much data it has",
+   "outputs": [
+    "E20_adaptive_shrinkage.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "102"
+   ]
+  },
+  {
+   "id": "E21",
+   "file": "experiments/08_drift_transfer/073_E21_k_sensitivity.py",
+   "title": "E21. SENSITIVITY: HOW MANY DRIFT DIRECTIONS (k = 0 ... 5)?",
+   "outputs": [
+    "E21_k_sensitivity.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "103"
+   ]
+  },
+  {
+   "id": "E22",
+   "file": "experiments/08_drift_transfer/074_E22_eigenfingerprint_baseline.py",
+   "title": "E22. BASELINE COMPARISON: RF EIGENFINGERPRINTS vs OUR DRIFT-SUBSPACE TRANSFER (same open-set protocol)",
+   "outputs": [
+    "E22_eigenfingerprint_baseline.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "104"
+   ]
+  },
+  {
+   "id": "E23",
+   "file": "experiments/08_drift_transfer/075_E23_nuisance_baselines_plda.py",
+   "title": "E23. ESTABLISHED NUISANCE-COMPENSATION METHODS vs OURS, + a new combination (drift transfer + PLDA)",
+   "outputs": [
+    "E23_nuisance_baselines_plda.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "105"
+   ]
+  },
+  {
+   "id": "G2",
+   "file": "experiments/05_advanced_verifiers/076_G2_trajectory_consistency.py",
+   "title": "G2. TRAJECTORY-CONSISTENT AUTHENTICATION: is the evidence STABLE as packets arrive?",
+   "outputs": [
+    "G2_trajectory.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "107"
+   ]
+  },
+  {
+   "id": "E24a",
+   "file": "experiments/09_iq_profile/077_E24a_iq_profile_pilot.py",
+   "title": "E24a. PILOT: PER-SUBCARRIER I/Q-IMBALANCE PROFILE \u2014 is there radio-specific information beyond the one-number IQ trait?",
+   "outputs": [
+    "E24a_iq_profile_pilot.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "108"
+   ]
+  },
+  {
+   "id": "D4",
+   "file": "experiments/03_deployment/078_D4_outlier_sensitivity.py",
+   "title": "D4. Sensitivity check: S3 with vs without the outlier enrollment recording (3123D58, 2 ft, run 1)",
+   "outputs": [],
+   "enabled": true,
+   "notebook_cells": [
+    "113",
+    "114",
+    "115",
+    "116"
+   ]
+  },
+  {
+   "id": "D3c",
+   "file": "experiments/03_deployment/079_D3c_largest_drift_recordings.py",
+   "title": "Inspection: the 8 recordings that drift most along the distance direction (printout)",
+   "outputs": [],
+   "enabled": false,
+   "notebook_cells": [
+    "111"
+   ]
+  },
+  {
+   "id": "verify",
+   "file": "experiments/06_final_untouched_test/080_verify_reproduction_check.py",
+   "title": "Reproduction check: every recomputed table against the one in the report",
+   "outputs": [
+    "X2_reproduction_check.csv"
+   ],
+   "enabled": true,
+   "notebook_cells": [
+    "X2"
+   ]
+  },
+  {
+   "id": "export",
+   "file": "experiments/06_final_untouched_test/081_export_export_reproduction_bundle.py",
+   "title": "Export the reproduction bundle (per-frame traits, manifest, reference tables, versions)",
+   "outputs": [
+    "*.csv"
+   ],
+   "enabled": false,
+   "notebook_cells": [
+    "X1"
+   ]
+  },
+  {
+   "id": "E10v1",
+   "file": "experiments/04_open_set_and_new_radios/082_E10v1_more_packets_full_recordings.py",
+   "title": "E10 (v1). Twins with more evidence: 512-2048 packets per decision (needs the FULL 20 M recordings, N_READ = 20_000_000)",
+   "outputs": [
+    "E10_more_packets.csv"
+   ],
+   "enabled": false,
+   "notebook_cells": [
+    "63"
+   ]
+  }
+ ]
+}
