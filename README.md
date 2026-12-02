@@ -17,8 +17,37 @@ The two tracks disagree on one consequential point: Zahraa's fusion of the spect
 the same fusion found no gain. Here both are scored on identical trials and a **pre-registered rule** (accuracy under a
 security bar) decides. See [`PREREGISTRATION.md`](PREREGISTRATION.md).
 
-> **Results:** filled in by `scripts/report.py` → [`results/tables.md`](results/tables.md) (development, 5 folds) and
-> [`results/lockbox/`](results/lockbox) (locked test, run once). Nothing in this README is a result until those files exist.
+## Results
+
+Full write-up: [`docs/paper.md`](docs/paper.md). Tables: [`results/tables.md`](results/tables.md) (development, 5 device
+folds) and [`results/lockbox_analysis.md`](results/lockbox_analysis.md) (locked test, analysed after it was run). Numbers
+are one packet, mean ± sample sd over folds; TAR = genuine packets accepted at 1 % FAR.
+
+| | development (ManyTx, week later) | locked test (16 new receivers, run once) |
+|---|---|---|
+| selected system (pre-registered rule) | `crnn_plda`: 2 CRNNs, PLDA, two-session templates, quality check | same, unchanged |
+| EER | **4.43 ± 0.70 %** | **7.01 ± 0.25 %**, inside the pre-registered band 1.66–8.61 % → **H4 holds** |
+| TAR, all claimed devices | 87.4 % | 55.5 % |
+| TAR, devices from the development collection | 87.4 % | 81.2 % |
+| TAR, 11 never-seen transmitters | — | **13.1 %** |
+| strongest spectrum copy accepted | 20.3 % | 12.6 % |
+| best comparator (LDA / ORACLE-style CNN / non-ML CFO) | 9.79 / 13.17 / 13.82 % EER, all worse in 5 of 5 folds (**H1 supported**) | 12.81 / 14.50 / 15.88 % |
+
+* **H2, fusion:** the CNN + CRNN fusion is not significantly more accurate (−0.21 points, p = 0.46) and accepts twice as
+  many copied packets (40.4 % vs 20.3 %). The simpler CRNN system is kept, which resolves the disagreement between the tracks.
+* **H3, design parts:** two-session templates (+3.1 points without), the quality check (+1.8), PLDA (+0.9) and the
+  hardware branch (+1.8) are needed. The per-receiver check, TGn augmentation and a second network add little.
+* **Locked test:** the system works at new receivers for the kind of devices it was developed on, but **not for
+  hardware it never saw**. On those devices the PLDA layer does worse than plain cosine scoring for every network
+  (`results/lockbox_analysis.md`, section C). A post-hoc run shows `fusion_cos` doing better there. The selection is
+  not changed on test data, and its security on new hardware is untested.
+* **Constraint (RIS):** usable at 20 dB SNR, or at 10 dB only with an adaptive RIS configuration. At 0 dB the quality
+  check refuses every packet. 8-bit edge models keep the accuracy (±0.06 points).
+* **Recommendation:** a second factor for known hardware populations, never the only factor, and a human
+  decision for unfamiliar devices. Conditions of use: [`docs/model_card.md`](docs/model_card.md).
+* **Code review (2026-12-02):** no defect changes a committed number, the selection or H4. Corrections to the
+  post-hoc reports, the limits of the locked-test guard and latent code issues are listed in
+  [`docs/known_issues.md`](docs/known_issues.md).
 
 ## Repository layout
 
@@ -38,6 +67,8 @@ src/rffa/                   the package
   attacks.py, ris.py        spectrum-copy attack; BRISC RIS emulation
   lockbox.py                manifest from counts only, freeze/verify, guarded download, access log
 scripts/                    one script per step (see "Reproduce")
+analysis/                   post-hoc analyses of the locked test, from committed result files only (outside the
+                            freeze, so adding them does not reopen the locked test)
 notebooks/                  thin Colab runners for the scripts
 tests/                      pytest: metrics, leakage guards, signal operations, PLDA, the lockbox guard
 results/                    committed outputs: tables.md, summary.json, selection.json, figures/, lockbox/
@@ -51,6 +82,12 @@ archive/                    the original notebooks of both tracks (provenance of
 You need a Google account with Colab (a free T4 GPU is enough) and the project's data folder `rf_project` (shared with you).
 It holds the two inputs: `ManyTx.pkl.zip` (WiSig ManyTx, 2.6 GB) and `eda_outputs/brisc_pos1_config_means.npz` (RIS responses).
 
+**Without access to `rf_project`.** The main comparison (steps 4a and 4b without the RIS) needs only WiSig ManyTx, which is
+public. Download the ManyTx subset from the [WiSig page](https://cores.ee.ucla.edu/downloads/datasets/wisig) (CC BY-NC-SA 4.0;
+Hanna, Karunaratne, Cabric, IEEE Access 2022). Put it as `ManyTx.pkl.zip` in a folder of your own Drive and set `DATA_DIR`
+to that folder (step 3). Only the RIS step (`run_ris.py`) also needs `brisc_pos1_config_means.npz`. It is derived from the
+public BRISC dataset in `archive/Zahraa` nb 01.
+
 **1. Make the data visible to Colab (once).** Colab sees only your own *My Drive*. In Google Drive open
 *Shared with me*, right-click `rf_project` → **Organize → Add shortcut → My Drive**. Viewer access is enough: nothing is
 written into the shared folder if you follow step 3.
@@ -63,6 +100,7 @@ written into the shared folder if you follow step 3.
 | 01 data and cross-validation | [link](https://colab.research.google.com/github/hawraasalloum1212-spec/rf-fingerprint/blob/main/notebooks/01_data_and_cross_validation.ipynb) |
 | 02 attack, RIS, edge, ablations, report | [link](https://colab.research.google.com/github/hawraasalloum1212-spec/rf-fingerprint/blob/main/notebooks/02_security_constraint_responsible_ml.ipynb) |
 | 03 locked test | [link](https://colab.research.google.com/github/hawraasalloum1212-spec/rf-fingerprint/blob/main/notebooks/03_locked_test.ipynb) |
+| **04 reproduction check (for reviewers, 1–2 h)** | [link](https://colab.research.google.com/github/hawraasalloum1212-spec/rf-fingerprint/blob/main/notebooks/04_reproduction_check.ipynb) |
 
 **3. Choose where outputs go.** The first code cell of every notebook has two lines:
 
@@ -75,26 +113,37 @@ As a reviewer, keep `DATA_DIR` and set `OUT_DIR = "/content/drive/MyDrive/rf_rev
 5 GB free). Your rerun then never touches the authors' files. If the folder is in a Shared Drive instead, use
 `DATA_DIR = "/content/drive/Shareddrives/<drive name>/rf_project"`.
 
-**4a. Quick check (about one hour).** Run notebook 00 (unit tests and a synthetic end-to-end run). In notebook 01,
-run the setup and `prepare_data.py` cells, then replace the cross-validation cell by
+**4a. Reproduction check (about 1 to 2 hours): notebook 04.** Open notebook 04, set your name, `DATA_DIR` and your own
+`OUT_DIR` in its first code cell, then Runtime → Run all. Nothing else needs editing. It works as follows:
+* It makes a fresh clone of the version under review and runs the unit tests and the freeze check.
+* It builds the data cache, then retrains and scores fold 0 from scratch (`FOLDS = [0, 1]` for two folds) and reruns
+  the copy attack on those folds.
+* It runs `analysis/check_reproduction.py`. That script compares every system's main EER with the committed
+  `results/summary.json`. The committed file is read from git, so a locally overwritten copy cannot make it pass.
+* The same script re-checks H1 and re-applies the pre-registered selection rule to the rerun folds.
+* It writes `results/reproduction/<date>_<who>/` (report, rerun summary, environment: commit, GPU, `pip freeze`) and
+  downloads it as `reproduction.zip`.
 
-```python
-!python scripts/run_cv.py --folds 0
-!python scripts/compare_reproduction.py
-```
+**4b. All five folds (about 3 hours, resumable).** Same notebook with `FOLDS = [0, 1, 2, 3, 4]`. This also checks the
+5-fold means. For the complete development evidence (RIS, edge, explainability, training ablations, about 7 hours),
+run notebooks 01 and 02. A disconnect costs nothing: run the notebook again, and finished networks and folds are
+skipped.
 
-`compare_reproduction.py` compares every system's fold-0 main EER with the committed `results/summary.json` and prints
-`REPRODUCED within tolerance` or the rows that are outside it.
-
-**4b. Full rerun (about 7 hours, resumable).** Run notebooks 01 and 02 completely, then `!python scripts/compare_reproduction.py`
-(all folds: per-fold and mean tolerance) and `!python scripts/report.py --dest /content/check`; `/content/check/selection.json`
-must select the same system as the committed `results/selection.json`. A disconnect costs nothing: rerun the notebook,
-finished networks and folds are skipped.
+**Tolerance.** 0.5 points of main EER per fold and 0.3 points on the 5-fold mean, fixed before the locked test. Why it
+is set there, and which conclusions it can and cannot move: [`results/reproduction/tolerance.md`](results/reproduction/tolerance.md).
+In short, H1 rests on gaps of 5.4 points or more and cannot be reversed inside the tolerance. The choice of `crnn_plda`
+over the simpler `crnn_cos` (0.87 points against a 0.3-point margin) could in principle flip, so the check re-applies the
+selection rule rather than assuming it. Recorded reruns are in `results/reproduction/`.
+`scripts/compare_reproduction.py` is the original, frozen checker. It does not check the selection
+(`docs/known_issues.md`).
 
 **5. The locked test.** It is evaluated once by the authors; its paper trail is committed: `lockbox/manifest.json`
 (chosen from packet counts only), `lockbox/FROZEN.json` (hashes of the code at the freeze), `lockbox/ACCESS_LOG.md`
-(every freeze, download and evaluation) and `results/lockbox/`. To check that the commit you are looking at is the frozen
-code, run in a checkout of the tag `lockbox-freeze`:
+(every freeze, download and evaluation) and `results/lockbox/`. To check that the code you are looking at is the frozen
+code, run the line below. The tag `lockbox-freeze` points to commit `2cfb88c`, the first commit that contains
+`lockbox/FROZEN.json`. Its hashed files equal those recorded in that file, which names `269e921`, the commit just before
+the freeze commit. The check also passes on the current `main`, because nothing hashed has changed since; later work is
+outside `src/`, `configs/` and `scripts/` (for example `analysis/`).
 
 ```python
 !python -c "import sys; sys.path.insert(0, 'src'); from rffa.lockbox import verify_freeze; print(verify_freeze()['frozen_at'])"
@@ -139,6 +188,9 @@ another Colab machine (0.008 EER on one fold). A rerun is a reproduction if the 
 2. `freeze.py` hashes `src/`, `configs/`, `scripts/` and the preregistration into `lockbox/FROZEN.json`.
 3. `lockbox.download()` and `run_lockbox.py` call `verify_freeze()`: any changed file refuses the download and the run.
 4. Every freeze, download and evaluation is appended to `lockbox/ACCESS_LOG.md`; a second evaluation needs a stated reason.
+
+The log mixes UTC (Colab) and local time (laptop) and has two EVALUATE rows, of which only one scored anything. A
+plain-language timeline showing that the test was scored once is in [`docs/paper.md`](docs/paper.md), section 9.
 
 ## Authors
 
