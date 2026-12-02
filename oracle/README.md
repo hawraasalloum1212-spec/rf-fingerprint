@@ -44,8 +44,7 @@ Negative results are reported too. The published ORACLE accuracy does not hold b
 ```bash
 git clone https://github.com/hawraasalloum1212-spec/rf-fingerprint.git && cd rf-fingerprint/oracle
 pip install -e ".[neural,test]"
-# oracle_cache.zip (the saved per-frame traits) is not published yet as a GitHub release of this repository.
-# Until it is, use "Full run from the raw recordings" below. Once published:
+wget https://github.com/hawraasalloum1212-spec/rf-fingerprint/releases/download/oracle-bundle-v1/oracle_cache.zip
 unzip oracle_cache.zip -d data/bundle      # -> data/bundle/cache/*.npz
 python -m oracle_auth run            # all 79 stages, in order (replay mode is detected automatically)
 ```
