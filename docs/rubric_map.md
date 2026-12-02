@@ -2,7 +2,7 @@
 
 | # | criterion | where the evidence is |
 |---|---|---|
-| 1 | Research problem | `docs/research_problem.md` (prior work, the documented contradiction between the tracks, who needs the answer) |
+| 1 | Research problem | `docs/research_problem.md`: a table of published results, each checked against the paper's text, showing accuracy collapse whenever one condition moves towards deployment (ORACLE >99 % to about 7 % at another distance; channel 85 % to 9 %; frequency channel MCC 0.9 to 0.05; WiSig 99 % to under 33 % at unseen receivers; power-cycling about 1 to 0.5; CRODA-ST degrading across days); the gap and the operator's deployment decision that depends on it; the documented contradiction between the two tracks as a concrete instance; summary in `docs/paper.md` §2 |
 | 2 | Question and test | `PREREGISTRATION.md` §1–2: hypotheses, and what a positive, negative or inconclusive outcome permits |
 | 3 | Credible comparator | non-ML CFO + spectrum template (Zahraa nb 47), hand-crafted LDA (Hawraa nb 03), ORACLE-style CNN (Sankhe 2019): same trials, templates, quality check, thresholds (`baselines.py`, `run_cv.py`); the non-ML weight is tuned on training devices only, so tuning effort is matched; why CRODA-ST and DRIFT are not rerun (CRODA-ST adapts the model with the enrollment packets, which our system uses only as templates, so a fair comparison needs a protocol we did not build; DRIFT's receiver adversary tested as a controlled substitute in Zahraa nb 60) and how much the capacity gap can explain: `docs/paper.md` §5 |
 | 4 | Research contribution | one-at-a-time scoring ablations of the selected system and training-recipe ablations (`run_cv.py`, `run_train_ablation.py`; tables in `results/tables.md`); fusion vs single family is H2 |

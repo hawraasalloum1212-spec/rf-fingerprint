@@ -4,7 +4,7 @@
 
 A radio device says *"I am transmitter X"*. Can the receiver check this claim from the hardware imperfections in the signal alone, when the transmitter is at a distance the system never saw, when the device is new, or when an attacker copies the target's traits?
 
-This repository holds the complete pipeline: an IEEE 802.11a receiver that removes the channel, 11 transmitter traits, the authentication system, and every experiment in the report ([docs/report.pdf](docs/report.pdf)).
+This folder (`oracle/`, the third track of the repository; the WiSig study is at the repository root) holds the complete pipeline: an IEEE 802.11a receiver that removes the channel, 11 transmitter traits, the authentication system, and every experiment in the report ([docs/report.pdf](docs/report.pdf)).
 
 ## Main results
 
@@ -44,7 +44,9 @@ Negative results are reported too. The published ORACLE accuracy does not hold b
 ```bash
 git clone https://github.com/hawraasalloum1212-spec/rf-fingerprint.git && cd rf-fingerprint/oracle
 pip install -e ".[neural,test]"
-wget <RELEASE-URL>/oracle_cache.zip && unzip oracle_cache.zip -d data/bundle      # -> data/bundle/cache/*.npz
+# oracle_cache.zip (the saved per-frame traits) is not published yet as a GitHub release of this repository.
+# Until it is, use "Full run from the raw recordings" below. Once published:
+unzip oracle_cache.zip -d data/bundle      # -> data/bundle/cache/*.npz
 python -m oracle_auth run            # all 79 stages, in order (replay mode is detected automatically)
 ```
 
@@ -53,7 +55,7 @@ In Google Colab, use the same lines with `!` in front and `%cd rf-fingerprint/or
 The last stage, `verify`, compares every table of this run with `results/paper/`. It prints MATCH or DIFFERS per table and writes `results/run/X2_reproduction_check.csv`.
 
 - **Run time (Colab, measured):** 75.6 min for the 79 stages, plus 18.5 min for E25-E32 (`results/logs/run_summary_*.csv`).
-- **Result of the check:** all 107 tables MATCH, largest difference 0 (`results/paper/X2_reproduction_check.csv`).
+- **Result of the check:** all 107 tables MATCH, largest difference 0 (`results/paper/X2_reproduction_check.csv`). The replay starts from the saved per-frame traits, so this confirms that the analysis code reproduces every table; a rerun from the raw recordings (below) also repeats the trait extraction.
 
 Each stage writes its printed output to `results/logs/`, its figures to `results/figures/` and its tables to `results/run/`.
 
@@ -232,9 +234,9 @@ The stages share one namespace and run in a fixed order. Later experiments reuse
 |---|---|---|---|
 | 77 | [E24a](experiments/09_iq_profile/077_E24a_iq_profile_pilot.py) | PILOT: PER-SUBCARRIER I/Q-IMBALANCE PROFILE — is there radio-specific information beyond the one-number IQ tra… | `E24a_iq_profile_pilot.csv` |
 
-## New experiments (E25-E32, development data only)
+## Exploratory ideas tested after the main study (pass bars fixed before running): 2 of 8 passed
 
-Each states its pass bar before running and prints PASS or FAIL. Tables in `results/new_experiments/`, printed output in `results/logs/`.
+E25-E32 were run on development data only, after the main study and its final untouched test (Z2) were complete. **None of them changes the main results or the final test.** Each states its pass bar before running and prints PASS or FAIL. Two passed: E30, and E31 with a per-device key. The six that failed are also listed with the repository's other negative results in [`docs/negative_results.md`](../docs/negative_results.md). Tables in `results/new_experiments/`, printed output in `results/logs/`.
 
 | # | Experiment | Verdict |
 |---|---|---|

@@ -49,6 +49,43 @@ are one packet, mean ± sample sd over folds; TAR = genuine packets accepted at 
   post-hoc reports, the limits of the locked-test guard and latent code issues are listed in
   [`docs/known_issues.md`](docs/known_issues.md).
 
+## Third track: distance-robust authentication on ORACLE (Aya Oueidat)
+
+[`oracle/`](oracle/README.md) is a separate study, with its own pipeline, report ([`oracle/docs/report.pdf`](oracle/docs/report.pdf))
+and results. It asks the same kind of question on a different dataset and a different nuisance. **Can a receiver
+verify a claimed transmitter at a distance it never saw?** It uses ORACLE, with 16 USRP radios recorded at 2 to 62 ft.
+
+| | WiSig study (this README) | ORACLE study (`oracle/`) |
+|---|---|---|
+| nuisance | receiver and time (a week later) | distance between transmitter and receiver |
+| method | learned embeddings (CRNN, PLDA) on raw IQ | an 802.11a receiver that removes the channel, then 11 hand-defined hardware traits |
+| final test | locked test at 16 new receivers, run once | final test on samples never processed before (stage Z2), run once |
+| spoofing | spectrum copy: 20.3 % accepted (development) | trait copy (CFO + IQ + LO): 24.3 % accepted (stage E13) |
+
+Headline results, as reported in [`oracle/README.md`](oracle/README.md) (stage names point to the tables in
+`oracle/results/paper/`):
+* **The traits belong to the radio, not to the distance.** The share of trait variance explained by the radio (ICC)
+  is 0.997 for the CFO, 0.905 for IQ imbalance and 0.903 for LO leakage (`icc`).
+* **Final test (Z2):** 87.1 % genuine acceptance, 0.25 % of strangers accepted.
+* **New radio enrolled from one recording without retraining (E11):** 84.0 %, against 85.3 % for radios seen in
+  training.
+
+**How the two studies fit together.**
+* `docs/paper.md` §2 reports that a closed-set CNN trained on ORACLE falls to chance at a new distance (Zahraa's
+  reproduction).
+* The ORACLE track shows what changes that: removing the channel before extracting the fingerprint.
+* On WiSig, the same idea in its simplest form (removing the channel with the known preamble) removed device
+  information as well (`docs/negative_results.md`, H07). This is a difference between the datasets and setups that
+  neither study explains on its own.
+* Both studies find that copying the claimed device's average traits passes about a fifth to a quarter of the time.
+  So both recommend the fingerprint as a second factor only.
+
+**Reproducing the ORACLE results.** See [`oracle/README.md`](oracle/README.md). Its `verify` stage recomputes every
+table and compares it with the report: 107 of 107 match. That check replays the authors' saved per-frame traits, so it
+confirms the analysis code, not a rerun from the raw recordings. The fast replay needs the trait cache
+`oracle_cache.zip`, which is not published yet (`oracle/data/README.md`). Until it is, only the full run from the raw
+ORACLE recordings is possible.
+
 ## Repository layout
 
 ```
@@ -75,6 +112,8 @@ results/                    committed outputs: tables.md, summary.json, selectio
 lockbox/                    manifest.json, FROZEN.json, ACCESS_LOG.md (the locked test's paper trail)
 docs/                       research problem, rubric map, data and model cards, negative results, contributions
 archive/                    the original notebooks of both tracks (provenance of every design choice)
+oracle/                     the third track: distance-robust authentication on ORACLE (Aya Oueidat), with its own
+                            pipeline, experiments, results and report (see "Third track" above)
 ```
 
 ## Reproducing the results (for reviewers)
@@ -113,15 +152,16 @@ As a reviewer, keep `DATA_DIR` and set `OUT_DIR = "/content/drive/MyDrive/rf_rev
 5 GB free). Your rerun then never touches the authors' files. If the folder is in a Shared Drive instead, use
 `DATA_DIR = "/content/drive/Shareddrives/<drive name>/rf_project"`.
 
-**4a. Reproduction check (about 1 to 2 hours): notebook 04.** Open notebook 04, set your name, `DATA_DIR` and your own
-`OUT_DIR` in its first code cell, then Runtime → Run all. Nothing else needs editing. It works as follows:
+**4a. Reproduction check (about 1 to 2 hours): notebook 04.** Open notebook 04 and click Runtime → Run all; nothing
+needs editing (only `DATA_DIR`, if your `ManyTx.pkl.zip` is elsewhere). A new output
+folder in your Drive is created for every check, so every network is retrained from scratch. It works as follows:
 * It makes a fresh clone of the version under review and runs the unit tests and the freeze check.
 * It builds the data cache, then retrains and scores fold 0 from scratch (`FOLDS = [0, 1]` for two folds) and reruns
   the copy attack on those folds.
 * It runs `analysis/check_reproduction.py`. That script compares every system's main EER with the committed
   `results/summary.json`. The committed file is read from git, so a locally overwritten copy cannot make it pass.
 * The same script re-checks H1 and re-applies the pre-registered selection rule to the rerun folds.
-* It writes `results/reproduction/<date>_<who>/` (report, rerun summary, environment: commit, GPU, `pip freeze`) and
+* It writes `results/reproduction/<date>_<GPU>/` (report, rerun summary, environment: commit, GPU, `pip freeze`) and
   downloads it as `reproduction.zip`.
 
 **4b. All five folds (about 3 hours, resumable).** Same notebook with `FOLDS = [0, 1, 2, 3, 4]`. This also checks the

@@ -58,7 +58,13 @@ pre-registered metric was not enough.
 
 **Closed-set results do not transfer.** ORACLE [1] identifies 16 USRP radios well at the distance it was trained on.
 Our reproduction (`archive/Zahraa` nb 02–03) confirms this, and finds chance level (6 to 9 %) at another distance.
-That agrees with the about 7 % reported by Zhao et al. [3].
+That agrees with the about 7 % reported by Zhao et al. [3]. The third track of this project (`oracle/`, Aya Oueidat)
+shows what changes that result on the same dataset. An 802.11a receiver first removes the channel, then authentication
+uses hand-defined hardware traits that depend mostly on the radio, not the distance (ICC 0.997 for the CFO). With
+these, verification holds at distances never seen in training: 87.1 % genuine acceptance on samples never processed
+before (`oracle/README.md`). On WiSig, the simplest version of that idea, removing the channel with the known preamble,
+also removed device information (`docs/negative_results.md`). The WiSig study therefore learns the fingerprint from
+raw IQ instead.
 
 **The channel and the receiver are shortcuts.** Al-Shawabka et al. [8] showed that the wireless channel strongly
 affects what deep RF fingerprinting learns, and that accuracy drops when the test channel differs from the training
@@ -89,8 +95,18 @@ does not.
 projection [15] removes a session or channel subspace from the embeddings. Our receiver centering is the simplest
 case of that idea: it removes only the mean embedding of each receiver.
 
-**The gap.** None of these works reports a week-later test of devices the network never saw, at new receivers, with
-thresholds fixed in advance, and the effect of a spectrum-copy attacker on the chosen design. We also know of no RF
+**The gap.** Published accuracies collapse whenever one test condition is moved towards deployment:
+* ORACLE falls from over 99 % to about 7 % at another distance [1, 3];
+* a changed channel takes a CNN from 85 % to 9 % [8];
+* another frequency channel takes MCC from above 0.9 to below 0.05 [9];
+* an unseen receiver takes WiSig from 99 % to under 33 % [2];
+* power-cycling between sessions halves accuracy [16].
+
+The closest open-set work, CRODA-ST, still degrades across days despite labelled adaptation at the target receiver
+[4]. The evidence, checked against each paper, is tabulated in `docs/research_problem.md`. None of these works reports
+a week-later test of devices the network never saw, at new receivers, with thresholds fixed in advance, and the effect
+of a spectrum-copy attacker on the chosen design. Yet that is the test a network operator needs before deciding
+whether to deploy an RF fingerprint as a second factor, and which system to deploy. We also know of no RF
 fingerprinting study that selects its system under a security constraint and then reports a locked test.
 
 ## 3. Question and pre-registered hypotheses
@@ -445,3 +461,5 @@ Fingerprint Identification. arXiv:2512.12070, 2025.
 Unit-Level Signal. arXiv:2611.14835, 2026.
 [15] A. Solomonoff, W. M. Campbell, I. Boardman. Advances in Channel Compensation for SVM Speaker Recognition.
 IEEE ICASSP 2005.
+[16] S. AlHazbi, S. Sciancalepore, G. Oligeri. The Day-After-Tomorrow: On the Performance of Radio Fingerprinting over
+Time. ACSAC 2023. arXiv:2305.05285.

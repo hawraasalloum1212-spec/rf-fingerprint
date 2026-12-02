@@ -51,3 +51,21 @@ the final design is as simple as it is. H = Hawraa's notebooks (`archive/Hawraa`
 | medoid / trimmed / weighted templates | the plain average is best | Z61 |
 | removing drift directions (NAP, WCCN, LDA) | worse: drift directions also separate devices | Z63 |
 | LSTM networks on IQ or spectrum | 10 to 29 % EER | Z62 |
+
+## ORACLE track: exploratory ideas that failed (Aya Oueidat, `oracle/`)
+
+E25-E32 were run on development data only, after the ORACLE study's final untouched test (Z2), with each pass bar
+written before the run. None of them changes the ORACLE study's main results. Two passed and are not listed here:
+E30, certified early rejection (72-79 % of strangers rejected before the IQ stage, no decision changed), and E31
+with a per-device key (linkage 12.5 %, chance 6.2 %). Numbers from `oracle/results/README.md`; tables in
+`oracle/results/new_experiments/`, logged verdicts in `oracle/results/logs/`.
+
+| idea | result | source |
+|---|---|---|
+| competitor margin and step-up against strangers on the final open-set system | fails its bar: at the same genuine acceptance, a stricter global threshold does better | E25 |
+| anchor-relative fingerprint ("project everything against one device"), alone and with drift transfer | worse: closest-stranger acceptance 13.9 % against 4.0 % without the anchor | E26 |
+| distance estimation (device charting) from the drift subspace that authentication removes | no gain: SNR already carries the distance (error 4.56 vs 4.61 ft) | E27 |
+| shrinking the fingerprint by an accuracy rule instead of a worst-pair (security) rule | accuracy-based shrinking doubles the closest-stranger acceptance | E28 |
+| competitor elimination: each radio's smallest trait set that rules out every other radio | 2.6-2.9 traits per radio, but no single trait separates 3123D58 from 3123D79 | E29 |
+| privacy protection of the fingerprint database by DPGO | about 40 % of devices still linked across networks | E31 (DPGO) |
+| per-group gates against spoofing, instead of one full gate | fewer copies accepted, but genuine acceptance drops from 87.8 to 69.4 %: fails / inconclusive | E32 |
