@@ -20,6 +20,14 @@ workshops) and network operators considering fingerprinting as a second factor n
   receiver adversary. None reports a week-later test of devices the network never saw, at new receivers, with thresholds
   fixed in advance, nor the effect of a spectrum-copy attacker on the chosen design.
 
+**Why CRODA-ST and DRIFT are not rerun as comparators** (full argument in `docs/paper.md`, section 5). CRODA-ST adapts
+with labelled packets from the target receiver and tests on the same day. Our protocol has no labels at the point of
+use (unseen devices, possibly new receivers, a week later), so it could only be run with information our system is
+denied. DRIFT's key component, a receiver adversary trained by gradient reversal, was tested as a controlled
+substitute (Zahraa nb 60): the receiver probe was already near chance without it (13.6 % against 10 % chance) and the
+adversary did not lower the EER. The strongest comparators actually run are the two tracks' own best systems on
+identical trials, plus a non-ML CFO rule, a hand-crafted LDA and an ORACLE-style CNN.
+
 ## The documented contradiction this work resolves
 
 | | Hawraa's track | Zahraa's track |

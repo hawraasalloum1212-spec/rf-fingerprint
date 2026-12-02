@@ -166,6 +166,9 @@ another Colab machine (0.008 EER on one fold). A rerun is a reproduction if the 
 3. `lockbox.download()` and `run_lockbox.py` call `verify_freeze()`: any changed file refuses the download and the run.
 4. Every freeze, download and evaluation is appended to `lockbox/ACCESS_LOG.md`; a second evaluation needs a stated reason.
 
+The log mixes UTC (Colab) and local time (laptop) and has two EVALUATE rows, of which only one scored anything. A
+plain-language timeline showing that the test was scored once is in [`docs/paper.md`](docs/paper.md), section 9.
+
 ## Authors
 
 Aya Oueidat, Hawraa Salloum, Zahraa Salloum — EECE 490/690. Who did what: [`docs/contributions.md`](docs/contributions.md).

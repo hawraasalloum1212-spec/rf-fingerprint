@@ -118,7 +118,34 @@ the standardised scores of the CRNN and spectrum families. That gives six candid
 **Comparators**, on the same trials, templates, quality check and thresholds:
 * a non-ML CFO + spectrum-template distance, with its weight tuned on training devices only;
 * a hand-crafted feature LDA;
-* an ORACLE-style CNN [1].
+* an ORACLE-style CNN [1], trained on the same training devices of each fold.
+
+**Why these comparators, and why not CRODA-ST or DRIFT.** The strongest comparator for our question is each track's
+own best system. Both compete here on identical trials: Zahraa's fusion and Hawraa's CRNN + PLDA, plus their
+single-family and cosine variants. The three outside comparators span the simpler options a reader would try first:
+no learning (CFO), classical features (LDA) and the published closed-set CNN (ORACLE). We did not reimplement the two
+recent WiSig methods cited in section 2, for two reasons.
+
+* **CRODA-ST [4] needs information the deployed system does not have.** It adapts to the target receiver with
+  *labelled* packets and tests on the same day. In our setting the claimed devices were never seen, the receiver may
+  be new, and the test is a week later. No labels exist at the point of use. Running CRODA-ST fairly would mean
+  either giving it labels our system is denied (an unequal comparison) or removing its adaptation step (no longer
+  CRODA-ST).
+* **DRIFT's [5] central idea was tested directly.** Its key component is a receiver adversary: a small discriminator
+  tries to predict the receiver from the embedding, and a gradient reversal layer trains the network against it.
+  `archive/Zahraa` nb 60 added exactly this to the spectrum network, with two adversary weights, keeping everything
+  else unchanged as a control. Without the adversary, a probe read the receiver at only 13.6 % (chance 10 %); with it,
+  13.1 %, and the discriminator stayed near chance throughout training. The EER did not improve. Our training recipe
+  (multipath augmentation, cross-session loss, about 100 training devices, templates enrolled at the verifying receiver)
+  already leaves almost no receiver information for an adversary to remove. That control is our substitute for DRIFT.
+  Two limits: it was run on the spectrum network rather than the CRNN, and DRIFT's full training recipe was not
+  reproduced, so we do not claim our system beats DRIFT itself.
+
+**Unequal capacity.** The outside comparators are smaller than the selected system. The ORACLE-style CNN is one
+network scored with cosine, against two CRNNs with PLDA. Our own ablations bound how much that can explain: the second
+network is worth 0.18 points and PLDA 0.87 points (section 6). Together that is about 1 point, well below the 5.4 to
+9.4 point gap to the comparators. Tuning effort was matched where tuning applies: the non-ML weight was chosen on
+training devices only, as were all network epochs.
 
 ## 6. Development results (5 folds)
 
@@ -171,8 +198,15 @@ the time.
 
 ## 8. Approved constraint: an RIS in the room, and edge hardware
 
-Only the tested packets pass through measured BRISC RIS responses. Templates and thresholds stay as set without the
-RIS. Results for `crnn_plda`, on packets that pass the check (`results/tables.md`, RIS section):
+**How the RIS is represented.** No RIS hardware was available, so the RIS is *emulated*. Each tested packet is
+filtered through a channel response that was *measured* on a real RIS (the BRISC dataset, 10,000 configurations),
+and noise is added for the SNR conditions. This captures what an RIS does to the received waveform for a
+configuration measured in a real room. It does not capture effects of an over-the-air deployment: the RIS switching
+configuration during a packet, coupling with nearby objects, a moving device, or a different room. Those remain
+untested, and the results below should be read as "a measured RIS channel applied to real WiSig packets", not as a
+field trial.
+
+Only the tested packets pass through the RIS responses. Templates and thresholds stay as set without the RIS. Results for `crnn_plda`, on packets that pass the check (`results/tables.md`, RIS section):
 
 * **20 dB SNR:** EER 5.4–6.5 %, and 85–92 % of packets pass.
 * **10 dB SNR:**
@@ -189,8 +223,31 @@ reproduces the main result fold by fold (`docs/model_card.md`).
 slower than 32-bit on one CPU thread when packets arrive one at a time (8.6 against 5.0 ms per packet), and fast in
 batches (1.6–1.9 ms).
 
-**Where the system remains useful:** SNR of 20 dB or more, or 10 dB with an adaptive RIS, at the cost of re-asking
-about 1 packet in 5. Below that, the check refuses and the device has to be handed to another factor.
+**Does the selection hold under the RIS?** We re-ranked the three systems that passed the security bar in every RIS
+condition (`scripts/analyze_ris_ranking.py`, `results/ris_ranking.md`). EER on all packets, mean of 5 folds; the
+brackets give the folds in which the system beats `crnn_plda`.
+
+| condition | crnn_plda | fusion_cos | crnn_cos | lowest |
+|---|---|---|---|---|
+| no RIS, no noise | 6.18 | 7.12 (0/5) | 7.59 (0/5) | crnn_plda |
+| 20 dB, no RIS / adaptive RIS | 6.51 / 6.39 | 7.08 (2/5) / 7.12 (0/5) | 7.76 / 7.74 (0/5) | crnn_plda |
+| 10 dB, adaptive RIS | 8.30 | 8.48 (2/5) | 9.38 (0/5) | level |
+| 10 dB, no RIS | 12.43 | **11.67 (4/5)** | 12.57 (3/5) | fusion_cos |
+| 0 dB, no RIS | 37.78 | 36.98 (3/5) | **36.17 (4/5)** | crnn_cos |
+
+The pre-registered choice holds at 20 dB and above. At 10 dB with the adaptive RIS it is level with `fusion_cos`.
+At 10 dB without the adaptive RIS it reverses: `fusion_cos` is 0.76 points lower, in 4 of 5 folds, and also lower on
+the packets that pass (11.87 against 13.61 %). Only about 30 % of packets pass there, so the system is barely usable
+in that regime. At 0 dB no packet passes, so the ranking has no practical meaning. PLDA's advantage over cosine on
+the same CRNN shrinks as the link degrades: +1.41 points clean, +1.25 at 20 dB, +0.14 at 10 dB, and −1.61 at 0 dB
+(here PLDA is worse). This is the same pattern as on the never-seen transmitters of the locked test (section 9): a
+back-end learned under training conditions helps less when the test moves away from them. The copy attack was not run
+under the RIS, so we do not know whether `fusion_cos` would still pass the security bar at 10 dB.
+
+**Where the system remains useful, and where the conclusion holds.** At an SNR of 20 dB or more, about 1 packet in 10
+is asked again and `crnn_plda` is the right choice. At 10 dB with the adaptive RIS, about 1 packet in 5 is asked again
+and `crnn_plda` is still as good as any eligible system. Below that, the quality check refuses most or all packets and
+the ranking becomes unstable. There the choice of system matters less than handing the device to another factor.
 
 ## 9. Locked test
 
@@ -201,6 +258,28 @@ re-estimated at the new receivers: receiver means, quality-check references and 
 impostors. The code was hashed before the test (`lockbox/FROZEN.json`), and the download and run refuse to start if
 any frozen file changed. Every access is in `lockbox/ACCESS_LOG.md`. That includes two accidental notebook runs before
 the real one, in which no test-day file was read or scored.
+
+**Reading the access log: the test was scored once.** Rows are only ever appended, never changed or removed, and every row written by hand is marked as such.
+The log looks busier than one run for three reasons:
+* Rows written on Colab are in UTC, rows written on the laptop in local time (UTC+2). The FREEZE row (20:47:11 local)
+  is therefore 18:47 UTC, *before* every Colab row below it.
+* Some rows were copied by hand from a Colab log, and each such row says so, followed by a NOTE explaining it.
+* The log has two EVALUATE rows, but only one scored anything.
+
+In UTC, on 2026-12-01:
+
+| time | what happened | test data read? | anything scored? |
+|---|---|---|---|
+| 18:47 | code frozen, `crnn_plda` selected | — | — |
+| 18:49 | notebook run in an old clone without `FROZEN.json`: download and evaluation **refused** by the freeze check | no | no |
+| 18:53 | download stopped at its first file (Google Drive quota, an enrollment day, not the test day); `run_lockbox.py` logged EVALUATE, then **stopped**: no locked-test cache existed | no | no |
+| 19:02–19:12 | downloads: enrollment and reference days, then all days through the Drive API, then the test day | files downloaded, not scored | no |
+| 19:14 | **the one evaluation**: EVALUATE under the frozen commit `269e921` | yes | yes |
+| 19:20–19:41 | RESULT rows for folds 0–4 (EER 7.34, 6.91, 6.68, 6.97, 7.17 %) | — | — |
+
+No rerun was requested (`run_lockbox.py` refuses a second evaluation without `--rerun-reason`, which would be logged).
+The analyses written afterwards (`scripts/analyze_lockbox.py`,
+`scripts/analyze_ris_ranking.py`) read only the committed result files, not the test data.
 
 **Pre-registered result.** `crnn_plda`, one packet: EER **7.01 ± 0.25 %** over the 5 fold runs (90 % device bootstrap,
 mean over folds 5.0–9.1 %). It is inside the band 1.66–8.61 %, so **H4 holds**. About 10,000 genuine and 10,000
@@ -295,7 +374,7 @@ uncertain.
   hash.
 * A rerun is accepted if every candidate's main EER is within 0.5 points per fold and 0.3 points on the 5-fold mean,
   and the selection is unchanged. `scripts/compare_reproduction.py` checks this.
-* The post-hoc analysis is `python scripts/analyze_lockbox.py`. It runs on the committed result files only, with no GPU
+* The post-hoc analyses are `python scripts/analyze_lockbox.py` and `python scripts/analyze_ris_ranking.py`. They run on the committed result files only, with no GPU
   and no data.
 * Who did what: `docs/contributions.md`.
 

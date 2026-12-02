@@ -32,6 +32,14 @@ sample sd (ddof = 1).
 | Attacker copying the claimed device's spectrum | development / locked test | strongest copy accepted 20.3 ± 4.0 % / 12.6 ± 2.1 % | **never as the only factor** |
 | Moving device, other building, other capture campaign | not tested | — | **unknown**: do not use without a new test |
 
+**Does the choice of `crnn_plda` hold under the RIS?** (`results/ris_ranking.md`, from `scripts/analyze_ris_ranking.py`)
+Yes wherever the table above says "yes": it has the lowest EER of the eligible systems in every clean and 20 dB
+condition, and it is level with `fusion_cos` at 10 dB with the adaptive RIS (8.30 vs 8.48 %). At 10 dB without the
+adaptive RIS the ranking reverses: `fusion_cos` is 0.76 points lower, in 4 of 5 folds. At 0 dB `crnn_cos` is lowest,
+but nothing passes the check. Both of those regimes are already marked "no", so the recommendation is unchanged. A
+site that must work at 10 dB without an adaptive RIS should not rely on this ranking. The copy attack was not measured
+under the RIS.
+
 **When a human must act.** (1) A device whose hardware type was not in the development data: refuse automatic
 enrollment and ask an operator. (2) A device that is asked again more than a few times in a row (quality check
 failing, e.g. at low SNR): treat it as unavailable rather than lowering the threshold. (3) Any accepted packet that
@@ -55,6 +63,11 @@ Compare RIS rows only with each other, not with the main table.
   that population: on the 11 never-seen transmitters it is worse than cosine scoring on the same embeddings for every
   backbone (`results/lockbox_analysis.md`, section C). These 11 radios are the same in every fold, so the size of the
   effect is uncertain.
+* **The RIS is emulated, not deployed.** No RIS hardware was available. Tested packets are filtered through channel
+  responses measured on a real RIS (BRISC, 10,000 configurations), with noise added for the SNR conditions. Effects
+  of a real deployment were not tested: switching configuration during a packet, coupling with nearby objects,
+  another room. The RIS rows of the conditions table are "a measured RIS channel applied to real packets", not a field
+  trial.
 * Static links. A moving device, or an attacker standing where the device stands and transmitting at its power, was not
   tested (Zahraa nb 53: the received strength is part of what the networks read).
 * Spoofing: an attacker who copies the claimed device's spectrum is accepted far more often than an ordinary impostor
