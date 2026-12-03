@@ -1,0 +1,20 @@
+=== E34 (1) strangers rejected before the IQ stage (%), and decision checks, 10 folds, open set, 256 frames ===
+group                      stranger -> any radio  stranger -> closest radio  final decisions changed  unsafe early rejections  largest stage-distance error
+protection                                                                                                                                                 
+no protection                               74.3                       47.8                      0.0                      0.0                  0.000000e+00
+full per-device key (E31)                   76.8                       34.8                      0.0                      0.0                  8.128267e+03
+stage-wise key (new)                        74.3                       47.8                      0.0                      0.0                  3.637979e-12
+stage rotations only                        74.3                       47.8                      0.0                      0.0                  3.637979e-12
+shift only                                  74.3                       47.8                      0.0                      0.0                  1.818989e-12
+
+=== E34 (2) radios linked across two networks (%), different distances, 16 radios, 10 key draws ===
+attacker                   naive  whitening  best attacker  chance
+protection                                                        
+no protection              100.0       18.8          100.0     6.2
+full per-device key (E31)   15.6        5.6           15.6     6.2
+stage-wise key (new)        13.1        8.8           13.1     6.2
+stage rotations only        31.9       10.0           31.9     6.2
+shift only                  13.8       11.2           13.8     6.2
+
+full per-device key: early rejection still valid? False
+PASS (stage-wise key: every decision and every early rejection preserved exactly, linkage at most 2 x chance): False
