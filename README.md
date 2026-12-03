@@ -79,6 +79,11 @@ Headline results, as reported in [`oracle/README.md`](oracle/README.md) (stage n
   neither study explains on its own.
 * Both studies find that copying the claimed device's average traits passes about a fifth to a quarter of the time.
   So both recommend the fingerprint as a second factor only.
+* The ORACLE track also tested the RIS as a defence (E33). Real radios were passed through measured RIS channels, and
+  the access point used secret RIS states as a challenge. Accepted clones fell from 89 % to 22 % (pre-distorting
+  clones from 83 % to 14 %), while genuine acceptance stayed at about 91 %. That is 64 decisions per cell, and the
+  effect appeared only at 256 frames per decision; all runs are in `oracle/results/new_experiments/E33_all_runs.md`.
+  Details and limits: `docs/paper.md` §8.
 
 **Reproducing the ORACLE results.** See [`oracle/README.md`](oracle/README.md). Its `verify` stage recomputes every
 table and compares it with the report: 107 of 107 match. That check replays the authors' saved per-frame traits, so it

@@ -39,7 +39,9 @@ adaptive RIS the ranking reverses: `fusion_cos` is 0.76 points lower with no RIS
 with the shape-only RIS (5 of 5 folds). At 0 dB `crnn_cos` is lowest,
 but nothing passes the check. Both of those regimes are already marked "no", so the recommendation is unchanged. A
 site that must work at 10 dB without an adaptive RIS should not rely on this ranking. The copy attack was not measured
-under the RIS.
+under the RIS on WiSig. On ORACLE (E33, `docs/paper.md` §8), secret RIS states cut accepted clones from 89 % to 22 %
+(pre-distorting clones from 83 % to 14 %) at about 91 % genuine acceptance. That is 64 decisions per cell, and the
+effect appeared only at 256 frames per decision.
 
 **When a human must act.** (1) A device whose hardware type was not in the development data: refuse automatic
 enrollment and ask an operator. (2) A device that is asked again more than a few times in a row (quality check

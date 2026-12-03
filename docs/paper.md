@@ -310,7 +310,34 @@ in that regime. At 0 dB no packet passes, so the ranking has no practical meanin
 the same CRNN shrinks as the link degrades: +1.41 points clean, +1.25 at 20 dB, +0.14 at 10 dB, and −1.61 at 0 dB
 (here PLDA is worse). This is the same pattern as on the never-seen transmitters of the locked test (section 9): a
 back-end learned under training conditions helps less when the test moves away from them. The copy attack was not run
-under the RIS, so we do not know whether `fusion_cos` would still pass the security bar at 10 dB.
+under the RIS on WiSig, so we do not know whether `fusion_cos` would still pass the security bar at 10 dB.
+
+**The RIS against copy attacks: the ORACLE track (E33, Aya Oueidat, exploratory).** The third track of this project
+tested what the WiSig study could not. Real ORACLE recordings of 16 radios were passed through the measured BRISC RIS
+channels (y = Hx + n), and the RIS was used as a secret challenge: the access point picks RIS states that the attacker
+does not know. Each cell is 64 decisions (16 radios, 4 attempts, 256 frames per decision):
+
+| check | genuine accepted | clone from another place accepted | pre-distorting clone accepted |
+|---|---|---|---|
+| fingerprint only | 92.2 % | 89.1 % | 82.8 % |
+| fingerprint + 1 secret RIS state | 92.2 % | 40.6 % | 23.4 % |
+| fingerprint + 4 secret RIS states | 91.4 % | 21.9 % | 14.1 % |
+
+* **The protection works.** Secret RIS states cut accepted clones by a factor of four to six while genuine acceptance
+  stays at about 91 %. A static RIS state does not stop the pre-distorting clone (82.8 %).
+* **What remains.** About 14 to 22 % of clones still pass, so the fingerprint stays a second factor.
+* **What the RIS itself costs.** A plain RIS lowers the ORACLE system's genuine acceptance from 92 % to between 71 and
+  82 %, depending on the RIS state.
+* **Limits.**
+  * The cells are small: one decision is 1.6 points.
+  * Three runs were made. At 64 frames per decision the secret states had no effect (60.9 % against 57.8 %), and only
+    at the study's standard 256 frames did they work. All three runs are reported in
+    `oracle/results/new_experiments/E33_all_runs.md`.
+  * The radios transmit at 2.45 GHz and the RIS channels were measured at 5.53 GHz.
+  * The attackers are modelled, not over the air.
+
+So the RIS can do more than shape the channel: used as a secret challenge, it is a measurable defence against copied
+fingerprints. This is a separate dataset and system, and it was not tested on WiSig.
 
 **Where the system remains useful, and where the conclusion holds.** At an SNR of 20 dB or more, about 1 packet in 10
 is asked again and `crnn_plda` is the right choice. At 10 dB with the adaptive RIS, about 1 packet in 5 is asked again
