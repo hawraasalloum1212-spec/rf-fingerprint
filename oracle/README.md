@@ -32,7 +32,7 @@ Negative results are reported too. The published ORACLE accuracy does not hold b
 ├── data/                   bundle for the fast replay (manifest, frame check; cache from the release)
 ├── results/                outputs of the full Colab run (see results/README.md)
 │   ├── paper/              every result table of the report + X2_reproduction_check.csv (107/107 MATCH)
-│   ├── new_experiments/    E25-E32 tables
+│   ├── new_experiments/    E25-E34 tables
 │   ├── figures/            every figure
 │   └── logs/               the printed output of every stage + run summaries
 ├── docs/                  report.pdf, notebook_notes.md (the notebook's explanations)
@@ -247,6 +247,8 @@ E25-E32 were run on development data only, after the main study and its final un
 | E30 | certified progressive authentication: early rejection from the cheap traits with an exact bound | **PASS** |
 | E31 | privacy: cross-network linkage of protected fingerprint databases (DPGO / per-device key) | DPGO FAIL, **per-device key PASS** |
 | E32 | spoofing: stage at which each copy is caught, and per-group gates vs one full gate | FAIL |
+| E33 | RIS challenge-response on real ORACLE radios through measured BRISC RIS channels (y = Hx + n): a perfect hardware clone fools the fingerprint (89 %); secret RIS states cut it to 22 % (pre-distorting clone 83 % -> 14 %) with genuine at 91 %; all runs reported in `results/new_experiments/E33_all_runs.md` (effect only at 256 frames) | result (no pass bar; pilot) |
+| E34 | private AND fast: stage-wise per-device key (Cholesky whitening in measurement order, rotations within each stage) | **exactness PASS** (every early rejection and decision kept, error 1e-12; the E31 key breaks the bound, error 8128); **linkage FAIL** by the pre-set bar (13.1 % vs <= 12.5 %; E31 key 15.6 %, chance 6.2 %) |
 
 Run them with `python -m oracle_auth run --only E25,E26,E27` (any list of ids).
 
