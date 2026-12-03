@@ -1,0 +1,6 @@
+protection,naive,whitening,best attacker,chance
+no protection,100.0,18.8,100.0,6.2
+full per-device key (E31),15.6,5.6,15.6,6.2
+stage-wise key (new),13.1,8.8,13.1,6.2
+stage rotations only,31.9,10.0,31.9,6.2
+shift only,13.8,11.2,13.8,6.2

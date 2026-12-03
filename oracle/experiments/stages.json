@@ -1078,6 +1078,38 @@
    ]
   },
   {
+   "id": "E33",
+   "file": "experiments/10_new_experiments/092_E33_brisc_y_equals_hx_plus_n.py",
+   "title": "E33. y = Hx + n: real ORACLE radios through real measured RIS channels (BRISC): fidelity and challenge-response",
+   "outputs": [
+    "E33_fidelity.csv",
+    "E33_challenge_response.csv"
+   ],
+   "enabled": false,
+   "notebook_cells": [
+    "new"
+   ],
+   "requires": [
+    "N0"
+   ]
+  },
+  {
+   "id": "E34",
+   "file": "experiments/10_new_experiments/093_E34_private_and_fast_stagewise_key.py",
+   "title": "E34. Private AND fast: stage-wise per-device key keeps certified early rejection on protected templates",
+   "outputs": [
+    "E34_decisions_and_speed.csv",
+    "E34_linkage.csv"
+   ],
+   "enabled": false,
+   "notebook_cells": [
+    "new"
+   ],
+   "requires": [
+    "N0"
+   ]
+  },
+  {
    "id": "verify",
    "file": "experiments/06_final_untouched_test/080_verify_reproduction_check.py",
    "title": "Reproduction check: every recomputed table against the one in the report",

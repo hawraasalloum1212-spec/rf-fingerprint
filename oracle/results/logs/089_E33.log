@@ -1,0 +1,26 @@
+[089] E33: E33. y = Hx + n: real ORACLE radios through real measured RIS channels (BRISC): fidelity and challenge-response
+E33 (A) fidelity through measured RIS channels: 100% 80/80 [06:42<00:00,  5.03s/it]
+=== E33 (A) real ORACLE radios through REAL measured RIS channels (y = Hx + n), final system, 64 frames (%) ===
+                                      windows  median_snr_db  identification    GAR  FAR_any_other_radio
+policy                                                                                                  
+as recorded (no RIS)                       77          21.09           97.40  92.21                 0.09
+RIS default state                          75          18.67           94.67  73.33                 0.00
+RIS random state                           77          18.87           92.21  71.43                 0.00
+RIS strongest state                        77          20.88           94.81  77.92                 0.00
+RIS flattest state                         77          19.23           96.10  81.82                 0.00
+saved traits (your pipeline), no RIS      238            NaN           96.64  88.24                 0.08
+E33 (B) enrolling channels: 100% 16/16 [00:58<00:00,  3.67s/it]
+E33 (B) attempts: 100% 16/16 [09:05<00:00, 34.06s/it]
+
+=== E33 (B) challenge-response on REAL radios x REAL measured RIS channels: accepted (%) | 16 radios, 4 positions, 49 RIS states, attempts at 20 ft ===
+frames per decision: 256 | twin pair at positions 2 and 0
+                                            genuine  clone, other place  clone, other place, pre-distorting  other radio, right place  look-alike radio, its own place  twin 3123D58/3123D79, its own place
+check                                                                                                                                                                                                      
+fingerprint only                              92.19               89.06                               82.81                       0.0                              0.0                                  0.0
+fingerprint + static (default state)          87.50               45.31                               82.81                       0.0                              0.0                                  0.0
+fingerprint + 1 secret state                  92.19               40.62                               23.44                       0.0                              0.0                                  0.0
+fingerprint + 2 secret states                 90.62               35.94                               15.62                       0.0                              0.0                                  0.0
+fingerprint + 4 secret states                 91.41               21.88                               14.06                       0.0                              0.0                                  0.0
+fingerprint + differential, 2 secret pairs    91.41               51.56                               39.06                       0.0                              0.0                                  0.0
+measured: radios (ORACLE), channels and RIS (BRISC). modelled: y = Hx + n and the attackers. carriers differ (2.45 vs 5.53 GHz).
+[089] E33: ok in 17.4 min (log: results/logs/089_E33.log)
