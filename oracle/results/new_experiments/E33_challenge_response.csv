@@ -1,0 +1,7 @@
+check,genuine,"clone, other place","clone, other place, pre-distorting","other radio, right place","look-alike radio, its own place","twin 3123D58/3123D79, its own place"
+fingerprint only,92.1875,89.0625,82.8125,0.0,0.0,0.0
+fingerprint + static (default state),87.5,45.3125,82.8125,0.0,0.0,0.0
+fingerprint + 1 secret state,92.1875,40.625,23.4375,0.0,0.0,0.0
+fingerprint + 2 secret states,90.625,35.9375,15.625,0.0,0.0,0.0
+fingerprint + 4 secret states,91.40625,21.875,14.0625,0.0,0.0,0.0
+"fingerprint + differential, 2 secret pairs",91.40625,51.5625,39.0625,0.0,0.0,0.0
