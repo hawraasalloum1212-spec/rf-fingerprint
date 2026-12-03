@@ -172,7 +172,7 @@ recent WiSig methods cited in section 2, for two reasons.
   networks and the PLDA are never changed after training. CRODA-ST uses its enrollment packets to adapt the model
   to the receiver, and its known classes were seen in training. A fair comparison needs a protocol in which both
   methods get the same enrollment packets, the claimed devices are new and the test is a week later. We did not
-  build it, so CRODA-ST itself remains untested in our setting.
+  build it, so CRODA-ST itself remains untested in our setting. CRODA-ST has no public implementation: neither the paper nor any repository we could find provides code (checked 2026-12-03). Reimplementing it from the description alone would give a baseline whose faithfulness we could not verify, and a weakened version of a competitor is not a fair comparator. We therefore tested its mechanism as a controlled substitute instead (below), and state what that substitute leaves out.
   **Its mechanism was tested as a controlled substitute** (`archive/Zahraa` nb 56–57), as DRIFT's was (below). The
   spectrum network was fine-tuned with each device's enrollment packets and a contrastive loss that pulls the same
   device together across receivers. Everything else (folds, data, thresholds, quality check) was kept as the control.
@@ -469,6 +469,7 @@ unfamiliar hardware, not how much worse it is there.
 ## Reproducibility
 
 * **Recorded independent rerun.** On 2026-12-02 an independent rerun with notebook 04 (fold 0, Colab T4, a fresh clone of commit `9164d87`, a new output folder) retrained all five networks from scratch (its training record and log are in the record). Nine of the ten systems reproduced the committed main EER bit for bit, because training is deterministic on the same GPU type and software, and `oracle_cos` came within 0.08 points. H1 holds and the pre-registered rule selects `crnn_plda` again. Verdict: main comparison reproduced, every system within tolerance (`results/reproduction/2026-12-02_Colab_Tesla_T4/report.md`).
+  The recorded rerun covers fold 0 of the 5 development folds. Because training is deterministic on this GPU type and software (fold 0 reproduced bit for bit), the other folds run through the same code path. They have not been rerun, so the 5-fold means are not independently reproduced yet. Notebook 04 with `FOLDS = [0, 1, 2, 3, 4]` (about 3 hours) would do it.
 * Every step is one script with a resumable Colab notebook (`README.md`). Every result file stores its configuration
   hash.
 * A rerun is accepted if every candidate's main EER is within 0.5 points per fold and 0.3 points on the 5-fold mean,
