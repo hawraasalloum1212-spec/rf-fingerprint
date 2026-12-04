@@ -19,7 +19,9 @@ security bar) decides. See [`PREREGISTRATION.md`](PREREGISTRATION.md).
 
 ## Results
 
-Full write-up: [`docs/paper.md`](docs/paper.md). Tables: [`results/tables.md`](results/tables.md) (development, 5 device
+Full write-up: [`docs/paper.md`](docs/paper.md). IEEE-format report of all three tracks (WiSig and ORACLE):
+[`RF_Fingerprint_Authentication_IEEE_Report.pdf`](RF_Fingerprint_Authentication_IEEE_Report.pdf). Slides:
+[`RF_Fingerprint_Authentication_presentation.pptx`](RF_Fingerprint_Authentication_presentation.pptx). Tables: [`results/tables.md`](results/tables.md) (development, 5 device
 folds) and [`results/lockbox_analysis.md`](results/lockbox_analysis.md) (locked test, analysed after it was run). Numbers
 are one packet, mean ± sample sd over folds; TAR = genuine packets accepted at 1 % FAR.
 
