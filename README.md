@@ -123,20 +123,38 @@ oracle/                     the third track: distance-robust authentication on O
                             pipeline, experiments, results and report (see "Third track" above)
 ```
 
+## Data: where to download it
+
+All data are public. Nothing has to be requested from the authors.
+
+| dataset | used for | where to get it | size | license and citation |
+|---|---|---|---|---|
+| **WiSig ManyTx** | development: training, 5 device folds, selection, attack, RIS, edge | [WiSig page](https://cores.ee.ucla.edu/downloads/datasets/wisig) → *ManyTx* ([Google Drive file](https://drive.google.com/file/d/17EnvGFoflJEh1xhFC8wx5fhCuPYhWt2l/view?usp=sharing)). Save it as `ManyTx.pkl.zip`. | 2.5 GB | CC BY-NC-SA 4.0. S. Hanna, S. Karunaratne, D. Cabric, "WiSig: A Large-Scale WiFi Signal Dataset for Receiver and Channel Agnostic RF Fingerprinting", IEEE Access 10, 2022, doi:10.1109/ACCESS.2022.3154790 |
+| **Full WiSig release** (16 receivers outside ManyTx, 23 transmitters, 4 days) | the locked test only | Nothing to download by hand. Notebook 03 fetches the 64 files listed in `lockbox/manifest.json`, after the freeze check, using the per-file Google Drive links that WiSig publishes in `IdSig_info.pkl` of [wisig-subset-creation](https://github.com/WiSig-dataset/wisig-subset-creation). The whole release is also in the [Full WiSig folder](https://drive.google.com/drive/folders/1r8cd4zZ7fwvN_iiyI_uDKbIFGZve49lw?usp=sharing) (42 GB zipped). If Google answers *"Too many users have viewed or downloaded this file recently"*, use the `USE_DRIVE_API` cell of notebook 03. | 16.6 GB of it | as WiSig |
+| **BRISC** (measured RIS channels at 5 GHz) | the RIS constraint (`run_ris.py` only) | [Zenodo 10.5281/zenodo.18714621](https://zenodo.org/records/18714621): `antennaLog_pos1.mat` (2.2 GB) and `configurations_10000.mat` (10.9 MB). The pipeline reads one file derived from them, `brisc_pos1_config_means.npz` (17.8 MB). **It is in this repository:** [`third_party/brisc/`](third_party/brisc/README.md), with its license note and checksum. Notebook 02 uses it automatically. To rebuild it from Zenodo instead, run the setup cells and Part B (cells 30 to 45) of [`archive/Zahraa/01_EDA_ORACLE_BRISC.ipynb`](archive/Zahraa/01_EDA_ORACLE_BRISC.ipynb). They download the two files and need nothing from Part A (ORACLE). | none (17.8 MB in the repo); 2.2 GB to rebuild | CC BY 4.0. M. Piana, G. A. Alghisi, A. V. Guglielmi, G. Perin, F. Gringoli, S. Tomasin, "BRISC: A Dataset of Channel Measurements With a Reconfigurable Intelligent Surface at 5 GHz", Zenodo, 2026 |
+| **ORACLE** `KRI-16Devices-RawData` (16 USRP X310 radios, 2 to 62 ft) | the third track (`oracle/`) and Zahraa's early notebooks. **Not used by the WiSig pipeline:** its "ORACLE-style CNN" comparator is only the network architecture, trained on WiSig. | [ORACLE page](https://www.genesys-lab.org/oracle) → Dataset #1, *Raw IQ samples of over-the-air transmissions from 16 X310 USRP radios* ([Northeastern University library](http://hdl.handle.net/2047/D20324547)). The library site blocks automated downloads, so download it in a browser. We received `neu_m044q5210.zip`, which holds `KRI-16Devices-RawData/` with one folder per distance. The ORACLE page notes that the samples are stored as 64-bit floats, not 32-bit as the metadata says, so read them as `np.complex128`. For the fast replay of `oracle/`, the trait cache [`oracle_cache.zip`](https://github.com/hawraasalloum1212-spec/rf-fingerprint/releases/tag/oracle-bundle-v1) (260.8 MB) replaces it ([`oracle/data/README.md`](oracle/data/README.md)). | 28 GB zip (10.24 GB per distance unzipped) | no license stated; cite K. Sankhe et al., "ORACLE: Optimized Radio clAssification through Convolutional neuraL nEtworks", IEEE INFOCOM 2019 |
+
+**Folder layout the notebooks expect** (any folder of your own Google Drive; point `DATA_DIR` at it, step 3 below):
+
+```
+<DATA_DIR>/
+    ManyTx.pkl.zip                              WiSig ManyTx (the only file you have to download)
+    eda_outputs/brisc_pos1_config_means.npz     optional: your own rebuild of the BRISC file; without it notebook 02
+                                                uses third_party/brisc/brisc_pos1_config_means.npz from the repository
+```
+
+Run outside notebook 02, `run_ris.py` takes the committed copy with
+`--set paths.brisc_means=third_party/brisc/brisc_pos1_config_means.npz`. The setting is given on the command line, not
+in `configs/`, so the frozen code stays unchanged (`verify_freeze` still passes). The override changes the printed
+configuration hash, because the hash includes file paths. No experimental setting changes.
+
 ## Reproducing the results (for reviewers)
 
-You need a Google account with Colab (a free T4 GPU is enough) and the project's data folder `rf_project` (shared with you).
-It holds the two inputs: `ManyTx.pkl.zip` (WiSig ManyTx, 2.6 GB) and `eda_outputs/brisc_pos1_config_means.npz` (RIS responses).
+You need a Google account with Colab (a free T4 GPU is enough) and the data above in your own Google Drive.
 
-**Without access to `rf_project`.** The main comparison (steps 4a and 4b without the RIS) needs only WiSig ManyTx, which is
-public. Download the ManyTx subset from the [WiSig page](https://cores.ee.ucla.edu/downloads/datasets/wisig) (CC BY-NC-SA 4.0;
-Hanna, Karunaratne, Cabric, IEEE Access 2022). Put it as `ManyTx.pkl.zip` in a folder of your own Drive and set `DATA_DIR`
-to that folder (step 3). Only the RIS step (`run_ris.py`) also needs `brisc_pos1_config_means.npz`. It is derived from the
-public BRISC dataset in `archive/Zahraa` nb 01.
-
-**1. Make the data visible to Colab (once).** Colab sees only your own *My Drive*. In Google Drive open
-*Shared with me*, right-click `rf_project` → **Organize → Add shortcut → My Drive**. Viewer access is enough: nothing is
-written into the shared folder if you follow step 3.
+**1. Put the data in your Drive (once).** Create a folder in *My Drive* (for example `rf_project`) and put
+`ManyTx.pkl.zip` in it ([Data](#data-where-to-download-it)). The BRISC file for the RIS step comes with the repository.
+Colab only sees your own *My Drive*, not files shared with you.
 
 **2. Open the notebooks from GitHub** (Runtime → Change runtime type → **T4 GPU**, then Runtime → Run all):
 
@@ -151,13 +169,13 @@ written into the shared folder if you follow step 3.
 **3. Choose where outputs go.** The first code cell of every notebook has two lines:
 
 ```python
-DATA_DIR = "/content/drive/MyDrive/rf_project"   # where ManyTx.pkl.zip is (the shortcut from step 1)
+DATA_DIR = "/content/drive/MyDrive/rf_project"   # the folder from step 1 that holds ManyTx.pkl.zip
 OUT_DIR  = "/content/drive/MyDrive/rf_project"   # where the cache, models and results are written
 ```
 
-As a reviewer, keep `DATA_DIR` and set `OUT_DIR = "/content/drive/MyDrive/rf_review"` (any folder in your own Drive, about
-5 GB free). Your rerun then never touches the authors' files. If the folder is in a Shared Drive instead, use
-`DATA_DIR = "/content/drive/Shareddrives/<drive name>/rf_project"`.
+If your folder from step 1 is `MyDrive/rf_project`, leave both lines as they are; otherwise set `DATA_DIR` to it. Keeping
+outputs apart is cleaner: set `OUT_DIR = "/content/drive/MyDrive/rf_review"` (any folder in your own Drive, about 5 GB
+free). If the data are in a Shared Drive, use `DATA_DIR = "/content/drive/Shareddrives/<drive name>/<folder>"`.
 
 **4a. Reproduction check (about 1 to 2 hours): notebook 04.** Open notebook 04 and click Runtime → Run all; nothing
 needs editing (only `DATA_DIR`, if your `ManyTx.pkl.zip` is elsewhere). A new output

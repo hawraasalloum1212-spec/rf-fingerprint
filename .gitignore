@@ -16,6 +16,7 @@ runs_*.log
 *.pt
 *.zip
 !tests/fixtures/*.npz
+!third_party/brisc/*.npz
 
 # the locked test data (only the manifest, the freeze record and the access log are committed)
 lockbox/data/
