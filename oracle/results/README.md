@@ -6,7 +6,7 @@ Everything here comes from running this repository in Google Colab on the raw OR
 |---|---|---|
 | `paper/` | every result table of the report (108 CSVs) | the full run: 79 stages, 75.6 min |
 | `paper/X2_reproduction_check.csv` | each table recomputed and compared with the report's table | the `verify` stage: **107/107 MATCH, largest difference 0** |
-| `new_experiments/` | E25-E34 tables (16 CSVs + `E33_all_runs.md`) | `--only E25,...,E32`: 18.5 min |
+| `new_experiments/` | E25-E34 tables (16 CSVs + `E33_all_runs.md`) | `--only E25,...,E32`: 18.5 min; E33 and E34 were run separately: E33 17.4 min (`logs/089_E33.log`), E34 in `logs/090_E34.log` |
 | `figures/` | every figure (PNG, named after the stage that drew it) | both runs |
 | `logs/` | the printed output of every stage (`NNN_<stage>.log`) | both runs |
 | `logs/run_summary_full_run.csv` | status and seconds of each of the 79 stages | full run |

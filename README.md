@@ -229,7 +229,8 @@ scores are in `scores_fold<k>.npz`, the trained networks in `rffa_runs/models/fo
 ## Reproduce (all steps, for the authors)
 
 Everything runs on Google Colab with a T4 GPU and the project folder on Google Drive (`MyDrive/rf_project`, which holds
-`ManyTx.pkl.zip` and the BRISC file). Paths are in `configs/default.yaml`. Each step resumes after a disconnect.
+`ManyTx.pkl.zip` and the BRISC file; the BRISC file also comes with the repository in `third_party/brisc/`, see
+[Data](#data-where-to-download-it)). Paths are in `configs/default.yaml`. Each step resumes after a disconnect.
 
 | step | command | time (T4) | writes |
 |---|---|---|---|
